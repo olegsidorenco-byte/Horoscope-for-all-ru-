@@ -1,0 +1,151 @@
+{
+  "date": "29.11.2026",
+  "raw_text": "Guten Morgen, ihr Lieben! ☀️☕️🌿 Möge dieser Sonntag mit einer warmen Tasse Kaffee oder Tee, einem sanften Lächeln und tiefem Vertrauen in den Tag beginnen. Die Sonne schenkt uns heute neue Zuversicht und innere Wärme.\n\n☀️🌿 <b>Horoskop für den 29. November (Sonntag)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Widder. 29. November.</b>\n✨ Deine Lebensfreude erwacht heute spürbar. Zeige dich mutig und genieße die warmen Momente.\n<b>TIPP DES TAGES ☝️</b> Gönne dir eine kleine Auszeit für dich.\n\n<b>♉️ Stier. 29. November.</b>\n✨ Geborgenheit steht heute an erster Stelle. Schaffe dir Ruhe und lasse alten Ballast los.\n<b>TIPP DES TAGES ☝️</b> Koche heute dein liebstes Wohlfühlgericht.\n\n<b>♊️ Zwillinge. 29. November.</b>\n✨ Dein Geist sprüht vor Leichtigkeit. Ein offenes Gespräch schenkt dir heute neue Klarheit.\n<b>TIPP DES TAGES ☝️</b> Ruf heute einen lieben Menschen an.\n\n<b>♋️ Krebs. 29. November.</b>\n✨ Deine Intuition führt dich sicher. Achte auf deine Bedürfnisse und vertraue deinem Gefühl.\n<b>TIPP DES TAGES ☝️</b> Zünde heute Abend eine Kerze für dich an.\n\n<b>♌️ Löwe. 29. November.</b>\n✨ Der Mond schenkt dir heute besondere Strahlkraft. Du ziehst mühelos Herzenswärme an.\n<b>TIPP DES TAGES ☝️</b> Teile dein Lächeln großzügig mit anderen.\n\n<b>♍️ Jungfrau. 29. November.</b>\n✨ Zeit zum Durchatmen. Lass den Perfektionismus los und genieße einfach den Moment.\n<b>TIPP DES TAGES ☝️</b> Lege dein Handy für zwei Stunden weg.\n\n<b>♎️ Waage. 29. November.</b>\n✨ Harmonie berührt heute deine Seele. Verbringe Zeit mit Menschen, die dir guttun.\n<b>TIPP DES TAGES ☝️</b> Höre heute deine liebste entspannende Musik.\n\n<b>♏️ Skorpion. 29. November.</b>\n✨ Tiefe Erkenntnisse reifen in der Stille. Du spürst, was du nun hinter dir lassen kannst.\n<b>TIPP DES TAGES ☝️</b> Schreibe heute einen belastenden Gedanken auf.\n\n<b>♐️ Schütze. 29. November.</b>\n✨ Deine Abenteuerlust erwacht heute. Blicke optimistisch nach vorn und träume groß.\n<b>TIPP DES TAGES ☝️</b> Mach einen Spaziergang an der frischen Luft.\n\n<b>♑️ Steinbock. 29. November.</b>\n✨ Gib heute die Verantwortung kurz ab. Wahre Stärke zeigt sich nun in deiner Ruhe.\n<b>TIPP DES TAGES ☝️</b> Gönne dir heute eine frühe Nachtruhe.\n\n<b>♒️ Wassermann. 29. November.</b>\n✨ Frische Gedanken beflügeln dich. Teile deine Visionen und bleibe offen für Neues.\n<b>TIPP DES TAGES ☝️</b> Notiere dir heute deine kreativste Idee.\n\n<b>♓️ Fische. 29. November.</b>\n✨ Deine Träume tragen eine sanfte Botschaft. Lass dich treiben und sei gut zu dir.\n<b>TIPP DES TAGES ☝️</b> Trinke heute eine Tasse Kräutertee.\n\n✨✨✨ <i>Wahre Ruhe entsteht nicht durch Kontrolle, sondern durch Vertrauen in den eigenen Weg. Wer loslässt, hat beide Hände frei für das Glück.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Widder",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feuer",
+      "color": "0xFFE63946",
+      "focus": "Tipp: Gönne dir eine kleine Auszeit für dich.",
+      "energy": "97%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Deine Lebensfreude erwacht heute spürbar. Zeige dich mutig und genieße die warmen Momente.\n\nTIPP DES TAGES ☝️ Gönne dir eine kleine Auszeit für dich."
+    },
+    {
+      "id": "taurus",
+      "name": "Stier",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Erde",
+      "color": "0xFF2A9D8F",
+      "focus": "Tipp: Koche heute dein liebstes Wohlfühlgericht.",
+      "energy": "76%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Geborgenheit steht heute an erster Stelle. Schaffe dir Ruhe und lasse alten Ballast los.\n\nTIPP DES TAGES ☝️ Koche heute dein liebstes Wohlfühlgericht."
+    },
+    {
+      "id": "gemini",
+      "name": "Zwillinge",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Luft",
+      "color": "0xFFE9C46A",
+      "focus": "Tipp: Ruf heute einen lieben Menschen an.",
+      "energy": "78%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Dein Geist sprüht vor Leichtigkeit. Ein offenes Gespräch schenkt dir heute neue Klarheit.\n\nTIPP DES TAGES ☝️ Ruf heute einen lieben Menschen an."
+    },
+    {
+      "id": "cancer",
+      "name": "Krebs",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Wasser",
+      "color": "0xFF457B9D",
+      "focus": "Tipp: Zünde heute Abend eine Kerze für dich an.",
+      "energy": "78%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Deine Intuition führt dich sicher. Achte auf deine Bedürfnisse und vertraue deinem Gefühl.\n\nTIPP DES TAGES ☝️ Zünde heute Abend eine Kerze für dich an."
+    },
+    {
+      "id": "leo",
+      "name": "Löwe",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feuer",
+      "color": "0xFFF4A261",
+      "focus": "Tipp: Teile dein Lächeln großzügig mit anderen.",
+      "energy": "97%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Der Mond schenkt dir heute besondere Strahlkraft. Du ziehst mühelos Herzenswärme an.\n\nTIPP DES TAGES ☝️ Teile dein Lächeln großzügig mit anderen."
+    },
+    {
+      "id": "virgo",
+      "name": "Jungfrau",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Erde",
+      "color": "0xFF588157",
+      "focus": "Tipp: Lege dein Handy für zwei Stunden weg.",
+      "energy": "78%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Zeit zum Durchatmen. Lass den Perfektionismus los und genieße einfach den Moment.\n\nTIPP DES TAGES ☝️ Lege dein Handy für zwei Stunden weg."
+    },
+    {
+      "id": "libra",
+      "name": "Waage",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Luft",
+      "color": "0xFFA8DADC",
+      "focus": "Tipp: Höre heute deine liebste entspannende Musik.",
+      "energy": "90%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Harmonie berührt heute deine Seele. Verbringe Zeit mit Menschen, die dir guttun.\n\nTIPP DES TAGES ☝️ Höre heute deine liebste entspannende Musik."
+    },
+    {
+      "id": "scorpio",
+      "name": "Skorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Wasser",
+      "color": "0xFF9D0208",
+      "focus": "Tipp: Schreibe heute einen belastenden Gedanken auf.",
+      "energy": "74%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Tiefe Erkenntnisse reifen in der Stille. Du spürst, was du nun hinter dir lassen kannst.\n\nTIPP DES TAGES ☝️ Schreibe heute einen belastenden Gedanken auf."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Schütze",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feuer",
+      "color": "0xFFE76F51",
+      "focus": "Tipp: Mach einen Spaziergang an der frischen Luft.",
+      "energy": "96%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Deine Abenteuerlust erwacht heute. Blicke optimistisch nach vorn und träume groß.\n\nTIPP DES TAGES ☝️ Mach einen Spaziergang an der frischen Luft."
+    },
+    {
+      "id": "capricorn",
+      "name": "Steinbock",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Erde",
+      "color": "0xFF3A5A40",
+      "focus": "Tipp: Gönne dir heute eine frühe Nachtruhe.",
+      "energy": "80%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Gib heute die Verantwortung kurz ab. Wahre Stärke zeigt sich nun in deiner Ruhe.\n\nTIPP DES TAGES ☝️ Gönne dir heute eine frühe Nachtruhe."
+    },
+    {
+      "id": "aquarius",
+      "name": "Wassermann",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Luft",
+      "color": "0xFF00B4D8",
+      "focus": "Tipp: Notiere dir heute deine kreativste Idee.",
+      "energy": "79%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Frische Gedanken beflügeln dich. Teile deine Visionen und bleibe offen für Neues.\n\nTIPP DES TAGES ☝️ Notiere dir heute deine kreativste Idee."
+    },
+    {
+      "id": "pisces",
+      "name": "Fische",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Wasser",
+      "color": "0xFF7209B7",
+      "focus": "Tipp: Trinke heute eine Tasse Kräutertee.",
+      "energy": "69%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Deine Träume tragen eine sanfte Botschaft. Lass dich treiben und sei gut zu dir.\n\nTIPP DES TAGES ☝️ Trinke heute eine Tasse Kräutertee."
+    }
+  ],
+  "updated_at": "2026-11-29T04:32:41.994256Z"
+}
