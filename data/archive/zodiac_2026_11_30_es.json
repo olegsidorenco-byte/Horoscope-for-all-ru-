@@ -1,0 +1,151 @@
+{
+  "date": "30.11.2026",
+  "raw_text": "¡Buenos días! ☕️🍂✨ Que este lunes comience con el aroma de un café caliente, una sonrisa sincera y la certeza de que el universo te respalda. Respira profundo y confía en el ritmo perfecto de tu día.\n\n☀️🌿 <b>Horóscopo para el 30 de noviembre (Lunes)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 30 de noviembre.</b>\n✨ Tu fuego interior brilla con fuerza, invitándote a liderar desde el corazón. Suelta viejas dudas y avanza con alegría.\n<b>CONSEJO DEL DÍA ☝️</b> Expresa tus ideas con entusiasmo y sin miedo.\n\n<b>♉️ Tauro. 30 de noviembre.</b>\n✨ La calma del hogar te dará claridad hoy. Disfruta los pequeños placeres mientras ordenas tus prioridades emocionales.\n<b>CONSEJO DEL DÍA ☝️</b> Organiza tu espacio personal durante diez minutos.\n\n<b>♊️ Géminis. 30 de noviembre.</b>\n✨ Tus palabras tienen un magnetismo especial hoy. Aprovecha esta energía para aclarar dudas y conectar con gente inspiradora.\n<b>CONSEJO DEL DÍA ☝️</b> Envía ese mensaje pendiente con total honestidad.\n\n<b>♋️ Cáncer. 30 de noviembre.</b>\n✨ Valora tu esfuerzo y suelta la necesidad de control. Tu intuición te guiará hacia decisiones personales muy acertadas.\n<b>CONSEJO DEL DÍA ☝️</b> Date un pequeño gusto por tus logros recientes.\n\n<b>♌️ Leo. 30 de noviembre.</b>\n✨ Con la Luna en tu signo, tu carisma natural se multiplica. Es el instante ideal para cerrar ciclos con dignidad y abrirte a nuevas aventuras.\n<b>CONSEJO DEL DÍA ☝️</b> Sonríe frente al espejo y agradece tu camino.\n\n<b>♍️ Virgo. 30 de noviembre.</b>\n✨ Tu mente necesita un respiro de la autoexigencia. Escucha el silencio interior, pues ahí encontrarás la respuesta que tanto has buscado.\n<b>CONSEJO DEL DÍA ☝️</b> Haz una pausa consciente y respira profundo.\n\n<b>♎️ Libra. 30 de noviembre.</b>\n✨ La armonía llega a través de tus amistades y proyectos compartidos. Comparte tu visión con generosidad y verás surgir alianzas valiosas.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha activamente a alguien cercano hoy.\n\n<b>♏️ Escorpio. 30 de noviembre.</b>\n✨ Tu determinación profesional se ilumina con energía renovada. Deja atrás el temor al qué dirán y muestra al mundo tu verdadero talento.\n<b>CONSEJO DEL DÍA ☝️</b> Da el primer paso en ese proyecto importante.\n\n<b>♐️ Sagitario. 30 de noviembre.</b>\n✨ Con el Sol en tu signo, tu optimismo es contagioso y abre puertas. Atrévete a mirar más allá de lo conocido y confía en tu buena estrella.\n<b>CONSEJO DEL DÍA ☝️</b> Planifica algo nuevo que te ilusione mucho.\n\n<b>♑️ Capricornio. 30 de noviembre.</b>\n✨ Hoy la verdadera fortaleza reside en tu capacidad de transformarte. Suelta las cargas que no te corresponden y permite que otros te apoyen.\n<b>CONSEJO DEL DÍA ☝️</b> Pide ayuda si sientes que la necesitas.\n\n<b>♒️ Acuario. 30 de noviembre.</b>\n✨ Tus relaciones cobran protagonismo y te invitan a ser más empático. Un gesto amable de tu parte puede sanar cualquier distancia emocional.\n<b>CONSEJO DEL DÍA ☝️</b> Regala un elogio sincero a quien amas.\n\n<b>♓️ Piscis. 30 de noviembre.</b>\n✨ Tu sensibilidad es un don que hoy te ayuda a cuidar tu bienestar. Organiza tu rutina con suavidad y prioriza aquello que nutre tu alma.\n<b>CONSEJO DEL DÍA ☝️</b> Bebe suficiente agua y descansa a tiempo.\n\n✨✨✨ <i>La paz interior no nace de controlar cada ola, sino de aprender a confiar en el océano que te sostiene con amor.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Expresa tus ideas con entusiasmo y sin miedo.",
+      "energy": "97%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Tu fuego interior brilla con fuerza, invitándote a liderar desde el corazón. Suelta viejas dudas y avanza con alegría.\n\nCONSEJO DEL DÍA ☝️ Expresa tus ideas con entusiasmo y sin miedo."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Organiza tu espacio personal durante diez minutos.",
+      "energy": "76%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ La calma del hogar te dará claridad hoy. Disfruta los pequeños placeres mientras ordenas tus prioridades emocionales.\n\nCONSEJO DEL DÍA ☝️ Organiza tu espacio personal durante diez minutos."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Envía ese mensaje pendiente con total honestidad.",
+      "energy": "78%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Tus palabras tienen un magnetismo especial hoy. Aprovecha esta energía para aclarar dudas y conectar con gente inspiradora.\n\nCONSEJO DEL DÍA ☝️ Envía ese mensaje pendiente con total honestidad."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Date un pequeño gusto por tus logros recientes.",
+      "energy": "78%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Valora tu esfuerzo y suelta la necesidad de control. Tu intuición te guiará hacia decisiones personales muy acertadas.\n\nCONSEJO DEL DÍA ☝️ Date un pequeño gusto por tus logros recientes."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Sonríe frente al espejo y agradece tu camino.",
+      "energy": "97%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Con la Luna en tu signo, tu carisma natural se multiplica. Es el instante ideal para cerrar ciclos con dignidad y abrirte a nuevas aventuras.\n\nCONSEJO DEL DÍA ☝️ Sonríe frente al espejo y agradece tu camino."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Haz una pausa consciente y respira profundo.",
+      "energy": "78%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Tu mente necesita un respiro de la autoexigencia. Escucha el silencio interior, pues ahí encontrarás la respuesta que tanto has buscado.\n\nCONSEJO DEL DÍA ☝️ Haz una pausa consciente y respira profundo."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Escucha activamente a alguien cercano hoy.",
+      "energy": "90%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ La armonía llega a través de tus amistades y proyectos compartidos. Comparte tu visión con generosidad y verás surgir alianzas valiosas.\n\nCONSEJO DEL DÍA ☝️ Escucha activamente a alguien cercano hoy."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Da el primer paso en ese proyecto importante.",
+      "energy": "74%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Tu determinación profesional se ilumina con energía renovada. Deja atrás el temor al qué dirán y muestra al mundo tu verdadero talento.\n\nCONSEJO DEL DÍA ☝️ Da el primer paso en ese proyecto importante."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Planifica algo nuevo que te ilusione mucho.",
+      "energy": "96%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Con el Sol en tu signo, tu optimismo es contagioso y abre puertas. Atrévete a mirar más allá de lo conocido y confía en tu buena estrella.\n\nCONSEJO DEL DÍA ☝️ Planifica algo nuevo que te ilusione mucho."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Pide ayuda si sientes que la necesitas.",
+      "energy": "80%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Hoy la verdadera fortaleza reside en tu capacidad de transformarte. Suelta las cargas que no te corresponden y permite que otros te apoyen.\n\nCONSEJO DEL DÍA ☝️ Pide ayuda si sientes que la necesitas."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Regala un elogio sincero a quien amas.",
+      "energy": "79%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Tus relaciones cobran protagonismo y te invitan a ser más empático. Un gesto amable de tu parte puede sanar cualquier distancia emocional.\n\nCONSEJO DEL DÍA ☝️ Regala un elogio sincero a quien amas."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Bebe suficiente agua y descansa a tiempo.",
+      "energy": "69%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Tu sensibilidad es un don que hoy te ayuda a cuidar tu bienestar. Organiza tu rutina con suavidad y prioriza aquello que nutre tu alma.\n\nCONSEJO DEL DÍA ☝️ Bebe suficiente agua y descansa a tiempo."
+    }
+  ],
+  "updated_at": "2026-11-30T04:32:06.571872Z"
+}
