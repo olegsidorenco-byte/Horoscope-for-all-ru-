@@ -1,0 +1,151 @@
+{
+  "date": "01.12.2026",
+  "raw_text": "Guten Morgen! Mit einer heißen Tasse Kaffee oder Tee in der Hand begrüßen wir diesen klaren Dienstag. Die Energie des Mars schenkt uns Tatkraft, während der abnehmende Mond in der Jungfrau uns hilft, Ballast abzuwerfen und Ordnung zu schaffen. Lächle der Welt entgegen! ☀️☕️🌿\n\n☀️🌿 <b>Horoskop für den 1. Dezember (Dienstag)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Widder. 1. Dezember.</b>\n✨ Mars gibt dir Kraft, doch heute zählt Präzision. Schließe offene Aufgaben sauber ab.\n<b>TIPP DES TAGES ☝️</b> Räume deinen Schreibtisch gründlich auf.\n\n<b>♉️ Stier. 1. Dezember.</b>\n✨ Der Erd-Mond stärkt deine Ruhe. Du findest heute Freude an klaren Abläufen und kleinen Erfolgen.\n<b>TIPP DES TAGES ☝️</b> Koche dir heute etwas Gesundes und Warmes.\n\n<b>♊️ Zwillinge. 1. Dezember.</b>\n✨ Ordne deine Gedanken. Konzentriere dich auf eine Sache, statt dich zu verzetteln.\n<b>TIPP DES TAGES ☝️</b> Schreibe eine kurze To-do-Liste für den Tag.\n\n<b>♋️ Krebs. 1. Dezember.</b>\n✨ Du sehnst dich nach Geborgenheit und Klarheit. Ein ruhiges Gespräch bringt dir heute echte Erleichterung.\n<b>TIPP DES TAGES ☝️</b> Rufe einen lieben Menschen kurz an.\n\n<b>♌️ Löwe. 1. Dezember.</b>\n✨ Heute zählen die kleinen Schritte mehr als große Gesten. Deine Verlässlichkeit beeindruckt andere.\n<b>TIPP DES TAGES ☝️</b> Überprüfe heute in Ruhe deine Finanzen.\n\n<b>♍️ Jungfrau. 1. Dezember.</b>\n✨ Mit dem Mond in deinem Zeichen bist du hellwach. Nutze diese Klarheit, um alten Ballast abzuwerfen.\n<b>TIPP DES TAGES ☝️</b> Miste heute eine Schublade komplett aus.\n\n<b>♎️ Waage. 1. Dezember.</b>\n✨ Suche heute die Balance zwischen Pflicht und Gefühl. Kurze Pausen helfen dir, im Gleichgewicht zu bleiben.\n<b>TIPP DES TAGES ☝️</b> Atme mittags fünf Minuten tief durch.\n\n<b>♏️ Skorpion. 1. Dezember.</b>\n✨ Dein scharfer Blick erkennt heute sofort, was nicht mehr passt. Vertraue deiner Intuition voll und ganz.\n<b>TIPP DES TAGES ☝️</b> Sage heute einmal ganz bewusst Nein.\n\n<b>♐️ Schütze. 1. Dezember.</b>\n✨ Dein Optimismus ist groß, doch heute zählt Realitätssinn. Verbinde deine Visionen mit konkreten Taten.\n<b>TIPP DES TAGES ☝️</b> Plane deinen nächsten Schritt ganz genau.\n\n<b>♑️ Steinbock. 1. Dezember.</b>\n✨ Deine Disziplin zahlt sich heute aus. Du meisterst schwierige Aufgaben souverän und gewinnst Zeit.\n<b>TIPP DES TAGES ☝️</b> Erledige die schwerste Aufgabe zuerst.\n\n<b>♒️ Wassermann. 1. Dezember.</b>\n✨ Deine klugen Ideen lassen sich heute praktisch umsetzen. Teile sie mit Menschen, die dich verstehen.\n<b>TIPP DES TAGES ☝️</b> Notiere heute deinen besten Einfall sofort.\n\n<b>♓️ Fische. 1. Dezember.</b>\n✨ Die klare Tagesenergie erdet dich wunderbar. Bleibe im Vertrauen und schütze deine innere Ruhe.\n<b>TIPP DES TAGES ☝️</b> Trinke heute abends eine Tasse Kräutertee.\n\n✨✨✨ <i>Wer den Mut hat, Altes loszulassen, schafft Raum für das Neue. Vertraue darauf, dass jeder kleine Schritt dich heute deinem inneren Frieden näherbringt.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Widder",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feuer",
+      "color": "0xFFE63946",
+      "focus": "Tipp: Räume deinen Schreibtisch gründlich auf.",
+      "energy": "88%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Mars gibt dir Kraft, doch heute zählt Präzision. Schließe offene Aufgaben sauber ab.\n\nTIPP DES TAGES ☝️ Räume deinen Schreibtisch gründlich auf."
+    },
+    {
+      "id": "taurus",
+      "name": "Stier",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Erde",
+      "color": "0xFF2A9D8F",
+      "focus": "Tipp: Koche dir heute etwas Gesundes und Warmes.",
+      "energy": "89%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Der Erd-Mond stärkt deine Ruhe. Du findest heute Freude an klaren Abläufen und kleinen Erfolgen.\n\nTIPP DES TAGES ☝️ Koche dir heute etwas Gesundes und Warmes."
+    },
+    {
+      "id": "gemini",
+      "name": "Zwillinge",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Luft",
+      "color": "0xFFE9C46A",
+      "focus": "Tipp: Schreibe eine kurze To-do-Liste für den Tag.",
+      "energy": "71%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Ordne deine Gedanken. Konzentriere dich auf eine Sache, statt dich zu verzetteln.\n\nTIPP DES TAGES ☝️ Schreibe eine kurze To-do-Liste für den Tag."
+    },
+    {
+      "id": "cancer",
+      "name": "Krebs",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Wasser",
+      "color": "0xFF457B9D",
+      "focus": "Tipp: Rufe einen lieben Menschen kurz an.",
+      "energy": "81%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Du sehnst dich nach Geborgenheit und Klarheit. Ein ruhiges Gespräch bringt dir heute echte Erleichterung.\n\nTIPP DES TAGES ☝️ Rufe einen lieben Menschen kurz an."
+    },
+    {
+      "id": "leo",
+      "name": "Löwe",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feuer",
+      "color": "0xFFF4A261",
+      "focus": "Tipp: Überprüfe heute in Ruhe deine Finanzen.",
+      "energy": "92%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Heute zählen die kleinen Schritte mehr als große Gesten. Deine Verlässlichkeit beeindruckt andere.\n\nTIPP DES TAGES ☝️ Überprüfe heute in Ruhe deine Finanzen."
+    },
+    {
+      "id": "virgo",
+      "name": "Jungfrau",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Erde",
+      "color": "0xFF588157",
+      "focus": "Tipp: Miste heute eine Schublade komplett aus.",
+      "energy": "87%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Mit dem Mond in deinem Zeichen bist du hellwach. Nutze diese Klarheit, um alten Ballast abzuwerfen.\n\nTIPP DES TAGES ☝️ Miste heute eine Schublade komplett aus."
+    },
+    {
+      "id": "libra",
+      "name": "Waage",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Luft",
+      "color": "0xFFA8DADC",
+      "focus": "Tipp: Atme mittags fünf Minuten tief durch.",
+      "energy": "87%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Suche heute die Balance zwischen Pflicht und Gefühl. Kurze Pausen helfen dir, im Gleichgewicht zu bleiben.\n\nTIPP DES TAGES ☝️ Atme mittags fünf Minuten tief durch."
+    },
+    {
+      "id": "scorpio",
+      "name": "Skorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Wasser",
+      "color": "0xFF9D0208",
+      "focus": "Tipp: Sage heute einmal ganz bewusst Nein.",
+      "energy": "81%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Dein scharfer Blick erkennt heute sofort, was nicht mehr passt. Vertraue deiner Intuition voll und ganz.\n\nTIPP DES TAGES ☝️ Sage heute einmal ganz bewusst Nein."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Schütze",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feuer",
+      "color": "0xFFE76F51",
+      "focus": "Tipp: Plane deinen nächsten Schritt ganz genau.",
+      "energy": "83%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Dein Optimismus ist groß, doch heute zählt Realitätssinn. Verbinde deine Visionen mit konkreten Taten.\n\nTIPP DES TAGES ☝️ Plane deinen nächsten Schritt ganz genau."
+    },
+    {
+      "id": "capricorn",
+      "name": "Steinbock",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Erde",
+      "color": "0xFF3A5A40",
+      "focus": "Tipp: Erledige die schwerste Aufgabe zuerst.",
+      "energy": "89%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Deine Disziplin zahlt sich heute aus. Du meisterst schwierige Aufgaben souverän und gewinnst Zeit.\n\nTIPP DES TAGES ☝️ Erledige die schwerste Aufgabe zuerst."
+    },
+    {
+      "id": "aquarius",
+      "name": "Wassermann",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Luft",
+      "color": "0xFF00B4D8",
+      "focus": "Tipp: Notiere heute deinen besten Einfall sofort.",
+      "energy": "83%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Deine klugen Ideen lassen sich heute praktisch umsetzen. Teile sie mit Menschen, die dich verstehen.\n\nTIPP DES TAGES ☝️ Notiere heute deinen besten Einfall sofort."
+    },
+    {
+      "id": "pisces",
+      "name": "Fische",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Wasser",
+      "color": "0xFF7209B7",
+      "focus": "Tipp: Trinke heute abends eine Tasse Kräutertee.",
+      "energy": "68%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Die klare Tagesenergie erdet dich wunderbar. Bleibe im Vertrauen und schütze deine innere Ruhe.\n\nTIPP DES TAGES ☝️ Trinke heute abends eine Tasse Kräutertee."
+    }
+  ],
+  "updated_at": "2026-12-01T04:32:26.382682Z"
+}
