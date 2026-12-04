@@ -1,0 +1,151 @@
+{
+  "date": "04.12.2026",
+  "raw_text": "Good morning! May your Friday begin with a warm cup of coffee, a gentle smile, and quiet trust in the universe. Let harmony guide your steps today. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope for December 4 (Friday)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. December 4.</b>\n✨ Today invites you to soften your pace and listen to your partners. True strength lies in diplomatic compromise rather than rushing ahead.\n<b>TIP OF THE DAY ☝️</b> Call a loved one just to say hello.\n\n<b>♉️ Taurus. December 4.</b>\n✨ Venus blesses your routine with beauty and ease. Focus on finishing small tasks and creating a cozy, peaceful atmosphere around you.\n<b>TIP OF THE DAY ☝️</b> Treat yourself to a favorite warm pastry.\n\n<b>♊️ Gemini. December 4.</b>\n✨ Your charm is magnetic today, making it ideal for lighthearted conversations. Let go of overthinking and enjoy creative inspiration.\n<b>TIP OF THE DAY ☝️</b> Write down three bright ideas for the weekend.\n\n<b>♋️ Cancer. December 4.</b>\n✨ Home and emotional comfort take center stage. Release old worries and nurture your inner peace through gentle, familiar rituals.\n<b>TIP OF THE DAY ☝️</b> Tidy up one cozy corner of your room.\n\n<b>♌️ Leo. December 4.</b>\n✨ Words carry extra warmth and grace today. Share your appreciation openly, and you will receive genuine support in return.\n<b>TIP OF THE DAY ☝️</b> Give a sincere compliment to a colleague.\n\n<b>♍️ Virgo. December 4.</b>\n✨ A calm, practical energy helps you wrap up financial or work matters. Trust your intuition when evaluating what truly brings you value.\n<b>TIP OF THE DAY ☝️</b> Review your budget and skip one impulse buy.\n\n<b>♎️ Libra. December 4.</b>\n✨ With the Moon in your sign, your natural grace shines brightly. Prioritize your own emotional balance before tending to others' needs.\n<b>TIP OF THE DAY ☝️</b> Spend twenty minutes listening to relaxing music.\n\n<b>♏️ Scorpio. December 4.</b>\n✨ The waning moon encourages quiet reflection and letting go. Trust the unseen process of closure, as it clears space for new growth.\n<b>TIP OF THE DAY ☝️</b> Take a slow walk without checking your phone.\n\n<b>♐️ Sagittarius. December 4.</b>\n✨ Your optimistic spirit attracts friendly support today. Connect with like-minded people, but keep your promises realistic and grounded.\n<b>TIP OF THE DAY ☝️</b> Message an old friend you miss talking to.\n\n<b>♑️ Capricorn. December 4.</b>\n✨ Professional diplomacy opens doors that hard pushing cannot. Balance your high ambitions with a touch of patience and kindness.\n<b>TIP OF THE DAY ☝️</b> Delegate one small task to lighten your load.\n\n<b>♒️ Aquarius. December 4.</b>\n✨ Fresh perspectives arrive through art, books, or inspiring conversations. Step back from daily routines to see the bigger picture.\n<b>TIP OF THE DAY ☝️</b> Read a chapter of an inspiring book tonight.\n\n<b>♓️ Pisces. December 4.</b>\n✨ Deep emotional clarity helps you release lingering doubts. Embrace vulnerability with someone you trust, and let your heart feel light.\n<b>TIP OF THE DAY ☝️</b> Drink herbal tea and journal your feelings.\n\n✨✨✨ <i>True harmony is not the absence of waves, but the quiet wisdom to sail gently through them with an open heart.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fire",
+      "color": "0xFFE63946",
+      "focus": "Tip: Call a loved one just to say hello.",
+      "energy": "84%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Today invites you to soften your pace and listen to your partners. True strength lies in diplomatic compromise rather than rushing ahead.\n\nTIP OF THE DAY ☝️ Call a loved one just to say hello."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Earth",
+      "color": "0xFF2A9D8F",
+      "focus": "Tip: Treat yourself to a favorite warm pastry.",
+      "energy": "80%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Venus blesses your routine with beauty and ease. Focus on finishing small tasks and creating a cozy, peaceful atmosphere around you.\n\nTIP OF THE DAY ☝️ Treat yourself to a favorite warm pastry."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Tip: Write down three bright ideas for the weekend.",
+      "energy": "84%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Your charm is magnetic today, making it ideal for lighthearted conversations. Let go of overthinking and enjoy creative inspiration.\n\nTIP OF THE DAY ☝️ Write down three bright ideas for the weekend."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Water",
+      "color": "0xFF457B9D",
+      "focus": "Tip: Tidy up one cozy corner of your room.",
+      "energy": "74%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Home and emotional comfort take center stage. Release old worries and nurture your inner peace through gentle, familiar rituals.\n\nTIP OF THE DAY ☝️ Tidy up one cozy corner of your room."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fire",
+      "color": "0xFFF4A261",
+      "focus": "Tip: Give a sincere compliment to a colleague.",
+      "energy": "95%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Words carry extra warmth and grace today. Share your appreciation openly, and you will receive genuine support in return.\n\nTIP OF THE DAY ☝️ Give a sincere compliment to a colleague."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Earth",
+      "color": "0xFF588157",
+      "focus": "Tip: Review your budget and skip one impulse buy.",
+      "energy": "78%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ A calm, practical energy helps you wrap up financial or work matters. Trust your intuition when evaluating what truly brings you value.\n\nTIP OF THE DAY ☝️ Review your budget and skip one impulse buy."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Tip: Spend twenty minutes listening to relaxing music.",
+      "energy": "96%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ With the Moon in your sign, your natural grace shines brightly. Prioritize your own emotional balance before tending to others' needs.\n\nTIP OF THE DAY ☝️ Spend twenty minutes listening to relaxing music."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Water",
+      "color": "0xFF9D0208",
+      "focus": "Tip: Take a slow walk without checking your phone.",
+      "energy": "78%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ The waning moon encourages quiet reflection and letting go. Trust the unseen process of closure, as it clears space for new growth.\n\nTIP OF THE DAY ☝️ Take a slow walk without checking your phone."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fire",
+      "color": "0xFFE76F51",
+      "focus": "Tip: Message an old friend you miss talking to.",
+      "energy": "90%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Your optimistic spirit attracts friendly support today. Connect with like-minded people, but keep your promises realistic and grounded.\n\nTIP OF THE DAY ☝️ Message an old friend you miss talking to."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Earth",
+      "color": "0xFF3A5A40",
+      "focus": "Tip: Delegate one small task to lighten your load.",
+      "energy": "76%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Professional diplomacy opens doors that hard pushing cannot. Balance your high ambitions with a touch of patience and kindness.\n\nTIP OF THE DAY ☝️ Delegate one small task to lighten your load."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Tip: Read a chapter of an inspiring book tonight.",
+      "energy": "92%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Fresh perspectives arrive through art, books, or inspiring conversations. Step back from daily routines to see the bigger picture.\n\nTIP OF THE DAY ☝️ Read a chapter of an inspiring book tonight."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Water",
+      "color": "0xFF7209B7",
+      "focus": "Tip: Drink herbal tea and journal your feelings.",
+      "energy": "69%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Deep emotional clarity helps you release lingering doubts. Embrace vulnerability with someone you trust, and let your heart feel light.\n\nTIP OF THE DAY ☝️ Drink herbal tea and journal your feelings."
+    }
+  ],
+  "updated_at": "2026-12-04T04:31:58.264023Z"
+}
