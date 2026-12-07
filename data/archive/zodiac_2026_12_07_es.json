@@ -1,0 +1,151 @@
+{
+  "date": "07.12.2026",
+  "raw_text": "¡Buenos días! ☕️🌿 Que este lunes te reciba con una taza humeante de café o té, una sonrisa serena y la confianza de que el universo acomoda cada pieza a tu favor. Hoy la Luna en Escorpio nos invita a soltar lo que pesa para empezar la semana ligeros. ✨🌅\n\n☀️🌿 <b>Horóscopo para el 7 de diciembre (Lunes)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 7 de diciembre.</b>\n✨ Tu energía busca profundidad hoy; evita las prisas y escucha lo que tu intuición intenta decirte en silencio. Es un buen momento para cerrar ciclos pendientes con calma.\n<b>CONSEJO DEL DÍA ☝️</b> Termina una tarea olvidada antes del mediodía.\n\n<b>♉️ Tauro. 7 de diciembre.</b>\n✨ Las relaciones cercanas requieren tu atención genuina y empatía. Deja de lado la terquedad y permite que el diálogo sincero fortalezca tus vínculos más importantes.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha sin interrumpir a alguien cercano hoy.\n\n<b>♊️ Géminis. 7 de diciembre.</b>\n✨ Tu mente ágil necesita orden para no dispersarse. Organiza tus prioridades laborales y cuida tu descanso, pues el cuerpo te pedirá una pausa reparadora por la tarde.\n<b>CONSEJO DEL DÍA ☝️</b> Anota tus tres prioridades y cúmplelas hoy.\n\n<b>♋️ Cáncer. 7 de diciembre.</b>\n✨ La sensibilidad lunar potencia tu creatividad y tu magnetismo personal. Confía en tus corazonadas para tomar decisiones afectivas y date permiso para disfrutar sin culpas.\n<b>CONSEJO DEL DÍA ☝️</b> Dedica veinte minutos a tu pasatiempo favorito.\n\n<b>♌️ Leo. 7 de diciembre.</b>\n✨ El hogar y la familia reclaman tu calidez. Resolver un asunto doméstico pendiente te dará una gran sensación de paz interior y estabilidad para toda la semana.\n<b>CONSEJO DEL DÍA ☝️</b> Ordena un rincón de tu casa hoy.\n\n<b>♍️ Virgo. 7 de diciembre.</b>\n✨ Tus palabras tienen un peso especial hoy; úsalas con amabilidad y precisión. Es una jornada excelente para negociar, estudiar o aclarar un malentendido reciente.\n<b>CONSEJO DEL DÍA ☝️</b> Envía ese mensaje amable que has postergado.\n\n<b>♎️ Libra. 7 de diciembre.</b>\n✨ Valora tu esfuerzo y pon límites claros en lo económico o laboral. La armonía llega cuando reconoces lo que mereces y dejas de ceder por simple compromiso.\n<b>CONSEJO DEL DÍA ☝️</b> Revisa tus gastos y evita compras impulsivas.\n\n<b>♏️ Escorpio. 7 de diciembre.</b>\n✨ Con la Luna en tu signo, tu intuición está afilada y tu presencia se siente magnética. Aprovecha esta fuerza para renovarte por dentro y soltar viejos rencores.\n<b>CONSEJO DEL DÍA ☝️</b> Respira hondo y suelta una preocupación antigua.\n\n<b>♐️ Sagitario. 7 de diciembre.</b>\n✨ El Sol te ilumina, pero hoy conviene bajar el ritmo y observar desde la calma. Un momento de introspección te revelará la respuesta que tanto estabas buscando.\n<b>CONSEJO DEL DÍA ☝️</b> Regálate diez minutos de silencio absoluto hoy.\n\n<b>♑️ Capricornio. 7 de diciembre.</b>\n✨ Tus proyectos avanzan mejor cuando compartes la carga con personas de confianza. Una conversación con un amigo o colega te abrirá una perspectiva muy útil.\n<b>CONSEJO DEL DÍA ☝️</b> Pide apoyo en una tarea que te pese.\n\n<b>♒️ Acuario. 7 de diciembre.</b>\n✨ Tu enfoque profesional destaca hoy; confía en tus ideas originales aunque parezcan distintas. Mantén la serenidad frente a los cambios de última hora en la agenda.\n<b>CONSEJO DEL DÍA ☝️</b> Propón esa idea nueva en tu trabajo.\n\n<b>♓️ Piscis. 7 de diciembre.</b>\n✨ Sientes el impulso de mirar más allá de la rutina diaria. Un libro, una charla inspiradora o un plan futuro renovarán tu esperanza y tu paz mental.\n<b>CONSEJO DEL DÍA ☝️</b> Aprende algo nuevo que despierte tu curiosidad.\n\n✨✨✨ <i>La verdadera fuerza del agua no está en golpear la roca, sino en saber rodearla con paciencia hasta encontrar su propio cauce hacia el mar.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Termina una tarea olvidada antes del mediodía.",
+      "energy": "90%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Tu energía busca profundidad hoy; evita las prisas y escucha lo que tu intuición intenta decirte en silencio. Es un buen momento para cerrar ciclos pendientes con calma.\n\nCONSEJO DEL DÍA ☝️ Termina una tarea olvidada antes del mediodía."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Escucha sin interrumpir a alguien cercano hoy.",
+      "energy": "74%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Las relaciones cercanas requieren tu atención genuina y empatía. Deja de lado la terquedad y permite que el diálogo sincero fortalezca tus vínculos más importantes.\n\nCONSEJO DEL DÍA ☝️ Escucha sin interrumpir a alguien cercano hoy."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Anota tus tres prioridades y cúmplelas hoy.",
+      "energy": "71%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Tu mente ágil necesita orden para no dispersarse. Organiza tus prioridades laborales y cuida tu descanso, pues el cuerpo te pedirá una pausa reparadora por la tarde.\n\nCONSEJO DEL DÍA ☝️ Anota tus tres prioridades y cúmplelas hoy."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Dedica veinte minutos a tu pasatiempo favorito.",
+      "energy": "93%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ La sensibilidad lunar potencia tu creatividad y tu magnetismo personal. Confía en tus corazonadas para tomar decisiones afectivas y date permiso para disfrutar sin culpas.\n\nCONSEJO DEL DÍA ☝️ Dedica veinte minutos a tu pasatiempo favorito."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Ordena un rincón de tu casa hoy.",
+      "energy": "84%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ El hogar y la familia reclaman tu calidez. Resolver un asunto doméstico pendiente te dará una gran sensación de paz interior y estabilidad para toda la semana.\n\nCONSEJO DEL DÍA ☝️ Ordena un rincón de tu casa hoy."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Envía ese mensaje amable que has postergado.",
+      "energy": "83%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Tus palabras tienen un peso especial hoy; úsalas con amabilidad y precisión. Es una jornada excelente para negociar, estudiar o aclarar un malentendido reciente.\n\nCONSEJO DEL DÍA ☝️ Envía ese mensaje amable que has postergado."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Revisa tus gastos y evita compras impulsivas.",
+      "energy": "83%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Valora tu esfuerzo y pon límites claros en lo económico o laboral. La armonía llega cuando reconoces lo que mereces y dejas de ceder por simple compromiso.\n\nCONSEJO DEL DÍA ☝️ Revisa tus gastos y evita compras impulsivas."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Respira hondo y suelta una preocupación antigua.",
+      "energy": "91%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Con la Luna en tu signo, tu intuición está afilada y tu presencia se siente magnética. Aprovecha esta fuerza para renovarte por dentro y soltar viejos rencores.\n\nCONSEJO DEL DÍA ☝️ Respira hondo y suelta una preocupación antigua."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Regálate diez minutos de silencio absoluto hoy.",
+      "energy": "85%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ El Sol te ilumina, pero hoy conviene bajar el ritmo y observar desde la calma. Un momento de introspección te revelará la respuesta que tanto estabas buscando.\n\nCONSEJO DEL DÍA ☝️ Regálate diez minutos de silencio absoluto hoy."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Pide apoyo en una tarea que te pese.",
+      "energy": "87%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Tus proyectos avanzan mejor cuando compartes la carga con personas de confianza. Una conversación con un amigo o colega te abrirá una perspectiva muy útil.\n\nCONSEJO DEL DÍA ☝️ Pide apoyo en una tarea que te pese."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Propón esa idea nueva en tu trabajo.",
+      "energy": "73%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Tu enfoque profesional destaca hoy; confía en tus ideas originales aunque parezcan distintas. Mantén la serenidad frente a los cambios de última hora en la agenda.\n\nCONSEJO DEL DÍA ☝️ Propón esa idea nueva en tu trabajo."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Aprende algo nuevo que despierte tu curiosidad.",
+      "energy": "82%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Sientes el impulso de mirar más allá de la rutina diaria. Un libro, una charla inspiradora o un plan futuro renovarán tu esperanza y tu paz mental.\n\nCONSEJO DEL DÍA ☝️ Aprende algo nuevo que despierte tu curiosidad."
+    }
+  ],
+  "updated_at": "2026-12-07T04:31:57.637951Z"
+}

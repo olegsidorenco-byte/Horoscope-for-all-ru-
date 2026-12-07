@@ -1,0 +1,151 @@
+{
+  "date": "07.12.2026",
+  "raw_text": "Guten Morgen! Möge eine warme Tasse Kaffee oder Tee dir heute sanfte Energie schenken. Starte mit einem Lächeln und tiefem Vertrauen in diesen besonderen Montag. ☀️☕️🌿\n\n☀️🌿 <b>Horoskop für den 7. Dezember (Montag)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Widder. 7. Dezember.</b>\n✨ Tiefe Gefühle zeigen dir, was du loslassen darfst. Deine innere Stärke wächst, wenn du Altes verabschiedest.\n<b>TIPP DES TAGES ☝️</b> Sortiere heute eine alte Schublade komplett aus.\n\n<b>♉️ Stier. 7. Dezember.</b>\n✨ Du spürst heute feine Zwischentöne im Miteinander. Vertraue deiner Intuition, statt alles zu zerdenken.\n<b>TIPP DES TAGES ☝️</b> Schenke einem lieben Menschen ein offenes Ohr.\n\n<b>♊️ Zwillinge. 7. Dezember.</b>\n✨ Dein Geist sucht nach tieferem Sinn im Alltag. Ein ehrliches Gespräch kann heute überraschend heilsam sein.\n<b>TIPP DES TAGES ☝️</b> Schreibe drei Dinge auf, die dich aktuell belasten.\n\n<b>♋️ Krebs. 7. Dezember.</b>\n✨ Die Mondenergie schenkt dir große Empathie und Kreativität. Lass dich von deinen Gefühlen sanft leiten.\n<b>TIPP DES TAGES ☝️</b> Gönne dir abends eine halbe Stunde absolute Stille.\n\n<b>♌️ Löwe. 7. Dezember.</b>\n✨ Zu Hause wartet heute wichtige Seelenarbeit auf dich. Wenn du Schwäche zulässt, zeigst du wahre Größe.\n<b>TIPP DES TAGES ☝️</b> Zünde heute Abend eine Kerze für inneren Frieden an.\n\n<b>♍️ Jungfrau. 7. Dezember.</b>\n✨ Deine Worte haben heute besondere Tiefe und Überzeugungskraft. Nutze diesen Tag für klärende Botschaften.\n<b>TIPP DES TAGES ☝️</b> Beende ein aufgeschobenes Gespräch mit viel Herz.\n\n<b>♎️ Waage. 7. Dezember.</b>\n✨ Du erkennst heute klar, was dir wirklich wertvoll ist. Löse dich sanft von unnötigen Verpflichtungen.\n<b>TIPP DES TAGES ☝️</b> Prüfe deine Ausgaben und spare heute bewusst.\n\n<b>♏️ Skorpion. 7. Dezember.</b>\n✨ Der Mond in deinem Zeichen schenkt dir magnetische Ausstrahlung. Spüre deine Kraft und setze klare Grenzen.\n<b>TIPP DES TAGES ☝️</b> Trinke viel Wasser und atme tief durch.\n\n<b>♐️ Schütze. 7. Dezember.</b>\n✨ Hinter den Kulissen reift eine wichtige Erkenntnis. Nimm dir Zeit für Rückzug, bevor du neu durchstartest.\n<b>TIPP DES TAGES ☝️</b> Mache heute einen kurzen Spaziergang ganz allein.\n\n<b>♑️ Steinbock. 7. Dezember.</b>\n✨ Alte Freundschaften oder Pläne zeigen ihr wahres Gesicht. Halte nur an dem fest, was dich wirklich nährt.\n<b>TIPP DES TAGES ☝️</b> Melde dich bei einem Menschen, der dir guttut.\n\n<b>♒️ Wassermann. 7. Dezember.</b>\n✨ Beruflich wünschst du dir heute echte Tiefe. Vertraue deinem inneren Kompass für den nächsten Schritt.\n<b>TIPP DES TAGES ☝️</b> Notiere eine mutige Idee für deine Zukunft.\n\n<b>♓️ Fische. 7. Dezember.</b>\n✨ Deine Intuition schlägt heute weite Brücken. Ein Traum oder ein Zeichen weist dir sanft den richtigen Weg.\n<b>TIPP DES TAGES ☝️</b> Lies vor dem Schlafen ein paar inspirierende Zeilen.\n\n✨✨✨ <i>Wie der abnehmende Mond uns lehrt: Nur wer die alten Blätter loslässt, schafft Raum für das neue Licht, das bereits am Horizont wartet.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Widder",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feuer",
+      "color": "0xFFE63946",
+      "focus": "Tipp: Sortiere heute eine alte Schublade komplett aus.",
+      "energy": "90%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Tiefe Gefühle zeigen dir, was du loslassen darfst. Deine innere Stärke wächst, wenn du Altes verabschiedest.\n\nTIPP DES TAGES ☝️ Sortiere heute eine alte Schublade komplett aus."
+    },
+    {
+      "id": "taurus",
+      "name": "Stier",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Erde",
+      "color": "0xFF2A9D8F",
+      "focus": "Tipp: Schenke einem lieben Menschen ein offenes Ohr.",
+      "energy": "74%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Du spürst heute feine Zwischentöne im Miteinander. Vertraue deiner Intuition, statt alles zu zerdenken.\n\nTIPP DES TAGES ☝️ Schenke einem lieben Menschen ein offenes Ohr."
+    },
+    {
+      "id": "gemini",
+      "name": "Zwillinge",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Luft",
+      "color": "0xFFE9C46A",
+      "focus": "Tipp: Schreibe drei Dinge auf, die dich aktuell belasten.",
+      "energy": "71%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Dein Geist sucht nach tieferem Sinn im Alltag. Ein ehrliches Gespräch kann heute überraschend heilsam sein.\n\nTIPP DES TAGES ☝️ Schreibe drei Dinge auf, die dich aktuell belasten."
+    },
+    {
+      "id": "cancer",
+      "name": "Krebs",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Wasser",
+      "color": "0xFF457B9D",
+      "focus": "Tipp: Gönne dir abends eine halbe Stunde absolute Stille.",
+      "energy": "93%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Die Mondenergie schenkt dir große Empathie und Kreativität. Lass dich von deinen Gefühlen sanft leiten.\n\nTIPP DES TAGES ☝️ Gönne dir abends eine halbe Stunde absolute Stille."
+    },
+    {
+      "id": "leo",
+      "name": "Löwe",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feuer",
+      "color": "0xFFF4A261",
+      "focus": "Tipp: Zünde heute Abend eine Kerze für inneren Frieden an.",
+      "energy": "84%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Zu Hause wartet heute wichtige Seelenarbeit auf dich. Wenn du Schwäche zulässt, zeigst du wahre Größe.\n\nTIPP DES TAGES ☝️ Zünde heute Abend eine Kerze für inneren Frieden an."
+    },
+    {
+      "id": "virgo",
+      "name": "Jungfrau",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Erde",
+      "color": "0xFF588157",
+      "focus": "Tipp: Beende ein aufgeschobenes Gespräch mit viel Herz.",
+      "energy": "83%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Deine Worte haben heute besondere Tiefe und Überzeugungskraft. Nutze diesen Tag für klärende Botschaften.\n\nTIPP DES TAGES ☝️ Beende ein aufgeschobenes Gespräch mit viel Herz."
+    },
+    {
+      "id": "libra",
+      "name": "Waage",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Luft",
+      "color": "0xFFA8DADC",
+      "focus": "Tipp: Prüfe deine Ausgaben und spare heute bewusst.",
+      "energy": "83%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Du erkennst heute klar, was dir wirklich wertvoll ist. Löse dich sanft von unnötigen Verpflichtungen.\n\nTIPP DES TAGES ☝️ Prüfe deine Ausgaben und spare heute bewusst."
+    },
+    {
+      "id": "scorpio",
+      "name": "Skorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Wasser",
+      "color": "0xFF9D0208",
+      "focus": "Tipp: Trinke viel Wasser und atme tief durch.",
+      "energy": "91%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Der Mond in deinem Zeichen schenkt dir magnetische Ausstrahlung. Spüre deine Kraft und setze klare Grenzen.\n\nTIPP DES TAGES ☝️ Trinke viel Wasser und atme tief durch."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Schütze",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feuer",
+      "color": "0xFFE76F51",
+      "focus": "Tipp: Mache heute einen kurzen Spaziergang ganz allein.",
+      "energy": "85%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Hinter den Kulissen reift eine wichtige Erkenntnis. Nimm dir Zeit für Rückzug, bevor du neu durchstartest.\n\nTIPP DES TAGES ☝️ Mache heute einen kurzen Spaziergang ganz allein."
+    },
+    {
+      "id": "capricorn",
+      "name": "Steinbock",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Erde",
+      "color": "0xFF3A5A40",
+      "focus": "Tipp: Melde dich bei einem Menschen, der dir guttut.",
+      "energy": "87%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Alte Freundschaften oder Pläne zeigen ihr wahres Gesicht. Halte nur an dem fest, was dich wirklich nährt.\n\nTIPP DES TAGES ☝️ Melde dich bei einem Menschen, der dir guttut."
+    },
+    {
+      "id": "aquarius",
+      "name": "Wassermann",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Luft",
+      "color": "0xFF00B4D8",
+      "focus": "Tipp: Notiere eine mutige Idee für deine Zukunft.",
+      "energy": "73%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Beruflich wünschst du dir heute echte Tiefe. Vertraue deinem inneren Kompass für den nächsten Schritt.\n\nTIPP DES TAGES ☝️ Notiere eine mutige Idee für deine Zukunft."
+    },
+    {
+      "id": "pisces",
+      "name": "Fische",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Wasser",
+      "color": "0xFF7209B7",
+      "focus": "Tipp: Lies vor dem Schlafen ein paar inspirierende Zeilen.",
+      "energy": "82%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Deine Intuition schlägt heute weite Brücken. Ein Traum oder ein Zeichen weist dir sanft den richtigen Weg.\n\nTIPP DES TAGES ☝️ Lies vor dem Schlafen ein paar inspirierende Zeilen."
+    }
+  ],
+  "updated_at": "2026-12-07T04:32:13.093990Z"
+}
