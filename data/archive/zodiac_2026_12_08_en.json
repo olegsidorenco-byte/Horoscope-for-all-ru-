@@ -1,0 +1,151 @@
+{
+  "date": "08.12.2026",
+  "raw_text": "Good morning, dear friends! Wrap yourself in warmth, sip your favorite coffee or tea, and greet this crisp Tuesday with a gentle smile. Today's New Moon in Sagittarius invites you to release the old and trust the universe's new chapter. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope for December 8 (Tuesday)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. December 8.</b>\n✨ Mars fuels your drive, while the New Moon in Sagittarius sparks bold visions. Channel your fiery energy into clearing mental clutter before launching anything new.\n<b>TIP OF THE DAY ☝️</b> Write down three big goals for next month.\n\n<b>♉️ Taurus. December 8.</b>\n✨ Today asks you to soften your grip on routine and welcome fresh perspectives. Quiet reflection brings clarity on financial or emotional investments.\n<b>TIP OF THE DAY ☝️</b> Declutter one small drawer or workspace tonight.\n\n<b>♊️ Gemini. December 8.</b>\n✨ With the New Moon illuminating your partnership zone, honest conversations flow easily. Listen deeply to others; a casual chat may spark a brilliant idea.\n<b>TIP OF THE DAY ☝️</b> Send a warm message to an old friend.\n\n<b>♋️ Cancer. December 8.</b>\n✨ Your intuition is heightened, urging you to prioritize self-care and daily harmony. Let go of lingering worries and create a peaceful rhythm for your body.\n<b>TIP OF THE DAY ☝️</b> Take a 15-minute walk without your phone.\n\n<b>♌️ Leo. December 8.</b>\n✨ Creative fire meets Sagittarian optimism, making this a wonderful day for joyful self-expression. Allow yourself to dream big without overthinking the details.\n<b>TIP OF THE DAY ☝️</b> Spend twenty minutes on a favorite hobby.\n\n<b>♍️ Virgo. December 8.</b>\n✨ Home and inner foundations take center stage under today's New Moon. Release perfectionism and focus on what genuinely makes your space feel safe and cozy.\n<b>TIP OF THE DAY ☝️</b> Light a candle and enjoy a quiet evening.\n\n<b>♎️ Libra. December 8.</b>\n✨ Your words carry extra warmth and diplomatic grace today. It is an ideal moment to forgive past misunderstandings and open your mind to new learning.\n<b>TIP OF THE DAY ☝️</b> Read ten pages of an inspiring book.\n\n<b>♏️ Scorpio. December 8.</b>\n✨ Mars empowers your focus on personal values and inner worth. Trust your instincts regarding resources, and release any scarcity mindset holding you back.\n<b>TIP OF THE DAY ☝️</b> Review your budget with calm, grateful eyes.\n\n<b>♐️ Sagittarius. December 8.</b>\n✨ Happy New Moon in your sign! This is your personal cosmic reset, offering renewed confidence and clarity. Step forward with an open heart and boundless curiosity.\n<b>TIP OF THE DAY ☝️</b> Set one bold intention for your new year.\n\n<b>♑️ Capricorn. December 8.</b>\n✨ The 30th lunar day invites you to pause, rest, and tie up loose ends behind the scenes. Solitude today will recharge your ambition for tomorrow's climb.\n<b>TIP OF THE DAY ☝️</b> Go to bed thirty minutes earlier tonight.\n\n<b>♒️ Aquarius. December 8.</b>\n✨ Community and shared dreams shine brightly today. Connect with like-minded people who inspire your vision, and let go of outdated social obligations.\n<b>TIP OF THE DAY ☝️</b> Share a kind compliment with a colleague today.\n\n<b>♓️ Pisces. December 8.</b>\n✨ Career aspirations and inner purpose align under this Sagittarian New Moon. Trust your subtle guidance; a quiet shift in attitude opens new doors.\n<b>TIP OF THE DAY ☝️</b> Visualize your ideal day for five quiet minutes.\n\n✨✨✨ <i>Just as the dark sky of the New Moon holds the promise of every star, your quietest moments hold the seeds of your brightest future.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fire",
+      "color": "0xFFE63946",
+      "focus": "Tip: Write down three big goals for next month.",
+      "energy": "97%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Mars fuels your drive, while the New Moon in Sagittarius sparks bold visions. Channel your fiery energy into clearing mental clutter before launching anything new.\n\nTIP OF THE DAY ☝️ Write down three big goals for next month."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Earth",
+      "color": "0xFF2A9D8F",
+      "focus": "Tip: Declutter one small drawer or workspace tonight.",
+      "energy": "78%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Today asks you to soften your grip on routine and welcome fresh perspectives. Quiet reflection brings clarity on financial or emotional investments.\n\nTIP OF THE DAY ☝️ Declutter one small drawer or workspace tonight."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Tip: Send a warm message to an old friend.",
+      "energy": "68%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ With the New Moon illuminating your partnership zone, honest conversations flow easily. Listen deeply to others; a casual chat may spark a brilliant idea.\n\nTIP OF THE DAY ☝️ Send a warm message to an old friend."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Water",
+      "color": "0xFF457B9D",
+      "focus": "Tip: Take a 15-minute walk without your phone.",
+      "energy": "84%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Your intuition is heightened, urging you to prioritize self-care and daily harmony. Let go of lingering worries and create a peaceful rhythm for your body.\n\nTIP OF THE DAY ☝️ Take a 15-minute walk without your phone."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fire",
+      "color": "0xFFF4A261",
+      "focus": "Tip: Spend twenty minutes on a favorite hobby.",
+      "energy": "97%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Creative fire meets Sagittarian optimism, making this a wonderful day for joyful self-expression. Allow yourself to dream big without overthinking the details.\n\nTIP OF THE DAY ☝️ Spend twenty minutes on a favorite hobby."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Earth",
+      "color": "0xFF588157",
+      "focus": "Tip: Light a candle and enjoy a quiet evening.",
+      "energy": "76%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Home and inner foundations take center stage under today's New Moon. Release perfectionism and focus on what genuinely makes your space feel safe and cozy.\n\nTIP OF THE DAY ☝️ Light a candle and enjoy a quiet evening."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Tip: Read ten pages of an inspiring book.",
+      "energy": "86%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Your words carry extra warmth and diplomatic grace today. It is an ideal moment to forgive past misunderstandings and open your mind to new learning.\n\nTIP OF THE DAY ☝️ Read ten pages of an inspiring book."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Water",
+      "color": "0xFF9D0208",
+      "focus": "Tip: Review your budget with calm, grateful eyes.",
+      "energy": "82%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Mars empowers your focus on personal values and inner worth. Trust your instincts regarding resources, and release any scarcity mindset holding you back.\n\nTIP OF THE DAY ☝️ Review your budget with calm, grateful eyes."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fire",
+      "color": "0xFFE76F51",
+      "focus": "Tip: Set one bold intention for your new year.",
+      "energy": "94%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Happy New Moon in your sign! This is your personal cosmic reset, offering renewed confidence and clarity. Step forward with an open heart and boundless curiosity.\n\nTIP OF THE DAY ☝️ Set one bold intention for your new year."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Earth",
+      "color": "0xFF3A5A40",
+      "focus": "Tip: Go to bed thirty minutes earlier tonight.",
+      "energy": "84%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ The 30th lunar day invites you to pause, rest, and tie up loose ends behind the scenes. Solitude today will recharge your ambition for tomorrow's climb.\n\nTIP OF THE DAY ☝️ Go to bed thirty minutes earlier tonight."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Tip: Share a kind compliment with a colleague today.",
+      "energy": "80%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Community and shared dreams shine brightly today. Connect with like-minded people who inspire your vision, and let go of outdated social obligations.\n\nTIP OF THE DAY ☝️ Share a kind compliment with a colleague today."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Water",
+      "color": "0xFF7209B7",
+      "focus": "Tip: Visualize your ideal day for five quiet minutes.",
+      "energy": "69%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Career aspirations and inner purpose align under this Sagittarian New Moon. Trust your subtle guidance; a quiet shift in attitude opens new doors.\n\nTIP OF THE DAY ☝️ Visualize your ideal day for five quiet minutes."
+    }
+  ],
+  "updated_at": "2026-12-08T04:31:46.464792Z"
+}

@@ -1,0 +1,151 @@
+{
+  "date": "08.12.2026",
+  "raw_text": "Bonjour à tous ! Que ce mardi s'ouvre sur la douceur d'un café chaud, un sourire sincère et une confiance sereine en la vie. En ce jour de Nouvelle Lune en Sagittaire, accueillez l'énergie neuve avec enthousiasme et clarté. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope du 8 décembre (Mardi)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Bélier. 8 décembre.</b>\n✨ L'énergie de Mars et la Nouvelle Lune ravivent votre élan intérieur. C'est le moment idéal pour clarifier vos objectifs sans précipitation.\n<b>CONSEIL DU JOUR ☝️</b> Notez trois projets prioritaires pour ce nouveau cycle.\n\n<b>♉️ Taureau. 8 décembre.</b>\n✨ Votre besoin de stabilité s'accorde avec une envie d'exploration intérieure. Lâchez prise sur les petits imprévus pour préserver votre calme.\n<b>CONSEIL DU JOUR ☝️</b> Offrez-vous une pause gourmande loin des écrans.\n\n<b>♊️ Gémeaux. 8 décembre.</b>\n✨ Les échanges sont favorisés et vos idées circulent avec fluidité. Écoutez autant que vous parlez pour nourrir vos liens précieux.\n<b>CONSEIL DU JOUR ☝️</b> Appelez un proche pour partager une bonne nouvelle.\n\n<b>♋️ Cancer. 8 décembre.</b>\n✨ Cette Nouvelle Lune vous invite à réorganiser votre quotidien avec douceur. Prenez soin de votre équilibre émotionnel avant d'aider les autres.\n<b>CONSEIL DU JOUR ☝️</b> Rangez votre espace de travail pour apaiser votre esprit.\n\n<b>♌️ Lion. 8 décembre.</b>\n✨ Votre créativité rayonne et attire des opportunités inspirantes. Exprimez vos envies avec authenticité, sans chercher l'approbation extérieure.\n<b>CONSEIL DU JOUR ☝️</b> Consacrez vingt minutes à une passion personnelle.\n\n<b>♍️ Vierge. 8 décembre.</b>\n✨ Le climat astral vous pousse à alléger votre charge mentale. Faites confiance à votre intuition plutôt qu'à l'analyse excessive.\n<b>CONSEIL DU JOUR ☝️</b> Déléguez une tâche qui vous pèse aujourd'hui.\n\n<b>♎️ Balance. 8 décembre.</b>\n✨ Vos relations gagnent en profondeur grâce à votre diplomatie naturelle. Une discussion franche dissipera un léger malentendu.\n<b>CONSEIL DU JOUR ☝️</b> Exprimez un compliment sincère à un collègue.\n\n<b>♏️ Scorpion. 8 décembre.</b>\n✨ Votre lucidité vous permet de voir l'essentiel derrière les apparences. Utilisez cette force pour poser des limites saines et respectueuses.\n<b>CONSEIL DU JOUR ☝️</b> Faites le tri dans vos engagements de la semaine.\n\n<b>♐️ Sagittaire. 8 décembre.</b>\n✨ La Nouvelle Lune dans votre signe marque un véritable renouveau personnel. Osez rêver grand tout en gardant les pieds sur terre.\n<b>CONSEIL DU JOUR ☝️</b> Formulez un vœu clair pour les prochains mois.\n\n<b>♑️ Capricorne. 8 décembre.</b>\n✨ Un besoin de retrait constructif se fait sentir. Accordez-vous ce temps de silence pour recharger vos batteries et affiner votre stratégie.\n<b>CONSEIL DU JOUR ☝️</b> Marchez dix minutes en plein air sans téléphone.\n\n<b>♒️ Verseau. 8 décembre.</b>\n✨ Vos projets collectifs prennent une tournure stimulante. Votre originalité est votre meilleur atout pour fédérer autour de vos idées.\n<b>CONSEIL DU JOUR ☝️</b> Partagez votre vision lors d'une réunion d'équipe.\n\n<b>♓️ Poissons. 8 décembre.</b>\n✨ Votre sensibilité vous guide avec justesse dans vos choix professionnels. Ne doutez pas de la valeur de votre intuition aujourd'hui.\n<b>CONSEIL DU JOUR ☝️</b> Écoutez votre première impression avant de décider.\n\n✨✨✨ <i>La véritable paix naît lorsque l'on cesse de lutter contre le courant pour faire confiance à la direction du fleuve. Chaque nouveau départ commence par un pas serein.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Bélier",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feu",
+      "color": "0xFFE63946",
+      "focus": "Conseil: Notez trois projets prioritaires pour ce nouveau cycle.",
+      "energy": "97%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ L'énergie de Mars et la Nouvelle Lune ravivent votre élan intérieur. C'est le moment idéal pour clarifier vos objectifs sans précipitation.\n\nCONSEIL DU JOUR ☝️ Notez trois projets prioritaires pour ce nouveau cycle."
+    },
+    {
+      "id": "taurus",
+      "name": "Taureau",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Terre",
+      "color": "0xFF2A9D8F",
+      "focus": "Conseil: Offrez-vous une pause gourmande loin des écrans.",
+      "energy": "78%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Votre besoin de stabilité s'accorde avec une envie d'exploration intérieure. Lâchez prise sur les petits imprévus pour préserver votre calme.\n\nCONSEIL DU JOUR ☝️ Offrez-vous une pause gourmande loin des écrans."
+    },
+    {
+      "id": "gemini",
+      "name": "Gémeaux",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Conseil: Appelez un proche pour partager une bonne nouvelle.",
+      "energy": "68%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Les échanges sont favorisés et vos idées circulent avec fluidité. Écoutez autant que vous parlez pour nourrir vos liens précieux.\n\nCONSEIL DU JOUR ☝️ Appelez un proche pour partager une bonne nouvelle."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Eau",
+      "color": "0xFF457B9D",
+      "focus": "Conseil: Rangez votre espace de travail pour apaiser votre esprit.",
+      "energy": "84%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Cette Nouvelle Lune vous invite à réorganiser votre quotidien avec douceur. Prenez soin de votre équilibre émotionnel avant d'aider les autres.\n\nCONSEIL DU JOUR ☝️ Rangez votre espace de travail pour apaiser votre esprit."
+    },
+    {
+      "id": "leo",
+      "name": "Lion",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feu",
+      "color": "0xFFF4A261",
+      "focus": "Conseil: Consacrez vingt minutes à une passion personnelle.",
+      "energy": "97%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Votre créativité rayonne et attire des opportunités inspirantes. Exprimez vos envies avec authenticité, sans chercher l'approbation extérieure.\n\nCONSEIL DU JOUR ☝️ Consacrez vingt minutes à une passion personnelle."
+    },
+    {
+      "id": "virgo",
+      "name": "Vierge",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Terre",
+      "color": "0xFF588157",
+      "focus": "Conseil: Déléguez une tâche qui vous pèse aujourd'hui.",
+      "energy": "76%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Le climat astral vous pousse à alléger votre charge mentale. Faites confiance à votre intuition plutôt qu'à l'analyse excessive.\n\nCONSEIL DU JOUR ☝️ Déléguez une tâche qui vous pèse aujourd'hui."
+    },
+    {
+      "id": "libra",
+      "name": "Balance",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Conseil: Exprimez un compliment sincère à un collègue.",
+      "energy": "86%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Vos relations gagnent en profondeur grâce à votre diplomatie naturelle. Une discussion franche dissipera un léger malentendu.\n\nCONSEIL DU JOUR ☝️ Exprimez un compliment sincère à un collègue."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Eau",
+      "color": "0xFF9D0208",
+      "focus": "Conseil: Faites le tri dans vos engagements de la semaine.",
+      "energy": "82%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Votre lucidité vous permet de voir l'essentiel derrière les apparences. Utilisez cette force pour poser des limites saines et respectueuses.\n\nCONSEIL DU JOUR ☝️ Faites le tri dans vos engagements de la semaine."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittaire",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feu",
+      "color": "0xFFE76F51",
+      "focus": "Conseil: Formulez un vœu clair pour les prochains mois.",
+      "energy": "94%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ La Nouvelle Lune dans votre signe marque un véritable renouveau personnel. Osez rêver grand tout en gardant les pieds sur terre.\n\nCONSEIL DU JOUR ☝️ Formulez un vœu clair pour les prochains mois."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorne",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Terre",
+      "color": "0xFF3A5A40",
+      "focus": "Conseil: Marchez dix minutes en plein air sans téléphone.",
+      "energy": "84%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Un besoin de retrait constructif se fait sentir. Accordez-vous ce temps de silence pour recharger vos batteries et affiner votre stratégie.\n\nCONSEIL DU JOUR ☝️ Marchez dix minutes en plein air sans téléphone."
+    },
+    {
+      "id": "aquarius",
+      "name": "Verseau",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Conseil: Partagez votre vision lors d'une réunion d'équipe.",
+      "energy": "80%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Vos projets collectifs prennent une tournure stimulante. Votre originalité est votre meilleur atout pour fédérer autour de vos idées.\n\nCONSEIL DU JOUR ☝️ Partagez votre vision lors d'une réunion d'équipe."
+    },
+    {
+      "id": "pisces",
+      "name": "Poissons",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Eau",
+      "color": "0xFF7209B7",
+      "focus": "Conseil: Écoutez votre première impression avant de décider.",
+      "energy": "69%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Votre sensibilité vous guide avec justesse dans vos choix professionnels. Ne doutez pas de la valeur de votre intuition aujourd'hui.\n\nCONSEIL DU JOUR ☝️ Écoutez votre première impression avant de décider."
+    }
+  ],
+  "updated_at": "2026-12-08T04:32:16.570062Z"
+}

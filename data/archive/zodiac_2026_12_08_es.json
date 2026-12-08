@@ -1,0 +1,151 @@
+{
+  "date": "08.12.2026",
+  "raw_text": "¡Buenos días! ☀️☕️🌿 Que el aroma de tu café matutino despierte tu entusiasmo y una sonrisa ilumine tu camino. Hoy la Luna Nueva en Sagitario nos invita a sembrar intenciones con confianza y alegría.\n\n☀️🌿 <b>Horóscopo para el 8 de diciembre (Martes)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 8 de diciembre.</b>\n✨ La energía de Marte te impulsa a cerrar ciclos con valentía. Es un momento ideal para visualizar nuevos horizontes y soltar viejas cargas emocionales.\n<b>CONSEJO DEL DÍA ☝️</b> Escribe tres metas claras para el próximo año.\n\n<b>♉️ Tauro. 8 de diciembre.</b>\n✨ El novilunio te invita a revisar tus recursos compartidos y a confiar más en los demás. Una conversación sincera traerá alivio y mayor estabilidad.\n<b>CONSEJO DEL DÍA ☝️</b> Agradece en silencio por todo lo que ya tienes.\n\n<b>♊️ Géminis. 8 de diciembre.</b>\n✨ Tu mente brilla con claridad para renovar acuerdos importantes. La empatía será tu mejor herramienta para fortalecer vínculos afectivos y laborales.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha sin interrumpir a quien te hable hoy.\n\n<b>♋️ Cáncer. 8 de diciembre.</b>\n✨ Hoy es un día propicio para cuidar tu bienestar físico y organizar tu rutina. Pequeños cambios en tus hábitos diarios generarán una gran paz interior.\n<b>CONSEJO DEL DÍA ☝️</b> Bebe suficiente agua y estira tu cuerpo al despertar.\n\n<b>♌️ Leo. 8 de diciembre.</b>\n✨ La creatividad fluye con fuerza bajo la Luna Nueva en Sagitario. Permítete disfrutar del presente y expresar tus sentimientos sin miedo al qué dirán.\n<b>CONSEJO DEL DÍA ☝️</b> Dedica veinte minutos a tu pasatiempo favorito hoy.\n\n<b>♍️ Virgo. 8 de diciembre.</b>\n✨ Tu hogar y tu mundo interior requieren atención y calma. Ordenar tu espacio físico te ayudará a aclarar tus pensamientos y renovar tu energía vital.\n<b>CONSEJO DEL DÍA ☝️</b> Despeja tu escritorio o mesa antes de empezar.\n\n<b>♎️ Libra. 8 de diciembre.</b>\n✨ Las palabras tienen hoy un poder especial para sanar y unir. Aprovecha esta jornada para aprender algo nuevo o retomar el contacto con alguien querido.\n<b>CONSEJO DEL DÍA ☝️</b> Envía un mensaje cariñoso a un viejo amigo.\n\n<b>♏️ Escorpio. 8 de diciembre.</b>\n✨ El foco está en tu autoestima y en valorar tus propios talentos. Confía en tu intuición para tomar decisiones prácticas que aseguren tu tranquilidad.\n<b>CONSEJO DEL DÍA ☝️</b> Evita compras impulsivas y prioriza lo esencial hoy.\n\n<b>♐️ Sagitario. 8 de diciembre.</b>\n✨ Con el Sol y la Luna Nueva en tu signo, renaces con fuerza y optimismo. Es tu momento de brillar, perdonar el pasado y abrirte a nuevas aventuras.\n<b>CONSEJO DEL DÍA ☝️</b> Da el primer paso hacia ese proyecto personal.\n\n<b>♑️ Capricornio. 8 de diciembre.</b>\n✨ La jornada pide introspección y descanso antes de actuar. Escucha los mensajes de tu intuición en el silencio y suelta el control excesivo.\n<b>CONSEJO DEL DÍA ☝️</b> Regálate diez minutos de respiración profunda y calma.\n\n<b>♒️ Acuario. 8 de diciembre.</b>\n✨ Tus ideales encuentran eco en personas que comparten tu visión. Colaborar en equipo te abrirá puertas inesperadas y llenará tu día de inspiración.\n<b>CONSEJO DEL DÍA ☝️</b> Comparte una idea brillante con alguien de confianza.\n\n<b>♓️ Piscis. 8 de diciembre.</b>\n✨ Tu sensibilidad se alinea con tus metas profesionales. Confía en tu capacidad para liderar con compasión y dar forma a tus sueños más ambiciosos.\n<b>CONSEJO DEL DÍA ☝️</b> Visualiza tu éxito con serenidad durante cinco minutos.\n\n✨✨✨ <i>Como la semilla bajo la tierra en luna nueva, tus sueños solo necesitan silencio, paciencia y confianza para comenzar a germinar.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Escribe tres metas claras para el próximo año.",
+      "energy": "97%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ La energía de Marte te impulsa a cerrar ciclos con valentía. Es un momento ideal para visualizar nuevos horizontes y soltar viejas cargas emocionales.\n\nCONSEJO DEL DÍA ☝️ Escribe tres metas claras para el próximo año."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Agradece en silencio por todo lo que ya tienes.",
+      "energy": "78%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ El novilunio te invita a revisar tus recursos compartidos y a confiar más en los demás. Una conversación sincera traerá alivio y mayor estabilidad.\n\nCONSEJO DEL DÍA ☝️ Agradece en silencio por todo lo que ya tienes."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Escucha sin interrumpir a quien te hable hoy.",
+      "energy": "68%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Tu mente brilla con claridad para renovar acuerdos importantes. La empatía será tu mejor herramienta para fortalecer vínculos afectivos y laborales.\n\nCONSEJO DEL DÍA ☝️ Escucha sin interrumpir a quien te hable hoy."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Bebe suficiente agua y estira tu cuerpo al despertar.",
+      "energy": "84%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Hoy es un día propicio para cuidar tu bienestar físico y organizar tu rutina. Pequeños cambios en tus hábitos diarios generarán una gran paz interior.\n\nCONSEJO DEL DÍA ☝️ Bebe suficiente agua y estira tu cuerpo al despertar."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Dedica veinte minutos a tu pasatiempo favorito hoy.",
+      "energy": "97%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ La creatividad fluye con fuerza bajo la Luna Nueva en Sagitario. Permítete disfrutar del presente y expresar tus sentimientos sin miedo al qué dirán.\n\nCONSEJO DEL DÍA ☝️ Dedica veinte minutos a tu pasatiempo favorito hoy."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Despeja tu escritorio o mesa antes de empezar.",
+      "energy": "76%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Tu hogar y tu mundo interior requieren atención y calma. Ordenar tu espacio físico te ayudará a aclarar tus pensamientos y renovar tu energía vital.\n\nCONSEJO DEL DÍA ☝️ Despeja tu escritorio o mesa antes de empezar."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Envía un mensaje cariñoso a un viejo amigo.",
+      "energy": "86%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Las palabras tienen hoy un poder especial para sanar y unir. Aprovecha esta jornada para aprender algo nuevo o retomar el contacto con alguien querido.\n\nCONSEJO DEL DÍA ☝️ Envía un mensaje cariñoso a un viejo amigo."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Evita compras impulsivas y prioriza lo esencial hoy.",
+      "energy": "82%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ El foco está en tu autoestima y en valorar tus propios talentos. Confía en tu intuición para tomar decisiones prácticas que aseguren tu tranquilidad.\n\nCONSEJO DEL DÍA ☝️ Evita compras impulsivas y prioriza lo esencial hoy."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Da el primer paso hacia ese proyecto personal.",
+      "energy": "94%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Con el Sol y la Luna Nueva en tu signo, renaces con fuerza y optimismo. Es tu momento de brillar, perdonar el pasado y abrirte a nuevas aventuras.\n\nCONSEJO DEL DÍA ☝️ Da el primer paso hacia ese proyecto personal."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Regálate diez minutos de respiración profunda y calma.",
+      "energy": "84%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ La jornada pide introspección y descanso antes de actuar. Escucha los mensajes de tu intuición en el silencio y suelta el control excesivo.\n\nCONSEJO DEL DÍA ☝️ Regálate diez minutos de respiración profunda y calma."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Comparte una idea brillante con alguien de confianza.",
+      "energy": "80%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Tus ideales encuentran eco en personas que comparten tu visión. Colaborar en equipo te abrirá puertas inesperadas y llenará tu día de inspiración.\n\nCONSEJO DEL DÍA ☝️ Comparte una idea brillante con alguien de confianza."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Visualiza tu éxito con serenidad durante cinco minutos.",
+      "energy": "69%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Tu sensibilidad se alinea con tus metas profesionales. Confía en tu capacidad para liderar con compasión y dar forma a tus sueños más ambiciosos.\n\nCONSEJO DEL DÍA ☝️ Visualiza tu éxito con serenidad durante cinco minutos."
+    }
+  ],
+  "updated_at": "2026-12-08T04:31:57.621712Z"
+}
