@@ -1,0 +1,151 @@
+{
+  "date": "09.12.2026",
+  "raw_text": "¡Buenos días, almas luminosas! ☀️☕️🌿 Que este miércoles de Luna Nueva en Sagitario llegue con el aroma del café recién hecho y la certeza de que todo comienza a florecer. Confía en tu intuición y regala una sonrisa al mundo.\n\n☀️🌿 <b>Horóscopo para el 9 de diciembre (Miércoles)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 9 de diciembre.</b>\n✨ La Luna Nueva enciende tu deseo de aventura y expansión. Hoy tus ideas cobran fuerza si las comunicas con claridad y entusiasmo.\n<b>CONSEJO DEL DÍA ☝️</b> Anota tres metas nuevas para este mes.\n\n<b>♉️ Tauro. 9 de diciembre.</b>\n✨ Es un día ideal para soltar cargas emocionales y abrirte a nuevas formas de abundancia. Tu serenidad atraerá acuerdos muy favorables.\n<b>CONSEJO DEL DÍA ☝️</b> Ordena tu escritorio y agradece lo que tienes.\n\n<b>♊️ Géminis. 9 de diciembre.</b>\n✨ Mercurio, tu regente, potencia tus vínculos y conversaciones. Una charla sincera hoy puede transformar una relación o abrir una puerta laboral.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha con atención antes de dar tu opinión.\n\n<b>♋️ Cáncer. 9 de diciembre.</b>\n✨ El novilunio te invita a renovar tus rutinas y cuidar tu bienestar físico. Pequeños cambios diarios traerán una gran paz a tu mente.\n<b>CONSEJO DEL DÍA ☝️</b> Da un paseo breve al aire libre hoy.\n\n<b>♌️ Leo. 9 de diciembre.</b>\n✨ Tu creatividad brilla con fuerza bajo el cielo de Sagitario. Permítete disfrutar, jugar y expresar lo que sientes sin miedo al juicio ajeno.\n<b>CONSEJO DEL DÍA ☝️</b> Dedica veinte minutos a tu pasatiempo favorito.\n\n<b>♍️ Virgo. 9 de diciembre.</b>\n✨ La energía del día te pide buscar refugio en tu hogar y en tus raíces. Sanar un asunto familiar te dará el impulso que necesitas.\n<b>CONSEJO DEL DÍA ☝️</b> Llama a un ser querido para saludarlo.\n\n<b>♎️ Libra. 9 de diciembre.</b>\n✨ Tu mente está ágil y receptiva para aprender algo nuevo. Aprovecha este miércoles para negociar, escribir o planificar un viaje cercano.\n<b>CONSEJO DEL DÍA ☝️</b> Lee diez páginas de un libro inspirador.\n\n<b>♏️ Escorpio. 9 de diciembre.</b>\n✨ Momento excelente para sembrar intenciones sobre tu economía y valor personal. Confía en tu talento y no temas pedir lo que mereces.\n<b>CONSEJO DEL DÍA ☝️</b> Revisa tus gastos y define un ahorro.\n\n<b>♐️ Sagitario. 9 de diciembre.</b>\n✨ ¡Feliz Luna Nueva en tu signo! Hoy renaces con una visión optimista y valiente. El universo respalda tus nuevos comienzos personales.\n<b>CONSEJO DEL DÍA ☝️</b> Da el primer paso hacia ese proyecto soñado.\n\n<b>♑️ Capricornio. 9 de diciembre.</b>\n✨ Tu intuición habla más alto que la lógica en este día. Permítete descansar, meditar y cerrar ciclos antiguos antes de actuar.\n<b>CONSEJO DEL DÍA ☝️</b> Regálate diez minutos de silencio antes de dormir.\n\n<b>♒️ Acuario. 9 de diciembre.</b>\n✨ Las amistades y los proyectos grupales cobran protagonismo hoy. Compartir tus ideales con otros multiplicará tus posibilidades de éxito.\n<b>CONSEJO DEL DÍA ☝️</b> Comparte una idea brillante con tu equipo.\n\n<b>♓️ Piscis. 9 de diciembre.</b>\n✨ Se abren oportunidades para destacar en tu carrera y propósito de vida. Confía en tu sensibilidad como brújula para tomar decisiones.\n<b>CONSEJO DEL DÍA ☝️</b> Visualiza tu éxito profesional con total confianza.\n\n✨✨✨ <i>La semilla no teme a la oscuridad de la tierra porque sabe que su destino es la luz; confía en tus nuevos comienzos.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Anota tres metas nuevas para este mes.",
+      "energy": "97%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ La Luna Nueva enciende tu deseo de aventura y expansión. Hoy tus ideas cobran fuerza si las comunicas con claridad y entusiasmo.\n\nCONSEJO DEL DÍA ☝️ Anota tres metas nuevas para este mes."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Ordena tu escritorio y agradece lo que tienes.",
+      "energy": "78%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Es un día ideal para soltar cargas emocionales y abrirte a nuevas formas de abundancia. Tu serenidad atraerá acuerdos muy favorables.\n\nCONSEJO DEL DÍA ☝️ Ordena tu escritorio y agradece lo que tienes."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Escucha con atención antes de dar tu opinión.",
+      "energy": "68%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Mercurio, tu regente, potencia tus vínculos y conversaciones. Una charla sincera hoy puede transformar una relación o abrir una puerta laboral.\n\nCONSEJO DEL DÍA ☝️ Escucha con atención antes de dar tu opinión."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Da un paseo breve al aire libre hoy.",
+      "energy": "84%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ El novilunio te invita a renovar tus rutinas y cuidar tu bienestar físico. Pequeños cambios diarios traerán una gran paz a tu mente.\n\nCONSEJO DEL DÍA ☝️ Da un paseo breve al aire libre hoy."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Dedica veinte minutos a tu pasatiempo favorito.",
+      "energy": "97%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Tu creatividad brilla con fuerza bajo el cielo de Sagitario. Permítete disfrutar, jugar y expresar lo que sientes sin miedo al juicio ajeno.\n\nCONSEJO DEL DÍA ☝️ Dedica veinte minutos a tu pasatiempo favorito."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Llama a un ser querido para saludarlo.",
+      "energy": "76%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ La energía del día te pide buscar refugio en tu hogar y en tus raíces. Sanar un asunto familiar te dará el impulso que necesitas.\n\nCONSEJO DEL DÍA ☝️ Llama a un ser querido para saludarlo."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Lee diez páginas de un libro inspirador.",
+      "energy": "86%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Tu mente está ágil y receptiva para aprender algo nuevo. Aprovecha este miércoles para negociar, escribir o planificar un viaje cercano.\n\nCONSEJO DEL DÍA ☝️ Lee diez páginas de un libro inspirador."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Revisa tus gastos y define un ahorro.",
+      "energy": "82%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Momento excelente para sembrar intenciones sobre tu economía y valor personal. Confía en tu talento y no temas pedir lo que mereces.\n\nCONSEJO DEL DÍA ☝️ Revisa tus gastos y define un ahorro."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Da el primer paso hacia ese proyecto soñado.",
+      "energy": "94%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ ¡Feliz Luna Nueva en tu signo! Hoy renaces con una visión optimista y valiente. El universo respalda tus nuevos comienzos personales.\n\nCONSEJO DEL DÍA ☝️ Da el primer paso hacia ese proyecto soñado."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Regálate diez minutos de silencio antes de dormir.",
+      "energy": "84%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Tu intuición habla más alto que la lógica en este día. Permítete descansar, meditar y cerrar ciclos antiguos antes de actuar.\n\nCONSEJO DEL DÍA ☝️ Regálate diez minutos de silencio antes de dormir."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Comparte una idea brillante con tu equipo.",
+      "energy": "80%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Las amistades y los proyectos grupales cobran protagonismo hoy. Compartir tus ideales con otros multiplicará tus posibilidades de éxito.\n\nCONSEJO DEL DÍA ☝️ Comparte una idea brillante con tu equipo."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Visualiza tu éxito profesional con total confianza.",
+      "energy": "69%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Se abren oportunidades para destacar en tu carrera y propósito de vida. Confía en tu sensibilidad como brújula para tomar decisiones.\n\nCONSEJO DEL DÍA ☝️ Visualiza tu éxito profesional con total confianza."
+    }
+  ],
+  "updated_at": "2026-12-09T04:32:19.312781Z"
+}
