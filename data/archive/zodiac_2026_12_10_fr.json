@@ -1,0 +1,151 @@
+{
+  "date": "10.12.2026",
+  "raw_text": "Bonjour à tous ! Que cette matinée d'hiver s'ouvre sur la douceur d'un café chaud et la sérénité d'un sourire sincère. Faites confiance à la magie de ce jeudi gouverné par Jupiter : l'univers soutient vos élans les plus authentiques. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope du 10 décembre (Jeudi)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Bélier. 10 décembre.</b>\n✨ La Lune en Capricorne vous invite à canaliser votre feu intérieur vers des objectifs concrets. Votre ambition est votre plus bel atout aujourd'hui.\n<b>CONSEIL DU JOUR ☝️</b> Structurez votre journée avec une liste de priorités claires.\n\n<b>♉️ Taureau. 10 décembre.</b>\n✨ Une belle harmonie terrestre vous enveloppe et renforce votre confiance. C'est le moment idéal pour consolider vos projets à long terme avec patience.\n<b>CONSEIL DU JOUR ☝️</b> Accordez-vous un moment de calme pour planifier vos finances.\n\n<b>♊️ Gémeaux. 10 décembre.</b>\n✨ Votre esprit vif cherche de la profondeur aujourd'hui. Écoutez votre intuition avant de parler, car les échanges sincères vous ouvriront de nouvelles portes.\n<b>CONSEIL DU JOUR ☝️</b> Privilégiez une conversation profonde plutôt que des bavardages.\n\n<b>♋️ Cancer. 10 décembre.</b>\n✨ L'énergie du jour met l'accent sur vos relations et votre équilibre affectif. Exprimez vos besoins avec douceur, sans craindre d'être incompris.\n<b>CONSEIL DU JOUR ☝️</b> Offrez un geste tendre à une personne qui compte.\n\n<b>♌️ Lion. 10 décembre.</b>\n✨ Votre rayonnement naturel s'allie à une belle rigueur pratique. Vous avez l'énergie nécessaire pour transformer une idée audacieuse en réalité tangible.\n<b>CONSEIL DU JOUR ☝️</b> Terminez une tâche importante que vous repoussiez depuis longtemps.\n\n<b>♍️ Vierge. 10 décembre.</b>\n✨ La clarté mentale est au rendez-vous, portée par une douce créativité. Faites-vous confiance et osez montrer votre talent sans chercher la perfection.\n<b>CONSEIL DU JOUR ☝️</b> Consacrez trente minutes à une activité qui vous passionne.\n\n<b>♎️ Balance. 10 décembre.</b>\n✨ Vous ressentez le besoin de recentrer votre énergie sur votre foyer et votre paix intérieure. L'harmonie naît de votre capacité à poser des limites saines.\n<b>CONSEIL DU JOUR ☝️</b> Créez une ambiance chaleureuse et apaisante chez vous ce soir.\n\n<b>♏️ Scorpion. 10 décembre.</b>\n✨ Votre perspicacité est redoutable et vous aide à voir au-delà des apparences. Utilisez cette lucidité pour apaiser les tensions et bâtir des ponts.\n<b>CONSEIL DU JOUR ☝️</b> Notez vos idées brillantes dans un carnet dès maintenant.\n\n<b>♐️ Sagittaire. 10 décembre.</b>\n✨ Avec le Soleil dans votre signe, votre optimisme est contagieux. Ancrez vos grands rêves dans la réalité grâce à une gestion avisée de vos ressources.\n<b>CONSEIL DU JOUR ☝️</b> Faites un achat utile ou investissez dans votre bien-être.\n\n<b>♑️ Capricorne. 10 décembre.</b>\n✨ La Lune dans votre signe décuple votre magnétisme et votre détermination. Vous êtes le maître d'œuvre de votre journée, avancez avec une assurance tranquille.\n<b>CONSEIL DU JOUR ☝️</b> Prenez une décision importante en écoutant votre propre sagesse.\n\n<b>♒️ Verseau. 10 décembre.</b>\n✨ Une pause introspective vous fera le plus grand bien pour recharger vos batteries. Laissez mûrir vos projets dans le silence avant de les dévoiler au monde.\n<b>CONSEIL DU JOUR ☝️</b> Déconnectez des écrans une heure avant de dormir.\n\n<b>♓️ Poissons. 10 décembre.</b>\n✨ Vos amitiés et vos projets collectifs sont mis en lumière aujourd'hui. Partagez votre vision avec bienveillance, vous trouverez des alliés précieux.\n<b>CONSEIL DU JOUR ☝️</b> Contactez un ami cher pour partager un moment complice.\n\n✨✨✨ <i>La véritable force ne consiste pas à ne jamais fléchir, mais à savoir accueillir chaque instant avec confiance et sérénité, comme l'arbre qui plie sous le vent sans jamais perdre ses racines.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Bélier",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feu",
+      "color": "0xFFE63946",
+      "focus": "Conseil: Structurez votre journée avec une liste de priorités claires.",
+      "energy": "86%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ La Lune en Capricorne vous invite à canaliser votre feu intérieur vers des objectifs concrets. Votre ambition est votre plus bel atout aujourd'hui.\n\nCONSEIL DU JOUR ☝️ Structurez votre journée avec une liste de priorités claires."
+    },
+    {
+      "id": "taurus",
+      "name": "Taureau",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Terre",
+      "color": "0xFF2A9D8F",
+      "focus": "Conseil: Accordez-vous un moment de calme pour planifier vos finances.",
+      "energy": "87%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Une belle harmonie terrestre vous enveloppe et renforce votre confiance. C'est le moment idéal pour consolider vos projets à long terme avec patience.\n\nCONSEIL DU JOUR ☝️ Accordez-vous un moment de calme pour planifier vos finances."
+    },
+    {
+      "id": "gemini",
+      "name": "Gémeaux",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Conseil: Privilégiez une conversation profonde plutôt que des bavardages.",
+      "energy": "71%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Votre esprit vif cherche de la profondeur aujourd'hui. Écoutez votre intuition avant de parler, car les échanges sincères vous ouvriront de nouvelles portes.\n\nCONSEIL DU JOUR ☝️ Privilégiez une conversation profonde plutôt que des bavardages."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Eau",
+      "color": "0xFF457B9D",
+      "focus": "Conseil: Offrez un geste tendre à une personne qui compte.",
+      "energy": "80%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ L'énergie du jour met l'accent sur vos relations et votre équilibre affectif. Exprimez vos besoins avec douceur, sans craindre d'être incompris.\n\nCONSEIL DU JOUR ☝️ Offrez un geste tendre à une personne qui compte."
+    },
+    {
+      "id": "leo",
+      "name": "Lion",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feu",
+      "color": "0xFFF4A261",
+      "focus": "Conseil: Terminez une tâche importante que vous repoussiez depuis longtemps.",
+      "energy": "88%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Votre rayonnement naturel s'allie à une belle rigueur pratique. Vous avez l'énergie nécessaire pour transformer une idée audacieuse en réalité tangible.\n\nCONSEIL DU JOUR ☝️ Terminez une tâche importante que vous repoussiez depuis longtemps."
+    },
+    {
+      "id": "virgo",
+      "name": "Vierge",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Terre",
+      "color": "0xFF588157",
+      "focus": "Conseil: Consacrez trente minutes à une activité qui vous passionne.",
+      "energy": "89%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ La clarté mentale est au rendez-vous, portée par une douce créativité. Faites-vous confiance et osez montrer votre talent sans chercher la perfection.\n\nCONSEIL DU JOUR ☝️ Consacrez trente minutes à une activité qui vous passionne."
+    },
+    {
+      "id": "libra",
+      "name": "Balance",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Conseil: Créez une ambiance chaleureuse et apaisante chez vous ce soir.",
+      "energy": "79%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Vous ressentez le besoin de recentrer votre énergie sur votre foyer et votre paix intérieure. L'harmonie naît de votre capacité à poser des limites saines.\n\nCONSEIL DU JOUR ☝️ Créez une ambiance chaleureuse et apaisante chez vous ce soir."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Eau",
+      "color": "0xFF9D0208",
+      "focus": "Conseil: Notez vos idées brillantes dans un carnet dès maintenant.",
+      "energy": "85%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Votre perspicacité est redoutable et vous aide à voir au-delà des apparences. Utilisez cette lucidité pour apaiser les tensions et bâtir des ponts.\n\nCONSEIL DU JOUR ☝️ Notez vos idées brillantes dans un carnet dès maintenant."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittaire",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feu",
+      "color": "0xFFE76F51",
+      "focus": "Conseil: Faites un achat utile ou investissez dans votre bien-être.",
+      "energy": "85%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Avec le Soleil dans votre signe, votre optimisme est contagieux. Ancrez vos grands rêves dans la réalité grâce à une gestion avisée de vos ressources.\n\nCONSEIL DU JOUR ☝️ Faites un achat utile ou investissez dans votre bien-être."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorne",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Terre",
+      "color": "0xFF3A5A40",
+      "focus": "Conseil: Prenez une décision importante en écoutant votre propre sagesse.",
+      "energy": "93%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ La Lune dans votre signe décuple votre magnétisme et votre détermination. Vous êtes le maître d'œuvre de votre journée, avancez avec une assurance tranquille.\n\nCONSEIL DU JOUR ☝️ Prenez une décision importante en écoutant votre propre sagesse."
+    },
+    {
+      "id": "aquarius",
+      "name": "Verseau",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Conseil: Déconnectez des écrans une heure avant de dormir.",
+      "energy": "77%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Une pause introspective vous fera le plus grand bien pour recharger vos batteries. Laissez mûrir vos projets dans le silence avant de les dévoiler au monde.\n\nCONSEIL DU JOUR ☝️ Déconnectez des écrans une heure avant de dormir."
+    },
+    {
+      "id": "pisces",
+      "name": "Poissons",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Eau",
+      "color": "0xFF7209B7",
+      "focus": "Conseil: Contactez un ami cher pour partager un moment complice.",
+      "energy": "76%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Vos amitiés et vos projets collectifs sont mis en lumière aujourd'hui. Partagez votre vision avec bienveillance, vous trouverez des alliés précieux.\n\nCONSEIL DU JOUR ☝️ Contactez un ami cher pour partager un moment complice."
+    }
+  ],
+  "updated_at": "2026-12-10T04:32:18.621013Z"
+}
