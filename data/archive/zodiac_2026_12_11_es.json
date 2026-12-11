@@ -1,0 +1,151 @@
+{
+  "date": "11.12.2026",
+  "raw_text": "☀️☕️🌿 ¡Muy buenos días! Que el aroma de tu café o té matutino despierte tu entusiasmo y llene tu corazón de calma. Hoy es viernes, un día para sonreír, confiar en el universo y avanzar con paso firme hacia tus metas.\n\n☀️🌿 <b>Horóscopo para el 11 de diciembre (Viernes)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 11 de diciembre.</b>\n✨ La Luna en Capricornio te pide disciplina para canalizar tu gran energía en proyectos concretos y duraderos.\n<b>CONSEJO DEL DÍA ☝️</b> Prioriza una tarea importante y termínala hoy mismo.\n\n<b>♉️ Tauro. 11 de diciembre.</b>\n✨ Tu regente Venus armoniza tus relaciones, brindándote estabilidad emocional y claridad para tomar decisiones financieras acertadas.\n<b>CONSEJO DEL DÍA ☝️</b> Disfruta de un pequeño placer sin sentir culpa.\n\n<b>♊️ Géminis. 11 de diciembre.</b>\n✨ El día te invita a profundizar en tus pensamientos y evitar la dispersión. Una conversación sincera aclarará malentendidos recientes.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha con atención antes de dar tu opinión.\n\n<b>♋️ Cáncer. 11 de diciembre.</b>\n✨ Las energías favorecen el equilibrio en tus vínculos cercanos. Es un buen momento para establecer límites sanos con suavidad.\n<b>CONSEJO DEL DÍA ☝️</b> Expresa lo que sientes con calma y afecto.\n\n<b>♌️ Leo. 11 de diciembre.</b>\n✨ Tu creatividad brilla con fuerza, pero requiere organización para dar frutos. Cuida tu bienestar físico y descansa lo necesario.\n<b>CONSEJO DEL DÍA ☝️</b> Ordena tu espacio de trabajo para pensar mejor.\n\n<b>♍️ Virgo. 11 de diciembre.</b>\n✨ La Luna en signo de tierra potencia tu pragmatismo y te regala serenidad para resolver asuntos pendientes con elegancia.\n<b>CONSEJO DEL DÍA ☝️</b> Dedica tiempo a una actividad que te apasione.\n\n<b>♎️ Libra. 11 de diciembre.</b>\n✨ El viernes resalta tu necesidad de armonía en el hogar. Busca acuerdos justos y rodéate de personas que sumen paz.\n<b>CONSEJO DEL DÍA ☝️</b> Regala una sonrisa sincera a alguien cercano hoy.\n\n<b>♏️ Escorpio. 11 de diciembre.</b>\n✨ Tu intuición está muy aguda, permitiéndote ver más allá de las apariencias. Confía en tu criterio al negociar acuerdos.\n<b>CONSEJO DEL DÍA ☝️</b> Escribe tus ideas clave para no olvidarlas después.\n\n<b>♐️ Sagitario. 11 de diciembre.</b>\n✨ Con el Sol en tu signo, irradias optimismo, pero la Luna te recuerda cuidar tus recursos y planificar con prudencia.\n<b>CONSEJO DEL DÍA ☝️</b> Revisa tus gastos y evita compras impulsivas hoy.\n\n<b>♑️ Capricornio. 11 de diciembre.</b>\n✨ La Luna en tu signo multiplica tu magnetismo y determinación. Es tu momento para liderar con ejemplo y serenidad.\n<b>CONSEJO DEL DÍA ☝️</b> Da el primer paso hacia ese objetivo personal.\n\n<b>♒️ Acuario. 11 de diciembre.</b>\n✨ Hoy necesitas momentos de introspección para recargar tu mente. Escucha tu voz interior antes de comprometerte con nuevos planes.\n<b>CONSEJO DEL DÍA ☝️</b> Regálate diez minutos de silencio y respiración profunda.\n\n<b>♓️ Piscis. 11 de diciembre.</b>\n✨ Tu sensibilidad se une a la energía práctica del día, ayudándote a materializar sueños junto a amigos o colegas valiosos.\n<b>CONSEJO DEL DÍA ☝️</b> Comparte tus proyectos con alguien de absoluta confianza.\n\n✨✨✨ <i>La verdadera fortaleza no está en resistir la corriente, sino en aprender a navegar con confianza sabiendo que el viento siempre acompaña a quien tiene paz en el alma.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Prioriza una tarea importante y termínala hoy mismo.",
+      "energy": "86%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ La Luna en Capricornio te pide disciplina para canalizar tu gran energía en proyectos concretos y duraderos.\n\nCONSEJO DEL DÍA ☝️ Prioriza una tarea importante y termínala hoy mismo."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Disfruta de un pequeño placer sin sentir culpa.",
+      "energy": "87%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Tu regente Venus armoniza tus relaciones, brindándote estabilidad emocional y claridad para tomar decisiones financieras acertadas.\n\nCONSEJO DEL DÍA ☝️ Disfruta de un pequeño placer sin sentir culpa."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Escucha con atención antes de dar tu opinión.",
+      "energy": "71%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ El día te invita a profundizar en tus pensamientos y evitar la dispersión. Una conversación sincera aclarará malentendidos recientes.\n\nCONSEJO DEL DÍA ☝️ Escucha con atención antes de dar tu opinión."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Expresa lo que sientes con calma y afecto.",
+      "energy": "80%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Las energías favorecen el equilibrio en tus vínculos cercanos. Es un buen momento para establecer límites sanos con suavidad.\n\nCONSEJO DEL DÍA ☝️ Expresa lo que sientes con calma y afecto."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Ordena tu espacio de trabajo para pensar mejor.",
+      "energy": "88%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Tu creatividad brilla con fuerza, pero requiere organización para dar frutos. Cuida tu bienestar físico y descansa lo necesario.\n\nCONSEJO DEL DÍA ☝️ Ordena tu espacio de trabajo para pensar mejor."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Dedica tiempo a una actividad que te apasione.",
+      "energy": "89%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ La Luna en signo de tierra potencia tu pragmatismo y te regala serenidad para resolver asuntos pendientes con elegancia.\n\nCONSEJO DEL DÍA ☝️ Dedica tiempo a una actividad que te apasione."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Regala una sonrisa sincera a alguien cercano hoy.",
+      "energy": "79%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ El viernes resalta tu necesidad de armonía en el hogar. Busca acuerdos justos y rodéate de personas que sumen paz.\n\nCONSEJO DEL DÍA ☝️ Regala una sonrisa sincera a alguien cercano hoy."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Escribe tus ideas clave para no olvidarlas después.",
+      "energy": "85%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Tu intuición está muy aguda, permitiéndote ver más allá de las apariencias. Confía en tu criterio al negociar acuerdos.\n\nCONSEJO DEL DÍA ☝️ Escribe tus ideas clave para no olvidarlas después."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Revisa tus gastos y evita compras impulsivas hoy.",
+      "energy": "85%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Con el Sol en tu signo, irradias optimismo, pero la Luna te recuerda cuidar tus recursos y planificar con prudencia.\n\nCONSEJO DEL DÍA ☝️ Revisa tus gastos y evita compras impulsivas hoy."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Da el primer paso hacia ese objetivo personal.",
+      "energy": "93%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ La Luna en tu signo multiplica tu magnetismo y determinación. Es tu momento para liderar con ejemplo y serenidad.\n\nCONSEJO DEL DÍA ☝️ Da el primer paso hacia ese objetivo personal."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Regálate diez minutos de silencio y respiración profunda.",
+      "energy": "77%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Hoy necesitas momentos de introspección para recargar tu mente. Escucha tu voz interior antes de comprometerte con nuevos planes.\n\nCONSEJO DEL DÍA ☝️ Regálate diez minutos de silencio y respiración profunda."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Comparte tus proyectos con alguien de absoluta confianza.",
+      "energy": "76%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Tu sensibilidad se une a la energía práctica del día, ayudándote a materializar sueños junto a amigos o colegas valiosos.\n\nCONSEJO DEL DÍA ☝️ Comparte tus proyectos con alguien de absoluta confianza."
+    }
+  ],
+  "updated_at": "2026-12-11T04:32:00.055989Z"
+}
