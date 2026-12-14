@@ -251,7 +251,7 @@ class _ZodiacScreenState extends State<ZodiacScreen> {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Icon(
-                    Icons.auto_awesome,
+                    Icons.public_rounded,
                     size: 17,
                     color: isAllSelected ? Colors.black : CosmicTheme.goldAccent,
                   ),

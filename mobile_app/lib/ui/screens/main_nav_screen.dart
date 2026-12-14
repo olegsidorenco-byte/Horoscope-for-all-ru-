@@ -135,8 +135,8 @@ class _MainNavScreenState extends State<MainNavScreen> with WidgetsBindingObserv
                     label: l10n.navMyDay,
                   ),
                   NavigationDestination(
-                    icon: const Icon(Icons.auto_awesome_outlined, color: CosmicTheme.textSecondary),
-                    selectedIcon: const Icon(Icons.auto_awesome, color: CosmicTheme.cyanAccent),
+                    icon: const Icon(Icons.brightness_4_outlined, color: CosmicTheme.textSecondary),
+                    selectedIcon: const Icon(Icons.brightness_4_rounded, color: CosmicTheme.cyanAccent),
                     label: l10n.navZodiac,
                   ),
                   NavigationDestination(

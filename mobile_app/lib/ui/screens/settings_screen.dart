@@ -705,7 +705,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             const SnackBar(
               backgroundColor: Color(0xFF1E2235),
               content: Text(
-                '🗑️ Account deleted.',
+                'Account deleted.',
                 style: TextStyle(color: Colors.white),
               ),
             ),

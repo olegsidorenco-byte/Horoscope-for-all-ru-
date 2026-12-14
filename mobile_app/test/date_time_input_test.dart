@@ -1,6 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:cosmic_horoscope/l10n/app_localizations.dart';
+import 'package:cosmic_horoscope/models/user_profile.dart';
+import 'package:cosmic_horoscope/ui/screens/profile_screen.dart';
+import 'package:cosmic_horoscope/ui/widgets/greeting_header.dart';
 import 'package:cosmic_horoscope/utils/date_time_input.dart';
 
 TextEditingValue _applyStep(
@@ -149,5 +154,53 @@ void main() {
 
     expect(dateController.text, '23.05.1978');
     expect(timeController.text, '09:30');
+  });
+
+  testWidgets('ProfileScreen and GreetingHeader render cleanly at mobile and desktop sizes', (tester) async {
+    for (final size in const [Size(375, 812), Size(1280, 800)]) {
+      await tester.binding.setSurfaceSize(size);
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('ru'),
+          supportedLocales: const [Locale('ru'), Locale('en')],
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            GlobalMaterialLocalizations.delegate,
+            GlobalWidgetsLocalizations.delegate,
+            GlobalCupertinoLocalizations.delegate,
+          ],
+          theme: ThemeData.dark(),
+          home: ProfileScreen(initialProfile: UserProfile.defaultProfile()),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(find.text('01.01.2000'), findsOneWidget);
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('ru'),
+          supportedLocales: const [Locale('ru'), Locale('en')],
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            GlobalMaterialLocalizations.delegate,
+            GlobalWidgetsLocalizations.delegate,
+            GlobalCupertinoLocalizations.delegate,
+          ],
+          theme: ThemeData.dark(),
+          home: Scaffold(
+            body: GreetingHeader(
+              greetingText: 'Доброе утро, Олег',
+              dateStr: '14.12.2026',
+              isLoading: false,
+              onRefresh: () {},
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+    }
+    await tester.binding.setSurfaceSize(null);
   });
 }

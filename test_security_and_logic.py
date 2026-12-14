@@ -1111,32 +1111,40 @@ class SecurityAndLogicAuditTest(unittest.TestCase):
         from datetime import datetime, timezone
         import zoneinfo
         from astronomy_engine import (
-            datetime_to_jd,
-            get_all_planet_positions,
-            compute_houses_cusps,
-            compute_transit_aspects,
-            compute_planetary_hours,
+            compute_natal_chart,
+            compute_sky_snapshot,
+            compute_transit_snapshot,
         )
         from archive_service import parse_zodiac_structure
 
         tz = zoneinfo.ZoneInfo("Europe/Chisinau")
-        jd_birth = datetime_to_jd(datetime(1978, 5, 23, 0, 50, tzinfo=tz).astimezone(timezone.utc))
-        natal_planets = get_all_planet_positions(jd_birth)
+        dt_birth_utc = datetime(1978, 5, 23, 0, 50, tzinfo=tz).astimezone(timezone.utc)
+        birth_sky = compute_sky_snapshot(dt_birth_utc)
+        natal_chart = compute_natal_chart(birth_sky["jd"], 47.0105, 28.8638)
+        natal_planets = natal_chart["natal_planets"]
         self.assertEqual(len(natal_planets), 10)
         self.assertEqual(natal_planets["Sun"]["sign_ru"], "Близнецы")
         self.assertEqual(natal_planets["Moon"]["sign_ru"], "Стрелец")
         self.assertTrue(natal_planets["Uranus"]["retrograde"])
+        self.assertEqual(len(natal_chart["houses_cusps"]), 12)
 
-        houses = compute_houses_cusps(jd_birth, 47.0105, 28.8638)
-        self.assertEqual(len(houses["cusps"]), 12)
-
-        jd_transit = datetime_to_jd(datetime(2026, 11, 23, 10, 0, tzinfo=timezone.utc))
-        transit_planets = get_all_planet_positions(jd_transit)
-        aspects = compute_transit_aspects(transit_planets, natal_planets)
-        self.assertGreater(len(aspects), 0)
-
-        p_hours = compute_planetary_hours(datetime(2026, 11, 23, 12, 0, tzinfo=tz), 47.0105, 28.8638, tz)
-        self.assertGreaterEqual(len(p_hours["favorable_windows"]), 1)
+        transit_sky = compute_sky_snapshot(datetime(2026, 11, 23, 10, 0, tzinfo=timezone.utc))
+        natal_stub = {
+            "houses_cusps": natal_chart["houses_cusps"],
+            "natal_planets": natal_planets,
+            "asc_deg_total": natal_chart["houses_cusps"][0],
+            "mc_deg_total": natal_chart["houses_cusps"][9],
+        }
+        t_snap = compute_transit_snapshot(
+            datetime(2026, 11, 23, 12, 0, tzinfo=tz),
+            47.0105,
+            28.8638,
+            tz,
+            transit_sky["planets"],
+            natal=natal_stub,
+        )
+        self.assertGreater(len(t_snap["aspects"]), 0)
+        self.assertGreaterEqual(len(t_snap["planetary_hours"]["favorable_windows"]), 1)
 
         sample_zodiac = "\n\n".join(
             f"<b>{sym} Sign. 23.11.</b>\nForecast text.\n<b>СОВЕТ ДНЯ ☝️</b> Держите фокус на главной цели сегодняшнего дня без суеты."

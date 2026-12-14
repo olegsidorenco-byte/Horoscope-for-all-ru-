@@ -34,7 +34,7 @@ USER_FORECASTS_DIR = os.path.join(DATA_DIR, "user_forecasts")
 DELIVERY_STATE_FILE = os.path.join(USERS_DATA_DIR, "delivery_state.json")
 
 
-def ensure_scheduler_dirs():
+def _ensure_scheduler_dirs():
     """Создает служебные каталоги для хранения кэша персональных прогнозов и статусов доставки."""
     os.makedirs(USERS_DATA_DIR, exist_ok=True)
     os.makedirs(USER_FORECASTS_DIR, exist_ok=True)
@@ -49,7 +49,7 @@ def _ensure_utc(dt: datetime | None = None) -> datetime:
     return dt.astimezone(timezone.utc)
 
 
-def resolve_server_tz(server_tz_name: str = "Europe/Chisinau"):
+def _resolve_server_tz(server_tz_name: str = "Europe/Chisinau"):
     """Возвращает объект часового пояса сервера (по умолчанию Europe/Chisinau или из переменной окружения SERVER_TIMEZONE)."""
     tz_name = os.getenv("SERVER_TIMEZONE", server_tz_name).strip() or "UTC"
     try:
@@ -63,7 +63,7 @@ def resolve_user_timezone(user_profile: dict | None, fallback_tz: str = "Europe/
     return resolve_user_tzinfo(user_profile, fallback_tz=fallback_tz)
 
 
-def get_user_local_now(
+def _get_user_local_now(
     user_profile: dict | None,
     now_utc: datetime | None = None,
     fallback_tz: str = "Europe/Chisinau",
@@ -80,7 +80,7 @@ def get_user_current_date_str(
     fallback_tz: str = "Europe/Chisinau",
 ) -> str:
     """Возвращает текущую календарную дату в часовом поясе пользователя в формате DD.MM.YYYY."""
-    return get_user_local_now(user_profile, now_utc=now_utc, fallback_tz=fallback_tz).strftime("%d.%m.%Y")
+    return _get_user_local_now(user_profile, now_utc=now_utc, fallback_tz=fallback_tz).strftime("%d.%m.%Y")
 
 
 def validate_and_resolve_target_date(
@@ -96,7 +96,7 @@ def validate_and_resolve_target_date(
     Если дата не передана — берется текущая дата в часовом поясе пользователя.
     Разрешает опережающий запрос до +2 суток вперед (для предзагрузки перед полуночью/утром).
     """
-    user_now = get_user_local_now(user_profile, now_utc=now_utc, fallback_tz=fallback_tz)
+    user_now = _get_user_local_now(user_profile, now_utc=now_utc, fallback_tz=fallback_tz)
     user_today = user_now.date()
 
     if requested_date and str(requested_date).strip():
@@ -321,8 +321,8 @@ def _safe_id(raw_id: str) -> str:
     return re.sub(r"[^a-zA-Z0-9_\-]", "_", str(raw_id or "default"))[:64]
 
 
-def load_delivery_state() -> dict:
-    ensure_scheduler_dirs()
+def _load_delivery_state() -> dict:
+    _ensure_scheduler_dirs()
     if not os.path.exists(DELIVERY_STATE_FILE):
         return {}
     try:
@@ -333,84 +333,88 @@ def load_delivery_state() -> dict:
         return {}
 
 
-def save_delivery_state(state: dict):
-    ensure_scheduler_dirs()
+def _save_delivery_state(state: dict):
+    _ensure_scheduler_dirs()
     with open(DELIVERY_STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
-def get_last_delivered_date(user_id: str, channel: str = "telegram") -> str:
-    state = load_delivery_state()
-    key = f"{channel}:{_safe_id(user_id)}"
-    entry = state.get(key, {})
-    return entry.get("last_delivered_date", "") if isinstance(entry, dict) else ""
+class DeliveryCacheStore:
+    """Хранилище статусов доставки и локального кэша персональных прогнозов."""
 
+    @staticmethod
+    def get_last_delivered(user_id: str, channel: str = "telegram") -> str:
+        state = _load_delivery_state()
+        key = f"{channel}:{_safe_id(user_id)}"
+        entry = state.get(key, {})
+        return entry.get("last_delivered_date", "") if isinstance(entry, dict) else ""
 
-def mark_user_delivered(user_id: str, target_date: str, channel: str = "telegram"):
-    state = load_delivery_state()
-    key = f"{channel}:{_safe_id(user_id)}"
-    state[key] = {
-        "last_delivered_date": format_date_dmy(target_date) or target_date,
-        "delivered_at_utc": datetime.now(timezone.utc).isoformat(),
-    }
-    save_delivery_state(state)
+    @staticmethod
+    def mark_delivered(user_id: str, target_date: str, channel: str = "telegram"):
+        state = _load_delivery_state()
+        key = f"{channel}:{_safe_id(user_id)}"
+        state[key] = {
+            "last_delivered_date": format_date_dmy(target_date) or target_date,
+            "delivered_at_utc": datetime.now(timezone.utc).isoformat(),
+        }
+        _save_delivery_state(state)
 
-
-def get_cached_user_forecast(
-    user_id: str,
-    target_date: str,
-    lang: str = "ru",
-    profile_hash: str | None = None,
-) -> dict | None:
-    """Возвращает ранее сгенерированный персональный прогноз из локального кэша, если хэш натальных данных совпадает."""
-    ensure_scheduler_dirs()
-    iso_key = format_date_iso(target_date).replace("-", "_")
-    if not iso_key:
-        return None
-    lang_clean = (lang or "ru").strip().lower()
-    fname = f"{_safe_id(user_id)}_{iso_key}_{lang_clean}.json"
-    fpath = os.path.join(USER_FORECASTS_DIR, fname)
-    if not os.path.exists(fpath):
-        return None
-    try:
-        with open(fpath, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if profile_hash and data.get("profile_hash") and data.get("profile_hash") != profile_hash:
+    @staticmethod
+    def get_cached_forecast(
+        user_id: str,
+        target_date: str,
+        lang: str = "ru",
+        profile_hash: str | None = None,
+    ) -> dict | None:
+        """Возвращает ранее сгенерированный персональный прогноз из локального кэша, если хэш натальных данных совпадает."""
+        _ensure_scheduler_dirs()
+        iso_key = format_date_iso(target_date).replace("-", "_")
+        if not iso_key:
             return None
-        if not data.get("raw_text"):
+        lang_clean = (lang or "ru").strip().lower()
+        fname = f"{_safe_id(user_id)}_{iso_key}_{lang_clean}.json"
+        fpath = os.path.join(USER_FORECASTS_DIR, fname)
+        if not os.path.exists(fpath):
             return None
-        return data
-    except Exception:
-        return None
+        try:
+            with open(fpath, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if profile_hash and data.get("profile_hash") and data.get("profile_hash") != profile_hash:
+                return None
+            if not data.get("raw_text"):
+                return None
+            return data
+        except Exception:
+            return None
 
+    @staticmethod
+    def save_cached_forecast(
+        user_id: str,
+        target_date: str,
+        lang: str,
+        profile_hash: str,
+        payload: dict,
+    ) -> str:
+        """Сохраняет сгенерированный персональный прогноз в локальный кэш и очищает записи старше 14 дней."""
+        _ensure_scheduler_dirs()
+        iso_key = format_date_iso(target_date).replace("-", "_")
+        lang_clean = (lang or "ru").strip().lower()
+        fname = f"{_safe_id(user_id)}_{iso_key}_{lang_clean}.json"
+        fpath = os.path.join(USER_FORECASTS_DIR, fname)
 
-def save_cached_user_forecast(
-    user_id: str,
-    target_date: str,
-    lang: str,
-    profile_hash: str,
-    payload: dict,
-) -> str:
-    """Сохраняет сгенерированный персональный прогноз в локальный кэш и очищает записи старше 14 дней."""
-    ensure_scheduler_dirs()
-    iso_key = format_date_iso(target_date).replace("-", "_")
-    lang_clean = (lang or "ru").strip().lower()
-    fname = f"{_safe_id(user_id)}_{iso_key}_{lang_clean}.json"
-    fpath = os.path.join(USER_FORECASTS_DIR, fname)
+        record = dict(payload)
+        record["user_id"] = str(user_id)
+        record["date"] = format_date_dmy(target_date) or target_date
+        record["iso_date"] = format_date_iso(target_date)
+        record["lang"] = lang_clean
+        record["profile_hash"] = profile_hash
+        record["cached_at_utc"] = datetime.now(timezone.utc).isoformat()
 
-    record = dict(payload)
-    record["user_id"] = str(user_id)
-    record["date"] = format_date_dmy(target_date) or target_date
-    record["iso_date"] = format_date_iso(target_date)
-    record["lang"] = lang_clean
-    record["profile_hash"] = profile_hash
-    record["cached_at_utc"] = datetime.now(timezone.utc).isoformat()
+        with open(fpath, "w", encoding="utf-8") as f:
+            json.dump(record, f, ensure_ascii=False, indent=2)
 
-    with open(fpath, "w", encoding="utf-8") as f:
-        json.dump(record, f, ensure_ascii=False, indent=2)
-
-    _prune_user_forecasts_cache(max_age_days=14)
-    return fpath
+        _prune_user_forecasts_cache(max_age_days=14)
+        return fpath
 
 
 def _prune_user_forecasts_cache(max_age_days: int = 14):
@@ -427,4 +431,3 @@ def _prune_user_forecasts_cache(max_age_days: int = 14):
                 os.remove(p)
         except OSError:
             pass
-

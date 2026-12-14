@@ -36,14 +36,11 @@ from archive_service import (
 )
 from user_service import get_all_users
 from timezone_scheduler import (
+    DeliveryCacheStore,
     compute_profile_hash,
     compute_user_delivery_plan,
     compute_zodiac_target_dates,
-    get_cached_user_forecast,
-    get_last_delivered_date,
     get_user_current_date_str,
-    mark_user_delivered,
-    save_cached_user_forecast,
 )
 
 
@@ -131,7 +128,7 @@ def _ensure_author_multilingual_for_date(
     changed = False
     iso_key = _date_to_iso_key(target_dmy)
     ru_hash = compute_profile_hash(author_profile, lang="ru")
-    cached_ru = get_cached_user_forecast("usr_oleg_main", target_dmy, lang="ru", profile_hash=ru_hash)
+    cached_ru = DeliveryCacheStore.get_cached_forecast("usr_oleg_main", target_dmy, lang="ru", profile_hash=ru_hash)
     ru_text = cached_ru["raw_text"] if cached_ru else ""
 
     for lang in SUPPORTED_LANGS:
@@ -160,7 +157,7 @@ def _ensure_author_multilingual_for_date(
 
         if lang == "ru":
             ru_text = h_text
-            save_cached_user_forecast("usr_oleg_main", target_dmy, "ru", ru_hash, payload)
+            DeliveryCacheStore.save_cached_forecast("usr_oleg_main", target_dmy, "ru", ru_hash, payload)
 
     if update_latest:
         if _promote_archive_to_latest_if_needed("horoscope", target_dmy):
@@ -242,7 +239,7 @@ def _process_subscribers_schedule(
             continue
 
         norm_sub = normalize_user_profile(sub)
-        last_deliv = get_last_delivered_date(sub_id, channel="telegram")
+        last_deliv = DeliveryCacheStore.get_last_delivered(sub_id, channel="telegram")
 
         plan = compute_user_delivery_plan(
             norm_sub,
@@ -263,7 +260,7 @@ def _process_subscribers_schedule(
         try:
             if has_natal_date:
                 p_hash = compute_profile_hash(norm_sub, lang=lang_clean)
-                cached = get_cached_user_forecast(sub_id, target_dmy, lang=lang_clean, profile_hash=p_hash)
+                cached = DeliveryCacheStore.get_cached_forecast(sub_id, target_dmy, lang=lang_clean, profile_hash=p_hash)
                 if cached:
                     forecast_text = cached["raw_text"]
                 else:
@@ -279,7 +276,7 @@ def _process_subscribers_schedule(
                         target_date=target_dmy,
                     )
                     parsed = parse_horoscope_structure(forecast_text, target_dmy)
-                    save_cached_user_forecast(sub_id, target_dmy, lang_clean, p_hash, parsed)
+                    DeliveryCacheStore.save_cached_forecast(sub_id, target_dmy, lang_clean, p_hash, parsed)
             else:
                 # Подписчик без анкеты — подготавливаем общий прогноз 12 знаков на его локальную дату
                 iso_key = _date_to_iso_key(target_dmy)
@@ -296,7 +293,7 @@ def _process_subscribers_schedule(
                     f"(местное время {plan['delivery_time']}, пояс {plan['user_timezone']})..."
                 )
                 if send_text_message(bot_token, chat_id, forecast_text):
-                    mark_user_delivered(sub_id, target_dmy, channel="telegram")
+                    DeliveryCacheStore.mark_delivered(sub_id, target_dmy, channel="telegram")
                     time.sleep(delay_seconds)
         except Exception as sub_err:
             print(f"⚠️ Ошибка обработки подписчика {sub_id}: {sub_err}")
@@ -341,7 +338,7 @@ def run_scheduled_tick(config: dict | None = None) -> bool:
             public_changed = True
 
     # 2. Персональный прогноз автора + эталонный архив приложения по часовому поясу и времени автора
-    author_last = get_last_delivered_date("usr_oleg_main", channel="telegram")
+    author_last = DeliveryCacheStore.get_last_delivered("usr_oleg_main", channel="telegram")
     author_plan = compute_user_delivery_plan(
         author_profile,
         now_utc=now_utc,
@@ -372,12 +369,12 @@ def run_scheduled_tick(config: dict | None = None) -> bool:
             f"(пояс {author_plan['user_timezone']}, слот {author_plan['delivery_time']})..."
         )
         if send_text_message(bot_token, personal_chat_id, author_ru_text):
-            mark_user_delivered("usr_oleg_main", author_plan["target_date"], channel="telegram")
+            DeliveryCacheStore.mark_delivered("usr_oleg_main", author_plan["target_date"], channel="telegram")
             time.sleep(delay_seconds)
 
     # 3. Публикация общего гороскопа 12 знаков в Telegram-канал по расписанию канала
     if channel_chat_id:
-        chan_last = get_last_delivered_date("channel_main", channel="telegram")
+        chan_last = DeliveryCacheStore.get_last_delivered("channel_main", channel="telegram")
         chan_plan = compute_user_delivery_plan(
             {"timezone": server_tz_name, "delivery_time": server_gen_time, "notifications_enabled": True},
             now_utc=now_utc,
@@ -393,7 +390,7 @@ def run_scheduled_tick(config: dict | None = None) -> bool:
                 with open(z_arch, "r", encoding="utf-8") as f:
                     z_text = json.load(f).get("raw_text", "")
                 if z_text and send_text_message(bot_token, channel_chat_id, z_text):
-                    mark_user_delivered("channel_main", chan_plan["target_date"], channel="telegram")
+                    DeliveryCacheStore.mark_delivered("channel_main", chan_plan["target_date"], channel="telegram")
                     time.sleep(delay_seconds)
 
     # 4. Опережающая генерация и доставка по индивидуальным часовым поясам подписчиков
@@ -461,11 +458,11 @@ def main():
 
             if lang == "ru":
                 ru_personal_text = horoscope_text
-                save_cached_user_forecast("usr_oleg_main", target_dmy, "ru", ru_hash, payload)
+                DeliveryCacheStore.save_cached_forecast("usr_oleg_main", target_dmy, "ru", ru_hash, payload)
                 if personal_chat_id:
                     print(f"📤 Отправка персонального прогноза (RU) в личные сообщения автору ({personal_chat_id})...")
                     if send_text_message(bot_token, personal_chat_id, ru_personal_text):
-                        mark_user_delivered("usr_oleg_main", target_dmy, channel="telegram")
+                        DeliveryCacheStore.mark_delivered("usr_oleg_main", target_dmy, channel="telegram")
                     time.sleep(delay_seconds)
 
         # 2. Генерация и доставка Гороскопа по 12 знакам зодиака (Multilingual + предгенерация для восточных поясов)
@@ -479,7 +476,7 @@ def main():
             if lang == "ru" and channel_chat_id:
                 print(f"📤 Отправка общего гороскопа (RU) в канал ({channel_chat_id})...")
                 if send_text_message(bot_token, channel_chat_id, zodiac_text):
-                    mark_user_delivered("channel_main", target_dmy, channel="telegram")
+                    DeliveryCacheStore.mark_delivered("channel_main", target_dmy, channel="telegram")
             elif lang == "ru" and not channel_chat_id:
                 print("⚠️ Идентификатор канала не задан. Гороскоп по 12 знакам сохранен в архив, но не отправлен в Telegram.")
 

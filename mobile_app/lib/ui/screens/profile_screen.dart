@@ -418,13 +418,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 Container(
                   padding: const EdgeInsets.all(16),
                   decoration: BoxDecoration(
-                    gradient: const LinearGradient(
-                      colors: [Color(0xFF2A2356), Color(0xFF161926)],
-                      begin: Alignment.topLeft,
-                      end: Alignment.bottomRight,
-                    ),
+                    color: CosmicTheme.backgroundCard,
                     borderRadius: BorderRadius.circular(20),
-                    border: Border.all(color: CosmicTheme.goldAccent.withOpacity(0.3)),
+                    border: Border.all(color: CosmicTheme.goldAccent.withValues(alpha: 0.3)),
                   ),
                   child: Row(
                     children: [
@@ -860,14 +856,18 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         : Row(
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
-                              const Icon(Icons.auto_awesome, color: Colors.black, size: 20),
+                              const Icon(Icons.check_circle_outline_rounded, color: Colors.black, size: 20),
                               const SizedBox(width: 10),
-                              Text(
-                                l10n.saveProfileButton,
-                                style: const TextStyle(
-                                  fontSize: 15.5,
-                                  fontWeight: FontWeight.bold,
-                                  color: Colors.black,
+                              Flexible(
+                                child: Text(
+                                  l10n.saveProfileButton,
+                                  overflow: TextOverflow.ellipsis,
+                                  maxLines: 1,
+                                  style: const TextStyle(
+                                    fontSize: 15.5,
+                                    fontWeight: FontWeight.bold,
+                                    color: Colors.black,
+                                  ),
                                 ),
                               ),
                             ],
@@ -887,26 +887,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
     return Container(
       padding: const EdgeInsets.all(18),
       decoration: BoxDecoration(
-        gradient: LinearGradient(
-          colors: [
-            const Color(0xFF1B2A44).withOpacity(0.95),
-            const Color(0xFF131722).withOpacity(0.95),
-          ],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        ),
+        color: CosmicTheme.backgroundCard,
         borderRadius: BorderRadius.circular(20),
         border: Border.all(
-          color: const Color(0xFF2AABEE).withOpacity(0.4),
+          color: const Color(0xFF2AABEE).withValues(alpha: 0.4),
           width: 1.2,
         ),
-        boxShadow: [
-          BoxShadow(
-            color: const Color(0xFF2AABEE).withOpacity(0.08),
-            blurRadius: 16,
-            offset: const Offset(0, 4),
-          ),
-        ],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

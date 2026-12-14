@@ -72,81 +72,86 @@ class GreetingHeader extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Row(
-                children: [
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                    decoration: BoxDecoration(
-                      color: CosmicTheme.goldAccent.withOpacity(0.15),
-                      borderRadius: BorderRadius.circular(10),
-                      border: Border.all(color: CosmicTheme.goldAccent.withOpacity(0.4)),
-                    ),
-                    child: Row(
-                      children: [
-                        const Icon(Icons.stars, color: CosmicTheme.goldAccent, size: 15),
-                        const SizedBox(width: 5),
-                        Text(
-                          dateStr,
-                          style: const TextStyle(
-                            color: CosmicTheme.goldSoft,
-                            fontWeight: FontWeight.bold,
-                            fontSize: 13,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(width: 8),
-                  // Бейдж новизны
-                  if (_isToday)
+              Expanded(
+                child: Wrap(
+                  spacing: 8,
+                  runSpacing: 6,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  children: [
                     Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
                       decoration: BoxDecoration(
-                        color: const Color(0xFF2EC4B6).withOpacity(0.2),
-                        borderRadius: BorderRadius.circular(8),
-                        border: Border.all(color: const Color(0xFF2EC4B6).withOpacity(0.5)),
+                        color: CosmicTheme.goldAccent.withOpacity(0.15),
+                        borderRadius: BorderRadius.circular(10),
+                        border: Border.all(color: CosmicTheme.goldAccent.withOpacity(0.4)),
                       ),
                       child: Row(
+                        mainAxisSize: MainAxisSize.min,
                         children: [
-                          Container(
-                            width: 6,
-                            height: 6,
-                            decoration: const BoxDecoration(
-                              shape: BoxShape.circle,
-                              color: Color(0xFF2EC4B6),
-                            ),
-                          ),
+                          const Icon(Icons.stars, color: CosmicTheme.goldAccent, size: 15),
                           const SizedBox(width: 5),
                           Text(
-                            freshBadgeText,
+                            dateStr,
                             style: const TextStyle(
-                              color: Color(0xFF2EC4B6),
+                              color: CosmicTheme.goldSoft,
                               fontWeight: FontWeight.bold,
-                              fontSize: 10.5,
-                              letterSpacing: 0.5,
+                              fontSize: 13,
                             ),
                           ),
                         ],
                       ),
-                    ).animate(onPlay: (controller) => controller.repeat(reverse: true))
-                     .scaleXY(begin: 1.0, end: 1.05, duration: 1500.ms)
-                  else
-                    Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                      decoration: BoxDecoration(
-                        color: Colors.white.withOpacity(0.08),
-                        borderRadius: BorderRadius.circular(8),
-                      ),
-                      child: Text(
-                        archiveBadgeText,
-                        style: const TextStyle(
-                          color: CosmicTheme.textSecondary,
-                          fontWeight: FontWeight.w600,
-                          fontSize: 10.5,
+                    ),
+                    // Бейдж новизны
+                    if (_isToday)
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                        decoration: BoxDecoration(
+                          color: const Color(0xFF2EC4B6).withOpacity(0.2),
+                          borderRadius: BorderRadius.circular(8),
+                          border: Border.all(color: const Color(0xFF2EC4B6).withOpacity(0.5)),
+                        ),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Container(
+                              width: 6,
+                              height: 6,
+                              decoration: const BoxDecoration(
+                                shape: BoxShape.circle,
+                                color: Color(0xFF2EC4B6),
+                              ),
+                            ),
+                            const SizedBox(width: 5),
+                            Text(
+                              freshBadgeText,
+                              style: const TextStyle(
+                                color: Color(0xFF2EC4B6),
+                                fontWeight: FontWeight.bold,
+                                fontSize: 10.5,
+                                letterSpacing: 0.5,
+                              ),
+                            ),
+                          ],
+                        ),
+                      )
+                    else
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                        decoration: BoxDecoration(
+                          color: Colors.white.withOpacity(0.08),
+                          borderRadius: BorderRadius.circular(8),
+                        ),
+                        child: Text(
+                          archiveBadgeText,
+                          style: const TextStyle(
+                            color: CosmicTheme.textSecondary,
+                            fontWeight: FontWeight.w600,
+                            fontSize: 10.5,
+                          ),
                         ),
                       ),
-                    ),
-                ],
+                  ],
+                ),
               ),
               IconButton(
                 onPressed: isLoading ? null : onRefresh,

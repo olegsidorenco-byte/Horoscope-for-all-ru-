@@ -58,7 +58,7 @@ CHALDEAN_RULERS_BY_WEEKDAY = {
 HARMONIOUS_PLANETS = {"Sun", "Jupiter", "Venus", "Mercury"}
 
 
-def datetime_to_jd(dt_utc: datetime) -> float:
+def _datetime_to_jd(dt_utc: datetime) -> float:
     """Преобразует UTC datetime в юлианскую дату JD."""
     if dt_utc.tzinfo is not None:
         dt_utc = dt_utc.astimezone(timezone.utc)
@@ -73,7 +73,7 @@ def datetime_to_jd(dt_utc: datetime) -> float:
     return math.floor(365.25 * (y + 4716)) + math.floor(30.6001 * (m + 1)) + d + b - 1524.5
 
 
-def format_lon_deg(lon_deg: float, lang: str = "ru") -> dict:
+def _format_lon_deg(lon_deg: float, lang: str = "ru") -> dict:
     """Форматирует эклиптическую долготу 0..360° в знак зодиака и градусы/минуты."""
     total_arcmin = int(round((lon_deg % 360.0) * 60)) % (360 * 60)
     idx = (total_arcmin // 1800) % 12
@@ -90,7 +90,7 @@ def format_lon_deg(lon_deg: float, lang: str = "ru") -> dict:
     }
 
 
-def get_true_sun_longitude(jd: float) -> float:
+def _get_true_sun_longitude(jd: float) -> float:
     """Истинная видимая геоцентрическая долгота Солнца (Жан Меес, гл. 25), точность ~0.01°."""
     t = (jd - 2451545.0) / 36525.0
     l0 = (280.46646 + 36000.76983 * t + 0.0003032 * t**2) % 360.0
@@ -107,7 +107,7 @@ def get_true_sun_longitude(jd: float) -> float:
     return apparent % 360.0
 
 
-def get_true_moon_longitude(jd: float) -> float:
+def _get_true_moon_longitude(jd: float) -> float:
     """Истинная эклиптическая долгота Луны (Жан Меес, гл. 47, основные периодические члены ELP2000)."""
     t = (jd - 2451545.0) / 36525.0
     l_prime = (218.3164477 + 481267.88123421 * t - 0.0015786 * t**2 + t**3 / 538841.0 - t**4 / 65194000.0) % 360.0
@@ -163,10 +163,10 @@ def get_true_moon_longitude(jd: float) -> float:
     return (l_prime + sigma_l / 1000000.0) % 360.0
 
 
-def get_lunar_phase_info(jd: float) -> dict:
+def _get_lunar_phase_info(jd: float) -> dict:
     """Возвращает элонгацию Луны, лунный день (1..30) и название фазы на русском."""
-    sun_lon = get_true_sun_longitude(jd)
-    moon_lon = get_true_moon_longitude(jd)
+    sun_lon = _get_true_sun_longitude(jd)
+    moon_lon = _get_true_moon_longitude(jd)
     elong = (moon_lon - sun_lon) % 360.0
     lunar_day = min(30, int(elong // 12.0) + 1)
 
@@ -280,12 +280,12 @@ def _heliocentric_xyz(planet_name: str, t_cent: float) -> tuple[float, float, fl
     return x_ecl, y_ecl, z_ecl
 
 
-def get_geocentric_planet_longitude(planet_name: str, jd: float) -> float:
+def _get_geocentric_planet_longitude(planet_name: str, jd: float) -> float:
     """Геоцентрическая эклиптическая долгота планеты на дату JD."""
     if planet_name == "Sun":
-        return get_true_sun_longitude(jd)
+        return _get_true_sun_longitude(jd)
     if planet_name == "Moon":
-        return get_true_moon_longitude(jd)
+        return _get_true_moon_longitude(jd)
 
     t_cent = (jd - 2451545.0) / 36525.0
     ex, ey, _ = _heliocentric_xyz("Earth", t_cent)
@@ -294,25 +294,25 @@ def get_geocentric_planet_longitude(planet_name: str, jd: float) -> float:
     return (math.degrees(lon_rad) + 360.0) % 360.0
 
 
-def get_all_planet_positions(jd: float, lang: str = "ru") -> dict[str, dict]:
+def _get_all_planet_positions(jd: float, lang: str = "ru") -> dict[str, dict]:
     """Возвращает позиции всех 10 планет и флаг ретроградности для Меркурия–Плутона."""
     positions = {}
     for p_name in ("Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"):
-        lon = get_geocentric_planet_longitude(p_name, jd)
+        lon = _get_geocentric_planet_longitude(p_name, jd)
         retrograde = False
         if p_name not in ("Sun", "Moon"):
-            lon_prev = get_geocentric_planet_longitude(p_name, jd - 0.5)
-            lon_next = get_geocentric_planet_longitude(p_name, jd + 0.5)
+            lon_prev = _get_geocentric_planet_longitude(p_name, jd - 0.5)
+            lon_next = _get_geocentric_planet_longitude(p_name, jd + 0.5)
             diff = (lon_next - lon_prev + 540.0) % 360.0 - 180.0
             retrograde = diff < 0.0
-        info = format_lon_deg(lon, lang=lang)
+        info = _format_lon_deg(lon, lang=lang)
         info["retrograde"] = retrograde
         info["name_ru"] = PLANET_NAMES_RU[p_name]
         positions[p_name] = info
     return positions
 
 
-def compute_houses_cusps(jd: float, lat: float, lon: float) -> dict:
+def _compute_houses_cusps(jd: float, lat: float, lon: float) -> dict:
     """
     Рассчитывает Asc, MC и куспиды 12 домов (Placidus, с безопасным переходом на Equal/Porphyry
     в приполярных широтах |lat| >= 66.5°).
@@ -384,7 +384,7 @@ def compute_houses_cusps(jd: float, lat: float, lon: float) -> dict:
     }
 
 
-def find_house_for_longitude(lon_deg: float, cusps: list[float]) -> int:
+def _find_house_for_longitude(lon_deg: float, cusps: list[float]) -> int:
     """Определяет номер дома (1..12) для долготы планеты по списку куспидов."""
     lon = lon_deg % 360.0
     for i in range(12):
@@ -406,7 +406,7 @@ ASPECT_TYPES = [
 ]
 
 
-def compute_transit_aspects(
+def _compute_transit_aspects(
     transit_positions: dict[str, dict],
     natal_points: dict[str, dict],
     max_aspects: int = 8,
@@ -437,7 +437,7 @@ def compute_transit_aspects(
     return found[:max_aspects]
 
 
-def compute_planetary_hours(
+def _compute_planetary_hours(
     target_dt_local: datetime,
     lat: float,
     lon: float,
@@ -530,12 +530,12 @@ def compute_zodiac_daily_metrics(dt_utc: datetime) -> dict[str, dict]:
     Рассчитывает индивидуальную энергию (%) и счастливые часы для каждого из 12 знаков
     на основе реальных угловых аспектов транзитных Солнца, Луны, Венеры, Марса и Юпитера.
     """
-    jd = datetime_to_jd(dt_utc)
-    sun_lon = get_true_sun_longitude(jd)
-    moon_lon = get_true_moon_longitude(jd)
-    venus_lon = get_geocentric_planet_longitude("Venus", jd)
-    mars_lon = get_geocentric_planet_longitude("Mars", jd)
-    jupiter_lon = get_geocentric_planet_longitude("Jupiter", jd)
+    jd = _datetime_to_jd(dt_utc)
+    sun_lon = _get_true_sun_longitude(jd)
+    moon_lon = _get_true_moon_longitude(jd)
+    venus_lon = _get_geocentric_planet_longitude("Venus", jd)
+    mars_lon = _get_geocentric_planet_longitude("Mars", jd)
+    jupiter_lon = _get_geocentric_planet_longitude("Jupiter", jd)
 
     moon_idx = int((moon_lon % 360.0) // 30.0) % 12
     moon_elem = _SIGN_ELEMENTS[moon_idx]
@@ -577,3 +577,48 @@ def compute_zodiac_daily_metrics(dt_utc: datetime) -> dict[str, dict]:
             "lucky_hours": day_windows[win_idx],
         }
     return metrics
+
+
+def compute_sky_snapshot(dt_utc: datetime, lang: str = "ru") -> dict:
+    """Единый фасад: возвращает юлианский день, фазу Луны и геоцентрические позиции всех 10 планет."""
+    jd = _datetime_to_jd(dt_utc)
+    return {
+        "jd": jd,
+        "lunar": _get_lunar_phase_info(jd),
+        "planets": _get_all_planet_positions(jd, lang=lang),
+    }
+
+
+def compute_natal_chart(jd: float, lat: float, lon: float, lang: str = "ru") -> dict:
+    """Единый фасад натала: рассчитывает куспиды домов Placidus и все 10 планет с привязкой к домам."""
+    houses = _compute_houses_cusps(jd, lat, lon)
+    natal_planets = _get_all_planet_positions(jd, lang=lang)
+    for p_info in natal_planets.values():
+        p_info["house"] = _find_house_for_longitude(p_info["lon"], houses["cusps"])
+    return {
+        "houses_cusps": houses["cusps"],
+        "natal_planets": natal_planets,
+    }
+
+
+def compute_transit_snapshot(
+    t_dt_local: datetime,
+    lat: float,
+    lon: float,
+    user_tz,
+    transit_planets: dict,
+    natal: dict | None = None,
+    max_aspects: int = 6,
+) -> dict:
+    """Единый фасад транзитов: рассчитывает планетарные часы, дома Луны/Солнца и точные аспекты к наталу."""
+    planetary_hours = _compute_planetary_hours(t_dt_local, lat, lon, user_tz)
+    result = {"planetary_hours": planetary_hours}
+    if natal:
+        cusps = natal["houses_cusps"]
+        natal_pts = dict(natal["natal_planets"])
+        natal_pts["Ascendant"] = {"lon": natal["asc_deg_total"], "name_ru": "Асцендент"}
+        natal_pts["MC"] = {"lon": natal["mc_deg_total"], "name_ru": "Середина Неба (MC)"}
+        result["moon_house"] = _find_house_for_longitude(transit_planets["Moon"]["lon"], cusps)
+        result["sun_house"] = _find_house_for_longitude(transit_planets["Sun"]["lon"], cusps)
+        result["aspects"] = _compute_transit_aspects(transit_planets, natal_pts, max_aspects=max_aspects)
+    return result

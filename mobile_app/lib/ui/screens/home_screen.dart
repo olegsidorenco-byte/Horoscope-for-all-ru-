@@ -107,6 +107,10 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
       _errorMessage = null;
     });
 
+    if (mounted) {
+      UpdateService.checkSilentlyOnStartup(context);
+    }
+
     try {
       final h = await HoroscopeSyncService.fetchLatestHoroscope(forceRefresh: forceRefresh);
       final lastRead = await StorageService.getLastReadDate();
@@ -133,11 +137,6 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
         widget.onReadStateChanged?.call();
       } else {
         await NotificationService.clearBadge();
-      }
-
-      // Проверяем наличие новой версии приложения в фоновом режиме
-      if (mounted) {
-        UpdateService.checkSilentlyOnStartup(context);
       }
     } catch (e) {
       if (mounted) {
@@ -198,42 +197,38 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
         ),
         actions: [
           if (_isNewForecast)
-            GestureDetector(
-              onTap: _markAsRead,
-              child: Container(
-                margin: const EdgeInsets.only(right: 6),
-                padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
-                decoration: BoxDecoration(
-                  gradient: const LinearGradient(
-                    colors: [Color(0xFFFF3D71), Color(0xFFFF8F00)],
+            Semantics(
+              button: true,
+              label: l10n.newBadge,
+              child: InkWell(
+                borderRadius: BorderRadius.circular(12),
+                onTap: _markAsRead,
+                child: Container(
+                  margin: const EdgeInsets.only(right: 6),
+                  padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
+                  decoration: BoxDecoration(
+                    color: const Color(0xFFFF3D71),
+                    borderRadius: BorderRadius.circular(12),
                   ),
-                  borderRadius: BorderRadius.circular(12),
-                  boxShadow: [
-                    BoxShadow(
-                      color: const Color(0xFFFF3D71).withOpacity(0.5),
-                      blurRadius: 8,
-                      offset: const Offset(0, 2),
-                    ),
-                  ],
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    const Icon(Icons.circle, color: Colors.white, size: 7),
-                    const SizedBox(width: 5),
-                    Text(
-                      l10n.newBadge,
-                      style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 10,
-                        fontWeight: FontWeight.w900,
-                        letterSpacing: 0.6,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Icon(Icons.fiber_manual_record, color: Colors.white, size: 7),
+                      const SizedBox(width: 5),
+                      Text(
+                        l10n.newBadge,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 10,
+                          fontWeight: FontWeight.w700,
+                          letterSpacing: 0.3,
+                        ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
               ),
-            ).animate(onPlay: (c) => c.repeat(reverse: true)).scale(begin: const Offset(1, 1), end: const Offset(1.06, 1.06), duration: 800.ms),
+            ),
           IconButton(
             icon: const Icon(Icons.settings_outlined, color: CosmicTheme.cyanAccent),
             tooltip: l10n.settingsTitle,
@@ -329,27 +324,21 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
               margin: const EdgeInsets.fromLTRB(16, 8, 16, 8),
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(
-                gradient: const LinearGradient(
-                  colors: [Color(0xFF8A2387), Color(0xFFE94057), Color(0xFFF27121)],
-                ),
+                color: CosmicTheme.backgroundElevated,
                 borderRadius: BorderRadius.circular(18),
-                boxShadow: [
-                  BoxShadow(
-                    color: const Color(0xFFE94057).withOpacity(0.4),
-                    blurRadius: 14,
-                    offset: const Offset(0, 5),
-                  ),
-                ],
+                border: Border.all(
+                  color: CosmicTheme.goldAccent.withValues(alpha: 0.45),
+                ),
               ),
               child: Row(
                 children: [
                   Container(
                     padding: const EdgeInsets.all(8),
                     decoration: BoxDecoration(
-                      color: Colors.white.withOpacity(0.2),
+                      color: CosmicTheme.goldAccent.withValues(alpha: 0.16),
                       shape: BoxShape.circle,
                     ),
-                    child: const Icon(Icons.mark_email_unread_rounded, color: Colors.white, size: 22),
+                    child: const Icon(Icons.mark_email_unread_rounded, color: CosmicTheme.goldAccent, size: 22),
                   ),
                   const SizedBox(width: 12),
                   Expanded(
@@ -359,10 +348,10 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
                         Text(
                           l10n.unreadForecast,
                           style: const TextStyle(
-                            color: Colors.white70,
-                            fontWeight: FontWeight.w900,
-                            fontSize: 10,
-                            letterSpacing: 0.8,
+                            color: CosmicTheme.goldSoft,
+                            fontWeight: FontWeight.w700,
+                            fontSize: 10.5,
+                            letterSpacing: 0.3,
                           ),
                         ),
                         const SizedBox(height: 2),
@@ -627,14 +616,9 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
       margin: const EdgeInsets.fromLTRB(16, 6, 16, 8),
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
       decoration: BoxDecoration(
-        gradient: LinearGradient(
-          colors: [
-            const Color(0xFF2A2356).withOpacity(0.8),
-            CosmicTheme.backgroundCard.withOpacity(0.9),
-          ],
-        ),
+        color: CosmicTheme.backgroundCard,
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: CosmicTheme.goldAccent.withOpacity(0.3)),
+        border: Border.all(color: CosmicTheme.goldAccent.withValues(alpha: 0.3)),
       ),
       child: Row(
         children: [

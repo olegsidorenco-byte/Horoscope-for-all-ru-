@@ -20,15 +20,9 @@ import requests
 from astronomy_engine import (
     ZODIAC_BY_LANG,
     ZODIAC_SIGNS_RU,
-    compute_houses_cusps,
-    compute_planetary_hours,
-    compute_transit_aspects,
-    datetime_to_jd,
-    find_house_for_longitude,
-    format_lon_deg,
-    get_all_planet_positions,
-    get_lunar_phase_info,
-    get_true_sun_longitude,
+    compute_natal_chart,
+    compute_sky_snapshot,
+    compute_transit_snapshot,
 )
 
 
@@ -251,9 +245,10 @@ def get_astronomical_context(target_date_str: str) -> dict:
     ]
     day_info = weekdays_data[dt.weekday()]
 
-    jd = datetime_to_jd(dt)
-    lunar = get_lunar_phase_info(jd)
-    planets = get_all_planet_positions(jd, lang="ru")
+    sky = compute_sky_snapshot(dt, lang="ru")
+    jd = sky["jd"]
+    lunar = sky["lunar"]
+    planets = sky["planets"]
 
     sun_sign = planets["Sun"]["sign_ru"]
     moon_sign = planets["Moon"]["sign_ru"]
@@ -732,10 +727,9 @@ def calculate_natal_asc_mc(birth_date_str: str, birth_time_str: str, birth_city:
         mc_idx = (mc_total_arcmin // 1800) % 12
         mc_rem = mc_total_arcmin % 1800
 
-        houses = compute_houses_cusps(jd, lat, lon)
-        natal_planets = get_all_planet_positions(jd, lang="ru")
-        for p_info in natal_planets.values():
-            p_info["house"] = find_house_for_longitude(p_info["lon"], houses["cusps"])
+        natal_chart = compute_natal_chart(jd, lat, lon, lang="ru")
+        houses_cusps = natal_chart["houses_cusps"]
+        natal_planets = natal_chart["natal_planets"]
 
         return {
             'asc_deg_total': asc_deg,
@@ -746,7 +740,7 @@ def calculate_natal_asc_mc(birth_date_str: str, birth_time_str: str, birth_city:
             'mc_sign': zodiac_nom[mc_idx],
             'mc_sign_gen': zodiac_gen[mc_idx],
             'mc_degree': f"{mc_rem // 60}°{mc_rem % 60:02d}'",
-            'houses_cusps': houses["cusps"],
+            'houses_cusps': houses_cusps,
             'natal_planets': natal_planets,
             'jd_birth': jd,
         }
@@ -1069,7 +1063,15 @@ def build_horoscope_prompt(user_profile: dict, target_date: str = None, lang: st
         if parsed_tdate
         else datetime.now(user_tz)
     )
-    planetary_hours = compute_planetary_hours(t_dt_local, city_geo[0], city_geo[1], user_tz)
+    transit_snap = compute_transit_snapshot(
+        t_dt_local,
+        city_geo[0],
+        city_geo[1],
+        user_tz,
+        astro["planets"],
+        natal=None,
+    )
+    planetary_hours = transit_snap["planetary_hours"]
     favorable_windows_str = ", ".join(planetary_hours["favorable_windows"]) or "10:00–12:00, 14:30–16:00"
 
     planets_t = astro["planets"]
@@ -1093,12 +1095,18 @@ def build_horoscope_prompt(user_profile: dict, target_date: str = None, lang: st
         sun_info = f"• ОСНОВНОЙ СОЛНЕЧНЫЙ ЗНАК ЗОДИАКА: {sun_sign.upper()} (родился {birth_date})\n" if sun_sign else ""
 
         if natal:
-            moon_house = find_house_for_longitude(planets_t["Moon"]["lon"], natal["houses_cusps"])
-            sun_house = find_house_for_longitude(planets_t["Sun"]["lon"], natal["houses_cusps"])
-            natal_pts = dict(natal["natal_planets"])
-            natal_pts["Ascendant"] = {"lon": natal["asc_deg_total"], "name_ru": "Асцендент"}
-            natal_pts["MC"] = {"lon": natal["mc_deg_total"], "name_ru": "Середина Неба (MC)"}
-            real_aspects = compute_transit_aspects(planets_t, natal_pts, max_aspects=6)
+            t_snap = compute_transit_snapshot(
+                t_dt_local,
+                city_geo[0],
+                city_geo[1],
+                user_tz,
+                planets_t,
+                natal=natal,
+                max_aspects=6,
+            )
+            moon_house = t_snap["moon_house"]
+            sun_house = t_snap["sun_house"]
+            real_aspects = t_snap["aspects"]
             aspects_lines = "; ".join(
                 f"транзитный {a['transit_planet_ru']} ({a['transit_sign']}) {a['aspect_ru']} натальный {a['natal_point_ru']} (орбис {a['orb']}°)"
                 for a in real_aspects
