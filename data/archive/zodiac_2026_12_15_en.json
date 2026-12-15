@@ -1,0 +1,151 @@
+{
+  "date": "15.12.2026",
+  "raw_text": "Good morning! Wrap your hands around a warm cup of coffee or tea, smile at the new day, and trust the gentle flow of the universe. Let Tuesday's active spark blend with quiet intuition. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope for December 15 (Tuesday)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. December 15.</b>\n✨ Mars fuels your drive, while the Pisces Moon softens your edges. Channel this rare blend of courage and empathy into a creative project.\n<b>TIP OF THE DAY ☝️</b> Pause for three deep breaths before answering.\n\n<b>♉️ Taurus. December 15.</b>\n✨ Your steady nature finds comfort in today's intuitive rhythm. A quiet conversation could reveal a hidden opportunity for financial or personal growth.\n<b>TIP OF THE DAY ☝️</b> Treat yourself to something warm and comforting today.\n\n<b>♊️ Gemini. December 15.</b>\n✨ Your mind is buzzing with big Sagittarian ideas, yet your heart craves deeper meaning. Listen closely to what isn't being said in your conversations.\n<b>TIP OF THE DAY ☝️</b> Write down one inspiring thought before noon.\n\n<b>♋️ Cancer. December 15.</b>\n✨ With the Moon in fellow water sign Pisces, your intuition is your superpower today. Trust your gut feelings when navigating work tasks or family matters.\n<b>TIP OF THE DAY ☝️</b> Drink plenty of water and protect your peace.\n\n<b>♌️ Leo. December 15.</b>\n✨ Tuesday's fiery energy boosts your natural charisma, while the Moon invites you to lead with kindness. A bold yet gentle approach will win everyone over.\n<b>TIP OF THE DAY ☝️</b> Share a genuine compliment with a colleague.\n\n<b>♍️ Virgo. December 15.</b>\n✨ The Pisces Moon highlights your relationships, asking you to release perfectionism. Embrace the small, imperfect moments of connection with those around you.\n<b>TIP OF THE DAY ☝️</b> Let go of one minor worry today.\n\n<b>♎️ Libra. December 15.</b>\n✨ Balance action with rest as Mars pushes you forward and the Moon slows the pace. Organizing your workspace will bring immediate mental clarity and calm.\n<b>TIP OF THE DAY ☝️</b> Clear five unnecessary items from your desk.\n\n<b>♏️ Scorpio. December 15.</b>\n✨ Deep emotional insights surface effortlessly today, fueling your passion. Use this magnetic energy to transform a lingering challenge into a creative victory.\n<b>TIP OF THE DAY ☝️</b> Express your feelings honestly to someone you trust.\n\n<b>♐️ Sagittarius. December 15.</b>\n✨ With the Sun in your sign, optimism lights your path, while the Moon grounds you at home. Balance your grand visions with quiet, nurturing moments.\n<b>TIP OF THE DAY ☝️</b> Call a loved one just to say hello.\n\n<b>♑️ Capricorn. December 15.</b>\n✨ Your practical mind benefits from a touch of dreamy inspiration today. Don't dismiss a sudden creative hunch—it might hold the key to your next goal.\n<b>TIP OF THE DAY ☝️</b> Take a short walk without your phone.\n\n<b>♒️ Aquarius. December 15.</b>\n✨ Financial or personal values come into gentle focus under today's sky. Trust your unique perspective, but stay open to collaborative advice from friends.\n<b>TIP OF THE DAY ☝️</b> Review your budget with a calm, optimistic mind.\n\n<b>♓️ Pisces. December 15.</b>\n✨ The Moon in your sign amplifies your sensitivity and artistic grace. Step into the spotlight with confidence; your gentle wisdom is exactly what others need.\n<b>TIP OF THE DAY ☝️</b> Spend ten minutes doing something purely creative.\n\n✨✨✨ <i>Like a river that carves stone not by force, but by persistent, gentle flow, your quiet kindness today will move mountains.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fire",
+      "color": "0xFFE63946",
+      "focus": "Tip: Pause for three deep breaths before answering.",
+      "energy": "90%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Mars fuels your drive, while the Pisces Moon softens your edges. Channel this rare blend of courage and empathy into a creative project.\n\nTIP OF THE DAY ☝️ Pause for three deep breaths before answering."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Earth",
+      "color": "0xFF2A9D8F",
+      "focus": "Tip: Treat yourself to something warm and comforting today.",
+      "energy": "81%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Your steady nature finds comfort in today's intuitive rhythm. A quiet conversation could reveal a hidden opportunity for financial or personal growth.\n\nTIP OF THE DAY ☝️ Treat yourself to something warm and comforting today."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Tip: Write down one inspiring thought before noon.",
+      "energy": "68%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Your mind is buzzing with big Sagittarian ideas, yet your heart craves deeper meaning. Listen closely to what isn't being said in your conversations.\n\nTIP OF THE DAY ☝️ Write down one inspiring thought before noon."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Water",
+      "color": "0xFF457B9D",
+      "focus": "Tip: Drink plenty of water and protect your peace.",
+      "energy": "93%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ With the Moon in fellow water sign Pisces, your intuition is your superpower today. Trust your gut feelings when navigating work tasks or family matters.\n\nTIP OF THE DAY ☝️ Drink plenty of water and protect your peace."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fire",
+      "color": "0xFFF4A261",
+      "focus": "Tip: Share a genuine compliment with a colleague.",
+      "energy": "88%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Tuesday's fiery energy boosts your natural charisma, while the Moon invites you to lead with kindness. A bold yet gentle approach will win everyone over.\n\nTIP OF THE DAY ☝️ Share a genuine compliment with a colleague."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Earth",
+      "color": "0xFF588157",
+      "focus": "Tip: Let go of one minor worry today.",
+      "energy": "76%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ The Pisces Moon highlights your relationships, asking you to release perfectionism. Embrace the small, imperfect moments of connection with those around you.\n\nTIP OF THE DAY ☝️ Let go of one minor worry today."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Tip: Clear five unnecessary items from your desk.",
+      "energy": "83%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Balance action with rest as Mars pushes you forward and the Moon slows the pace. Organizing your workspace will bring immediate mental clarity and calm.\n\nTIP OF THE DAY ☝️ Clear five unnecessary items from your desk."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Water",
+      "color": "0xFF9D0208",
+      "focus": "Tip: Express your feelings honestly to someone you trust.",
+      "energy": "91%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Deep emotional insights surface effortlessly today, fueling your passion. Use this magnetic energy to transform a lingering challenge into a creative victory.\n\nTIP OF THE DAY ☝️ Express your feelings honestly to someone you trust."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fire",
+      "color": "0xFFE76F51",
+      "focus": "Tip: Call a loved one just to say hello.",
+      "energy": "81%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ With the Sun in your sign, optimism lights your path, while the Moon grounds you at home. Balance your grand visions with quiet, nurturing moments.\n\nTIP OF THE DAY ☝️ Call a loved one just to say hello."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Earth",
+      "color": "0xFF3A5A40",
+      "focus": "Tip: Take a short walk without your phone.",
+      "energy": "87%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Your practical mind benefits from a touch of dreamy inspiration today. Don't dismiss a sudden creative hunch—it might hold the key to your next goal.\n\nTIP OF THE DAY ☝️ Take a short walk without your phone."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Tip: Review your budget with a calm, optimistic mind.",
+      "energy": "77%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Financial or personal values come into gentle focus under today's sky. Trust your unique perspective, but stay open to collaborative advice from friends.\n\nTIP OF THE DAY ☝️ Review your budget with a calm, optimistic mind."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Water",
+      "color": "0xFF7209B7",
+      "focus": "Tip: Spend ten minutes doing something purely creative.",
+      "energy": "82%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ The Moon in your sign amplifies your sensitivity and artistic grace. Step into the spotlight with confidence; your gentle wisdom is exactly what others need.\n\nTIP OF THE DAY ☝️ Spend ten minutes doing something purely creative."
+    }
+  ],
+  "updated_at": "2026-12-15T04:31:59.258280Z"
+}
