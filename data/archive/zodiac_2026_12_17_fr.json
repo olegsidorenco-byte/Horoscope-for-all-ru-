@@ -1,0 +1,151 @@
+{
+  "date": "17.12.2026",
+  "raw_text": "Bonjour à tous ! ☀️☕️🌿 Que ce jeudi commence par une tasse de café chaud, un sourire sincère et une belle confiance en la vie. Laissez l'énergie douce de cette journée vous guider vers l'harmonie.\n\n☀️🌿 <b>Horoscope du 17 décembre (Jeudi)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Bélier. 17 décembre.</b>\n✨ Votre énergie fougueuse s'adoucit aujourd'hui pour laisser place à une belle intuition. Écoutez vos ressentis avant d'agir, une révélation intérieure vous guide.\n<b>CONSEIL DU JOUR ☝️</b> Prenez dix minutes de silence ce matin.\n\n<b>♉️ Taureau. 17 décembre.</b>\n✨ La journée favorise les échanges sincères et le soutien de vos proches. Osez partager vos projets avec confiance, votre authenticité attire de belles opportunités.\n<b>CONSEIL DU JOUR ☝️</b> Appelez un ami qui vous inspire.\n\n<b>♊️ Gémeaux. 17 décembre.</b>\n✨ Votre esprit vif trouve un équilibre précieux entre ambition et créativité. C'est le moment idéal pour ajuster vos objectifs professionnels avec souplesse et optimisme.\n<b>CONSEIL DU JOUR ☝️</b> Notez trois idées nouvelles sur papier.\n\n<b>♋️ Cancer. 17 décembre.</b>\n✨ L'eau émotionnelle du jour nourrit votre besoin de sens et d'évasion. Laissez votre imagination voyager loin des tracas quotidiens pour retrouver votre sérénité.\n<b>CONSEIL DU JOUR ☝️</b> Écoutez une musique qui apaise votre cœur.\n\n<b>♌️ Lion. 17 décembre.</b>\n✨ Une transformation douce s'opère dans votre manière d'aborder les défis. Acceptez de lâcher prise sur ce que vous ne contrôlez pas pour rayonner autrement.\n<b>CONSEIL DU JOUR ☝️</b> Offrez un compliment sincère sans rien attendre.\n\n<b>♍️ Vierge. 17 décembre.</b>\n✨ Vos relations sont au cœur de cette journée placée sous le signe de l'écoute. Accueillez les émotions des autres avec bienveillance sans chercher à tout résoudre.\n<b>CONSEIL DU JOUR ☝️</b> Pratiquez l'écoute active lors d'une discussion.\n\n<b>♎️ Balance. 17 décembre.</b>\n✨ Votre quotidien demande un peu plus de douceur et de rythme adapté. Prenez soin de votre corps et organisez vos tâches avec légèreté et plaisir.\n<b>CONSEIL DU JOUR ☝️</b> Buvez un grand verre d'eau citronnée.\n\n<b>♏️ Scorpion. 17 décembre.</b>\n✨ Votre créativité et votre sensibilité s'unissent pour illuminer votre journée. Laissez parler votre cœur dans vos passions, l'inspiration est au rendez-vous.\n<b>CONSEIL DU JOUR ☝️</b> Accordez-vous un moment pour créer quelque chose.\n\n<b>♐️ Sagittaire. 17 décembre.</b>\n✨ Le Soleil dans votre signe vous pousse vers l'avant, mais votre foyer réclame votre attention. Trouvez le juste milieu entre vos grands rêves et votre cocon.\n<b>CONSEIL DU JOUR ☝️</b> Rangez un petit coin de votre maison.\n\n<b>♑️ Capricorne. 17 décembre.</b>\n✨ Vos mots portent une douceur inhabituelle qui facilite les négociations. Exprimez vos idées avec calme et clarté, votre entourage sera particulièrement réceptif.\n<b>CONSEIL DU JOUR ☝️</b> Envoyez un message bienveillant à un collègue.\n\n<b>♒️ Verseau. 17 décembre.</b>\n✨ Votre rapport à vos ressources et à votre valeur personnelle s'éclaircit. Faites confiance à votre intuition pour gérer vos priorités matérielles avec sagesse.\n<b>CONSEIL DU JOUR ☝️</b> Évaluez vos dépenses avec calme et sérénité.\n\n<b>♓️ Poissons. 17 décembre.</b>\n✨ La Lune dans votre signe amplifie votre magnétisme naturel et votre empathie. Suivez votre boussole intérieure, elle vous mène exactement là où vous devez être.\n<b>CONSEIL DU JOUR ☝️</b> Faites confiance à votre première impression aujourd'hui.\n\n✨✨✨ <i>La rivière ne lutte jamais contre les rochers ; elle les contourne avec grâce et finit toujours par rejoindre l'océan. Faites confiance au courant de la vie.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Bélier",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feu",
+      "color": "0xFFE63946",
+      "focus": "Conseil: Prenez dix minutes de silence ce matin.",
+      "energy": "90%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Votre énergie fougueuse s'adoucit aujourd'hui pour laisser place à une belle intuition. Écoutez vos ressentis avant d'agir, une révélation intérieure vous guide.\n\nCONSEIL DU JOUR ☝️ Prenez dix minutes de silence ce matin."
+    },
+    {
+      "id": "taurus",
+      "name": "Taureau",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Terre",
+      "color": "0xFF2A9D8F",
+      "focus": "Conseil: Appelez un ami qui vous inspire.",
+      "energy": "81%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ La journée favorise les échanges sincères et le soutien de vos proches. Osez partager vos projets avec confiance, votre authenticité attire de belles opportunités.\n\nCONSEIL DU JOUR ☝️ Appelez un ami qui vous inspire."
+    },
+    {
+      "id": "gemini",
+      "name": "Gémeaux",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Conseil: Notez trois idées nouvelles sur papier.",
+      "energy": "68%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Votre esprit vif trouve un équilibre précieux entre ambition et créativité. C'est le moment idéal pour ajuster vos objectifs professionnels avec souplesse et optimisme.\n\nCONSEIL DU JOUR ☝️ Notez trois idées nouvelles sur papier."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Eau",
+      "color": "0xFF457B9D",
+      "focus": "Conseil: Écoutez une musique qui apaise votre cœur.",
+      "energy": "93%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ L'eau émotionnelle du jour nourrit votre besoin de sens et d'évasion. Laissez votre imagination voyager loin des tracas quotidiens pour retrouver votre sérénité.\n\nCONSEIL DU JOUR ☝️ Écoutez une musique qui apaise votre cœur."
+    },
+    {
+      "id": "leo",
+      "name": "Lion",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feu",
+      "color": "0xFFF4A261",
+      "focus": "Conseil: Offrez un compliment sincère sans rien attendre.",
+      "energy": "88%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Une transformation douce s'opère dans votre manière d'aborder les défis. Acceptez de lâcher prise sur ce que vous ne contrôlez pas pour rayonner autrement.\n\nCONSEIL DU JOUR ☝️ Offrez un compliment sincère sans rien attendre."
+    },
+    {
+      "id": "virgo",
+      "name": "Vierge",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Terre",
+      "color": "0xFF588157",
+      "focus": "Conseil: Pratiquez l'écoute active lors d'une discussion.",
+      "energy": "76%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Vos relations sont au cœur de cette journée placée sous le signe de l'écoute. Accueillez les émotions des autres avec bienveillance sans chercher à tout résoudre.\n\nCONSEIL DU JOUR ☝️ Pratiquez l'écoute active lors d'une discussion."
+    },
+    {
+      "id": "libra",
+      "name": "Balance",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Conseil: Buvez un grand verre d'eau citronnée.",
+      "energy": "83%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Votre quotidien demande un peu plus de douceur et de rythme adapté. Prenez soin de votre corps et organisez vos tâches avec légèreté et plaisir.\n\nCONSEIL DU JOUR ☝️ Buvez un grand verre d'eau citronnée."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Eau",
+      "color": "0xFF9D0208",
+      "focus": "Conseil: Accordez-vous un moment pour créer quelque chose.",
+      "energy": "91%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Votre créativité et votre sensibilité s'unissent pour illuminer votre journée. Laissez parler votre cœur dans vos passions, l'inspiration est au rendez-vous.\n\nCONSEIL DU JOUR ☝️ Accordez-vous un moment pour créer quelque chose."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittaire",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feu",
+      "color": "0xFFE76F51",
+      "focus": "Conseil: Rangez un petit coin de votre maison.",
+      "energy": "81%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Le Soleil dans votre signe vous pousse vers l'avant, mais votre foyer réclame votre attention. Trouvez le juste milieu entre vos grands rêves et votre cocon.\n\nCONSEIL DU JOUR ☝️ Rangez un petit coin de votre maison."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorne",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Terre",
+      "color": "0xFF3A5A40",
+      "focus": "Conseil: Envoyez un message bienveillant à un collègue.",
+      "energy": "87%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Vos mots portent une douceur inhabituelle qui facilite les négociations. Exprimez vos idées avec calme et clarté, votre entourage sera particulièrement réceptif.\n\nCONSEIL DU JOUR ☝️ Envoyez un message bienveillant à un collègue."
+    },
+    {
+      "id": "aquarius",
+      "name": "Verseau",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Conseil: Évaluez vos dépenses avec calme et sérénité.",
+      "energy": "77%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Votre rapport à vos ressources et à votre valeur personnelle s'éclaircit. Faites confiance à votre intuition pour gérer vos priorités matérielles avec sagesse.\n\nCONSEIL DU JOUR ☝️ Évaluez vos dépenses avec calme et sérénité."
+    },
+    {
+      "id": "pisces",
+      "name": "Poissons",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Eau",
+      "color": "0xFF7209B7",
+      "focus": "Conseil: Faites confiance à votre première impression aujourd'hui.",
+      "energy": "82%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ La Lune dans votre signe amplifie votre magnétisme naturel et votre empathie. Suivez votre boussole intérieure, elle vous mène exactement là où vous devez être.\n\nCONSEIL DU JOUR ☝️ Faites confiance à votre première impression aujourd'hui."
+    }
+  ],
+  "updated_at": "2026-12-17T04:32:14.904031Z"
+}
