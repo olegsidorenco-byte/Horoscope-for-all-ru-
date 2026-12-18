@@ -1,0 +1,151 @@
+{
+  "date": "18.12.2026",
+  "raw_text": "¡Buenos días, almas luminosas! ☀️☕️🌿 Que el aroma del café recién hecho despierte tu entusiasmo y la suavidad de este viernes abrace tu corazón. Confía en el ritmo perfecto del universo y regala una sonrisa sincera al mundo. ✨\n\n☀️🌿 <b>Horóscopo para el 18 de diciembre (Viernes)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 18 de diciembre.</b>\n✨ La Luna en tu signo enciende tu chispa interior y te impulsa a liderar con valentía. Hoy tu magnetismo personal abre puertas que parecían cerradas.\n<b>CONSEJO DEL DÍA ☝️</b> Da el primer paso en ese proyecto pendiente.\n\n<b>♉️ Tauro. 18 de diciembre.</b>\n✨ Tu regente Venus te invita a buscar belleza y calma en medio de la prisa. Escucha tu intuición antes de tomar decisiones importantes sobre tu bienestar.\n<b>CONSEJO DEL DÍA ☝️</b> Regálate un momento de silencio y disfrute sensorial.\n\n<b>♊️ Géminis. 18 de diciembre.</b>\n✨ Tu mente brilla con ideas frescas y el diálogo fluye con mucha naturalidad. Es un día ideal para conectar con amigos y compartir tus sueños.\n<b>CONSEJO DEL DÍA ☝️</b> Llama a esa persona especial y proponle un plan.\n\n<b>♋️ Cáncer. 18 de diciembre.</b>\n✨ Sientes un impulso renovado para destacar en lo profesional sin perder tu sensibilidad. Confía en tu capacidad para equilibrar ambición y ternura.\n<b>CONSEJO DEL DÍA ☝️</b> Defiende tus ideas con firmeza pero con amabilidad.\n\n<b>♌️ Leo. 18 de diciembre.</b>\n✨ La energía de fuego te llena de optimismo y ganas de explorar nuevos horizontes. Tu entusiasmo resulta contagioso e inspira a quienes te rodean.\n<b>CONSEJO DEL DÍA ☝️</b> Atrévete a salir de la rutina esta tarde.\n\n<b>♍️ Virgo. 18 de diciembre.</b>\n✨ Hoy es buen momento para soltar el control y confiar en los procesos emocionales. Una conversación profunda traerá alivio y claridad a tu corazón.\n<b>CONSEJO DEL DÍA ☝️</b> Agradece lo que tienes antes de pedir más.\n\n<b>♎️ Libra. 18 de diciembre.</b>\n✨ El viernes resalta tu encanto natural y favorece los acuerdos en pareja o con socios. Busca el punto medio donde todos se sientan valorados.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha con atención y cede en lo pequeño.\n\n<b>♏️ Escorpio. 18 de diciembre.</b>\n✨ Tu energía se enfoca en ordenar tu día a día con pasión y eficiencia. Pequeños ajustes en tus hábitos transformarán por completo tu estado de ánimo.\n<b>CONSEJO DEL DÍA ☝️</b> Organiza tu espacio y prioriza tu descanso.\n\n<b>♐️ Sagitario. 18 de diciembre.</b>\n✨ Con el Sol en tu signo, irradias alegría, creatividad y ganas de amar sin miedo. Es una jornada perfecta para expresar lo que sientes.\n<b>CONSEJO DEL DÍA ☝️</b> Haz algo divertido que te haga reír a carcajadas.\n\n<b>♑️ Capricornio. 18 de diciembre.</b>\n✨ El hogar y tus raíces te piden atención y calidez en este día. Encontrarás la paz necesaria si bajas el ritmo y te rodeas de los tuyos.\n<b>CONSEJO DEL DÍA ☝️</b> Comparte una cena tranquila con tu familia.\n\n<b>♒️ Acuario. 18 de diciembre.</b>\n✨ Tu curiosidad está despierta y las noticias inesperadas alegran tu jornada. Aprovecha tu agilidad mental para resolver asuntos pendientes con ingenio.\n<b>CONSEJO DEL DÍA ☝️</b> Anota esa idea brillante antes de olvidarla.\n\n<b>♓️ Piscis. 18 de diciembre.</b>\n✨ Hoy valoras más que nunca la estabilidad y los gestos concretos de afecto. Confía en tu talento para materializar tus deseos con suavidad y fe.\n<b>CONSEJO DEL DÍA ☝️</b> Date un pequeño gusto que celebre tu esfuerzo.\n\n✨✨✨ <i>La verdadera paz no nace de controlar el viento, sino de aprender a bailar con él sabiendo que la vida siempre te sostiene.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Da el primer paso en ese proyecto pendiente.",
+      "energy": "97%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ La Luna en tu signo enciende tu chispa interior y te impulsa a liderar con valentía. Hoy tu magnetismo personal abre puertas que parecían cerradas.\n\nCONSEJO DEL DÍA ☝️ Da el primer paso en ese proyecto pendiente."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Regálate un momento de silencio y disfrute sensorial.",
+      "energy": "78%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Tu regente Venus te invita a buscar belleza y calma en medio de la prisa. Escucha tu intuición antes de tomar decisiones importantes sobre tu bienestar.\n\nCONSEJO DEL DÍA ☝️ Regálate un momento de silencio y disfrute sensorial."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Llama a esa persona especial y proponle un plan.",
+      "energy": "74%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Tu mente brilla con ideas frescas y el diálogo fluye con mucha naturalidad. Es un día ideal para conectar con amigos y compartir tus sueños.\n\nCONSEJO DEL DÍA ☝️ Llama a esa persona especial y proponle un plan."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Defiende tus ideas con firmeza pero con amabilidad.",
+      "energy": "80%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Sientes un impulso renovado para destacar en lo profesional sin perder tu sensibilidad. Confía en tu capacidad para equilibrar ambición y ternura.\n\nCONSEJO DEL DÍA ☝️ Defiende tus ideas con firmeza pero con amabilidad."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Atrévete a salir de la rutina esta tarde.",
+      "energy": "97%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ La energía de fuego te llena de optimismo y ganas de explorar nuevos horizontes. Tu entusiasmo resulta contagioso e inspira a quienes te rodean.\n\nCONSEJO DEL DÍA ☝️ Atrévete a salir de la rutina esta tarde."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Agradece lo que tienes antes de pedir más.",
+      "energy": "80%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Hoy es buen momento para soltar el control y confiar en los procesos emocionales. Una conversación profunda traerá alivio y claridad a tu corazón.\n\nCONSEJO DEL DÍA ☝️ Agradece lo que tienes antes de pedir más."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Escucha con atención y cede en lo pequeño.",
+      "energy": "79%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ El viernes resalta tu encanto natural y favorece los acuerdos en pareja o con socios. Busca el punto medio donde todos se sientan valorados.\n\nCONSEJO DEL DÍA ☝️ Escucha con atención y cede en lo pequeño."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Organiza tu espacio y prioriza tu descanso.",
+      "energy": "82%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Tu energía se enfoca en ordenar tu día a día con pasión y eficiencia. Pequeños ajustes en tus hábitos transformarán por completo tu estado de ánimo.\n\nCONSEJO DEL DÍA ☝️ Organiza tu espacio y prioriza tu descanso."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Haz algo divertido que te haga reír a carcajadas.",
+      "energy": "94%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Con el Sol en tu signo, irradias alegría, creatividad y ganas de amar sin miedo. Es una jornada perfecta para expresar lo que sientes.\n\nCONSEJO DEL DÍA ☝️ Haz algo divertido que te haga reír a carcajadas."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Comparte una cena tranquila con tu familia.",
+      "energy": "80%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ El hogar y tus raíces te piden atención y calidez en este día. Encontrarás la paz necesaria si bajas el ritmo y te rodeas de los tuyos.\n\nCONSEJO DEL DÍA ☝️ Comparte una cena tranquila con tu familia."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Anota esa idea brillante antes de olvidarla.",
+      "energy": "80%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Tu curiosidad está despierta y las noticias inesperadas alegran tu jornada. Aprovecha tu agilidad mental para resolver asuntos pendientes con ingenio.\n\nCONSEJO DEL DÍA ☝️ Anota esa idea brillante antes de olvidarla."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Date un pequeño gusto que celebre tu esfuerzo.",
+      "energy": "73%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Hoy valoras más que nunca la estabilidad y los gestos concretos de afecto. Confía en tu talento para materializar tus deseos con suavidad y fe.\n\nCONSEJO DEL DÍA ☝️ Date un pequeño gusto que celebre tu esfuerzo."
+    }
+  ],
+  "updated_at": "2026-12-18T04:31:53.900260Z"
+}

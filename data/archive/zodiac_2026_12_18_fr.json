@@ -1,0 +1,151 @@
+{
+  "date": "18.12.2026",
+  "raw_text": "Bonjour et belle journée à tous ! ☀️☕️🌿 Que ce vendredi vous apporte la chaleur d'un bon café, des sourires sincères et une belle énergie pour avancer avec confiance.\n\n☀️🌿 <b>Horoscope du 18 décembre (Vendredi)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Bélier. 18 décembre.</b>\n✨ La Lune dans votre signe décuple votre élan vital et votre franchise. Canalisez cette belle fougue pour initier un projet qui vous tient à cœur.\n<b>CONSEIL DU JOUR ☝️</b> Exprimez vos envies avec douceur et assurance.\n\n<b>♉️ Taureau. 18 décembre.</b>\n✨ Sous l'influence de Vénus, votre besoin de confort et de sérénité s'accentue. Prenez le temps d'apprécier les petits plaisirs simples sans vous presser.\n<b>CONSEIL DU JOUR ☝️</b> Offrez-vous une pause gourmande ou musicale aujourd'hui.\n\n<b>♊️ Gémeaux. 18 décembre.</b>\n✨ Votre esprit vif capte chaque nuance de votre entourage avec une grande aisance. Les échanges spontanés vous ouvriront des portes inattendues et joyeuses.\n<b>CONSEIL DU JOUR ☝️</b> Appelez un ami pour partager une bonne nouvelle.\n\n<b>♋️ Cancer. 18 décembre.</b>\n✨ Votre sensibilité devient une véritable boussole pour naviguer dans vos relations. Écoutez votre intuition, elle vous guidera vers plus d'harmonie intérieure.\n<b>CONSEIL DU JOUR ☝️</b> Créez une ambiance chaleureuse dans votre espace personnel.\n\n<b>♌️ Lion. 18 décembre.</b>\n✨ Votre charisme naturel rayonne et attire naturellement la sympathie des autres. C'est le moment idéal pour inspirer votre entourage par votre générosité.\n<b>CONSEIL DU JOUR ☝️</b> Complimentez sincèrement une personne de votre entourage.\n\n<b>♍️ Vierge. 18 décembre.</b>\n✨ L'énergie du jour vous invite à lâcher prise sur les détails superflus. Faites confiance à votre organisation pour avancer sereinement vers vos objectifs.\n<b>CONSEIL DU JOUR ☝️</b> Déléguez une petite tâche pour alléger votre journée.\n\n<b>♎️ Balance. 18 décembre.</b>\n✨ Vénus veille sur votre équilibre et favorise les rapprochements sincères. Cherchez le compromis avec élégance, votre diplomatie fera des merveilles.\n<b>CONSEIL DU JOUR ☝️</b> Apportez une touche d'esthétique à votre bureau.\n\n<b>♏️ Scorpion. 18 décembre.</b>\n✨ Une lucidité apaisante vous permet de comprendre les non-dits avec bienveillance. Transformez vos émotions intenses en une force créative et constructive.\n<b>CONSEIL DU JOUR ☝️</b> Notez vos idées fortes dans un carnet personnel.\n\n<b>♐️ Sagittaire. 18 décembre.</b>\n✨ Le Soleil dans votre signe nourrit votre optimisme et votre soif d'horizons nouveaux. Votre enthousiasme est communicatif et ouvre la voie à de belles opportunités.\n<b>CONSEIL DU JOUR ☝️</b> Planifiez une sortie ou une découverte ce week-end.\n\n<b>♑️ Capricorne. 18 décembre.</b>\n✨ Votre persévérance porte ses fruits dans le calme et la maîtrise de soi. Accordez-vous le droit de savourer vos progrès sans toujours viser plus haut.\n<b>CONSEIL DU JOUR ☝️</b> Célébrez une petite victoire de la semaine.\n\n<b>♒️ Verseau. 18 décembre.</b>\n✨ Vos idées originales trouvent un écho favorable auprès de vos proches. Osez sortir des sentiers battus pour apporter un souffle nouveau à votre quotidien.\n<b>CONSEIL DU JOUR ☝️</b> Testez une nouvelle approche dans votre travail.\n\n<b>♓️ Poissons. 18 décembre.</b>\n✨ Votre imagination fertile s'accorde merveilleusement avec la douceur de ce vendredi. Laissez parler votre cœur et accueillez les signes de la vie avec confiance.\n<b>CONSEIL DU JOUR ☝️</b> Accordez-vous dix minutes de silence et de rêverie.\n\n✨✨✨ <i>La véritable paix naît lorsque l'on cesse de lutter contre le courant pour faire confiance à la sagesse du fleuve.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Bélier",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feu",
+      "color": "0xFFE63946",
+      "focus": "Conseil: Exprimez vos envies avec douceur et assurance.",
+      "energy": "97%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ La Lune dans votre signe décuple votre élan vital et votre franchise. Canalisez cette belle fougue pour initier un projet qui vous tient à cœur.\n\nCONSEIL DU JOUR ☝️ Exprimez vos envies avec douceur et assurance."
+    },
+    {
+      "id": "taurus",
+      "name": "Taureau",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Terre",
+      "color": "0xFF2A9D8F",
+      "focus": "Conseil: Offrez-vous une pause gourmande ou musicale aujourd'hui.",
+      "energy": "78%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Sous l'influence de Vénus, votre besoin de confort et de sérénité s'accentue. Prenez le temps d'apprécier les petits plaisirs simples sans vous presser.\n\nCONSEIL DU JOUR ☝️ Offrez-vous une pause gourmande ou musicale aujourd'hui."
+    },
+    {
+      "id": "gemini",
+      "name": "Gémeaux",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Conseil: Appelez un ami pour partager une bonne nouvelle.",
+      "energy": "74%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Votre esprit vif capte chaque nuance de votre entourage avec une grande aisance. Les échanges spontanés vous ouvriront des portes inattendues et joyeuses.\n\nCONSEIL DU JOUR ☝️ Appelez un ami pour partager une bonne nouvelle."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Eau",
+      "color": "0xFF457B9D",
+      "focus": "Conseil: Créez une ambiance chaleureuse dans votre espace personnel.",
+      "energy": "80%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Votre sensibilité devient une véritable boussole pour naviguer dans vos relations. Écoutez votre intuition, elle vous guidera vers plus d'harmonie intérieure.\n\nCONSEIL DU JOUR ☝️ Créez une ambiance chaleureuse dans votre espace personnel."
+    },
+    {
+      "id": "leo",
+      "name": "Lion",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feu",
+      "color": "0xFFF4A261",
+      "focus": "Conseil: Complimentez sincèrement une personne de votre entourage.",
+      "energy": "97%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Votre charisme naturel rayonne et attire naturellement la sympathie des autres. C'est le moment idéal pour inspirer votre entourage par votre générosité.\n\nCONSEIL DU JOUR ☝️ Complimentez sincèrement une personne de votre entourage."
+    },
+    {
+      "id": "virgo",
+      "name": "Vierge",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Terre",
+      "color": "0xFF588157",
+      "focus": "Conseil: Déléguez une petite tâche pour alléger votre journée.",
+      "energy": "80%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ L'énergie du jour vous invite à lâcher prise sur les détails superflus. Faites confiance à votre organisation pour avancer sereinement vers vos objectifs.\n\nCONSEIL DU JOUR ☝️ Déléguez une petite tâche pour alléger votre journée."
+    },
+    {
+      "id": "libra",
+      "name": "Balance",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Conseil: Apportez une touche d'esthétique à votre bureau.",
+      "energy": "79%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Vénus veille sur votre équilibre et favorise les rapprochements sincères. Cherchez le compromis avec élégance, votre diplomatie fera des merveilles.\n\nCONSEIL DU JOUR ☝️ Apportez une touche d'esthétique à votre bureau."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Eau",
+      "color": "0xFF9D0208",
+      "focus": "Conseil: Notez vos idées fortes dans un carnet personnel.",
+      "energy": "82%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Une lucidité apaisante vous permet de comprendre les non-dits avec bienveillance. Transformez vos émotions intenses en une force créative et constructive.\n\nCONSEIL DU JOUR ☝️ Notez vos idées fortes dans un carnet personnel."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittaire",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feu",
+      "color": "0xFFE76F51",
+      "focus": "Conseil: Planifiez une sortie ou une découverte ce week-end.",
+      "energy": "94%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Le Soleil dans votre signe nourrit votre optimisme et votre soif d'horizons nouveaux. Votre enthousiasme est communicatif et ouvre la voie à de belles opportunités.\n\nCONSEIL DU JOUR ☝️ Planifiez une sortie ou une découverte ce week-end."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorne",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Terre",
+      "color": "0xFF3A5A40",
+      "focus": "Conseil: Célébrez une petite victoire de la semaine.",
+      "energy": "80%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Votre persévérance porte ses fruits dans le calme et la maîtrise de soi. Accordez-vous le droit de savourer vos progrès sans toujours viser plus haut.\n\nCONSEIL DU JOUR ☝️ Célébrez une petite victoire de la semaine."
+    },
+    {
+      "id": "aquarius",
+      "name": "Verseau",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Conseil: Testez une nouvelle approche dans votre travail.",
+      "energy": "80%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Vos idées originales trouvent un écho favorable auprès de vos proches. Osez sortir des sentiers battus pour apporter un souffle nouveau à votre quotidien.\n\nCONSEIL DU JOUR ☝️ Testez une nouvelle approche dans votre travail."
+    },
+    {
+      "id": "pisces",
+      "name": "Poissons",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Eau",
+      "color": "0xFF7209B7",
+      "focus": "Conseil: Accordez-vous dix minutes de silence et de rêverie.",
+      "energy": "73%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Votre imagination fertile s'accorde merveilleusement avec la douceur de ce vendredi. Laissez parler votre cœur et accueillez les signes de la vie avec confiance.\n\nCONSEIL DU JOUR ☝️ Accordez-vous dix minutes de silence et de rêverie."
+    }
+  ],
+  "updated_at": "2026-12-18T04:32:18.599191Z"
+}
