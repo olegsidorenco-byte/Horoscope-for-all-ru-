@@ -1,5 +1,12 @@
 [
   {
+    "date": "19.12.2026",
+    "iso_date": "2026_12_19",
+    "file": "archive/horoscope_2026_12_19.json",
+    "preview": "05.1978, , ) с восходящим знаком Водолей и Солнцем в знаке Близнецы сегодня активирован 2-й дом личных финансов, по которому проходит транзитная...",
+    "updated_at": "2026-12-19T04:30:49.006386Z"
+  },
+  {
     "date": "18.12.2026",
     "iso_date": "2026_12_18",
     "file": "archive/horoscope_2026_12_18.json",
@@ -411,12 +418,5 @@
     "file": "archive/horoscope_2026_10_19_fr.json",
     "preview": "Bonjour, cher . ☕🌤️🍀 Que cette journée du lundi 19 octobre 2026 vous apporte clarté et sérénité. Votre carte natale, avec un Ascendant fixé précisé...",
     "updated_at": "2026-10-19T05:55:45.779902Z"
-  },
-  {
-    "date": "18.10.2026",
-    "iso_date": "2026_10_18",
-    "file": "archive/horoscope_2026_10_18_fr.json",
-    "preview": "Bonjour, cher . ☀️🌸🌿 Que cette journée du 18 octobre 2026 soit placée sous le signe de la clarté et de la réussite pour vous. Votre Ascendant de na...",
-    "updated_at": "2026-10-18T05:38:14.588217Z"
   }
 ]
