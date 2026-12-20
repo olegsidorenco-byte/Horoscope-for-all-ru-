@@ -1,5 +1,12 @@
 [
   {
+    "date": "20.12.2026",
+    "iso_date": "2026_12_20",
+    "file": "archive/horoscope_2026_12_20.json",
+    "preview": "☀️🌿✨ Доброе воскресное утро, !Транзитная Луна в Тельце активирует Ваш 3-й дом коммуникаций и ближнего окружения, а Солнце в Стрельце освещает 11-й...",
+    "updated_at": "2026-12-20T04:30:53.274720Z"
+  },
+  {
     "date": "19.12.2026",
     "iso_date": "2026_12_19",
     "file": "archive/horoscope_2026_12_19.json",
@@ -411,12 +418,5 @@
     "file": "archive/horoscope_2026_10_20_fr.json",
     "preview": "Рад приветствовать Вас в этот продуктивный вторник. Ваш персональный натальный расчет на 20 октября 2026 года подтверждает неизменную астрологическ...",
     "updated_at": "2026-10-20T05:48:18.788837Z"
-  },
-  {
-    "date": "19.10.2026",
-    "iso_date": "2026_10_19",
-    "file": "archive/horoscope_2026_10_19_fr.json",
-    "preview": "Bonjour, cher . ☕🌤️🍀 Que cette journée du lundi 19 octobre 2026 vous apporte clarté et sérénité. Votre carte natale, avec un Ascendant fixé précisé...",
-    "updated_at": "2026-10-19T05:55:45.779902Z"
   }
 ]
