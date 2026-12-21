@@ -1,0 +1,151 @@
+{
+  "date": "21.12.2026",
+  "raw_text": "Good morning! Wrap yourself in the cozy warmth of a fresh Monday, savoring your morning coffee or tea with a gentle smile. Trust the steady rhythm of the universe today—calm confidence and quiet joy will guide you through every moment. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope for December 21 (Monday)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. December 21.</b>\n✨ The Taurus Moon grounds your fiery energy, helping you turn bold ideas into tangible, lasting results. Patience is your secret superpower today.\n<b>TIP OF THE DAY ☝️</b> Focus on one financial or practical task and finish it.\n\n<b>♉️ Taurus. December 21.</b>\n✨ With the Moon in your sign, your natural charm and inner stability shine brightly. People are drawn to your calm, reassuring presence.\n<b>TIP OF THE DAY ☝️</b> Treat yourself to something comforting and nourishing this evening.\n\n<b>♊️ Gemini. December 21.</b>\n✨ A quiet, reflective mood invites you to slow down and listen to your intuition. Hidden insights surface when you step away from the noise.\n<b>TIP OF THE DAY ☝️</b> Take a fifteen-minute walk without your phone today.\n\n<b>♋️ Cancer. December 21.</b>\n✨ Monday’s lunar energy harmonizes with your heart, bringing warmth to friendships and group projects. Shared goals feel lighter when you lean on trusted allies.\n<b>TIP OF THE DAY ☝️</b> Reach out to a friend you haven’t spoken to lately.\n\n<b>♌️ Leo. December 21.</b>\n✨ Your steady determination catches the eye of those in charge. Balance your natural confidence with practical, grounded steps to secure lasting success.\n<b>TIP OF THE DAY ☝️</b> Organize your workspace before tackling your biggest priority.\n\n<b>♍️ Virgo. December 21.</b>\n✨ The earth-sign Moon supports your desire for clarity, learning, and meaningful growth. A fresh perspective helps you solve a lingering puzzle effortlessly.\n<b>TIP OF THE DAY ☝️</b> Read one inspiring article or chapter during your break.\n\n<b>♎️ Libra. December 21.</b>\n✨ Deep emotional currents encourage honest conversations about shared resources and trust. Letting go of minor worries opens space for genuine intimacy.\n<b>TIP OF THE DAY ☝️</b> Review your budget and clear one small pending bill.\n\n<b>♏️ Scorpio. December 21.</b>\n✨ Partnerships take center stage, asking for patience, warmth, and mutual understanding. Softening your approach brings far better results than forcing control.\n<b>TIP OF THE DAY ☝️</b> Listen attentively to your partner or colleague without interrupting.\n\n<b>♐️ Sagittarius. December 21.</b>\n✨ With the Sun in your sign, your optimism is high, while the Moon asks you to ground it in daily routines. Small, consistent habits build your freedom.\n<b>TIP OF THE DAY ☝️</b> Drink an extra glass of water and stretch your body.\n\n<b>♑️ Capricorn. December 21.</b>\n✨ Creative inspiration flows easily when you allow yourself to enjoy the process. Playfulness and romance brighten your Monday, reminding you that joy is productive too.\n<b>TIP OF THE DAY ☝️</b> Dedicate thirty minutes to a hobby you truly love.\n\n<b>♒️ Aquarius. December 21.</b>\n✨ Home and family matters call for your gentle attention and grounding presence. Creating a cozy, peaceful environment restores your mental clarity for the week ahead.\n<b>TIP OF THE DAY ☝️</b> Tidy up one corner of your living space tonight.\n\n<b>♓️ Pisces. December 21.</b>\n✨ Your words carry extra warmth and persuasive grace today. Short trips, heartfelt messages, and curious conversations spark unexpected, pleasant opportunities.\n<b>TIP OF THE DAY ☝️</b> Write down three bright ideas in your notebook today.\n\n✨✨✨ <i>Like a quiet river that shapes the stone not by force, but by steady, gentle persistence, your calm presence today will effortlessly smooth every obstacle on your path.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fire",
+      "color": "0xFFE63946",
+      "focus": "Tip: Focus on one financial or practical task and finish it.",
+      "energy": "90%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ The Taurus Moon grounds your fiery energy, helping you turn bold ideas into tangible, lasting results. Patience is your secret superpower today.\n\nTIP OF THE DAY ☝️ Focus on one financial or practical task and finish it."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Earth",
+      "color": "0xFF2A9D8F",
+      "focus": "Tip: Treat yourself to something comforting and nourishing this evening.",
+      "energy": "87%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ With the Moon in your sign, your natural charm and inner stability shine brightly. People are drawn to your calm, reassuring presence.\n\nTIP OF THE DAY ☝️ Treat yourself to something comforting and nourishing this evening."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Tip: Take a fifteen-minute walk without your phone today.",
+      "energy": "71%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ A quiet, reflective mood invites you to slow down and listen to your intuition. Hidden insights surface when you step away from the noise.\n\nTIP OF THE DAY ☝️ Take a fifteen-minute walk without your phone today."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Water",
+      "color": "0xFF457B9D",
+      "focus": "Tip: Reach out to a friend you haven’t spoken to lately.",
+      "energy": "87%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Monday’s lunar energy harmonizes with your heart, bringing warmth to friendships and group projects. Shared goals feel lighter when you lean on trusted allies.\n\nTIP OF THE DAY ☝️ Reach out to a friend you haven’t spoken to lately."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fire",
+      "color": "0xFFF4A261",
+      "focus": "Tip: Organize your workspace before tackling your biggest priority.",
+      "energy": "84%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Your steady determination catches the eye of those in charge. Balance your natural confidence with practical, grounded steps to secure lasting success.\n\nTIP OF THE DAY ☝️ Organize your workspace before tackling your biggest priority."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Earth",
+      "color": "0xFF588157",
+      "focus": "Tip: Read one inspiring article or chapter during your break.",
+      "energy": "89%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ The earth-sign Moon supports your desire for clarity, learning, and meaningful growth. A fresh perspective helps you solve a lingering puzzle effortlessly.\n\nTIP OF THE DAY ☝️ Read one inspiring article or chapter during your break."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Tip: Review your budget and clear one small pending bill.",
+      "energy": "83%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Deep emotional currents encourage honest conversations about shared resources and trust. Letting go of minor worries opens space for genuine intimacy.\n\nTIP OF THE DAY ☝️ Review your budget and clear one small pending bill."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Water",
+      "color": "0xFF9D0208",
+      "focus": "Tip: Listen attentively to your partner or colleague without interrupting.",
+      "energy": "78%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Partnerships take center stage, asking for patience, warmth, and mutual understanding. Softening your approach brings far better results than forcing control.\n\nTIP OF THE DAY ☝️ Listen attentively to your partner or colleague without interrupting."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fire",
+      "color": "0xFFE76F51",
+      "focus": "Tip: Drink an extra glass of water and stretch your body.",
+      "energy": "85%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ With the Sun in your sign, your optimism is high, while the Moon asks you to ground it in daily routines. Small, consistent habits build your freedom.\n\nTIP OF THE DAY ☝️ Drink an extra glass of water and stretch your body."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Earth",
+      "color": "0xFF3A5A40",
+      "focus": "Tip: Dedicate thirty minutes to a hobby you truly love.",
+      "energy": "93%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Creative inspiration flows easily when you allow yourself to enjoy the process. Playfulness and romance brighten your Monday, reminding you that joy is productive too.\n\nTIP OF THE DAY ☝️ Dedicate thirty minutes to a hobby you truly love."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Tip: Tidy up one corner of your living space tonight.",
+      "energy": "73%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Home and family matters call for your gentle attention and grounding presence. Creating a cozy, peaceful environment restores your mental clarity for the week ahead.\n\nTIP OF THE DAY ☝️ Tidy up one corner of your living space tonight."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Water",
+      "color": "0xFF7209B7",
+      "focus": "Tip: Write down three bright ideas in your notebook today.",
+      "energy": "76%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Your words carry extra warmth and persuasive grace today. Short trips, heartfelt messages, and curious conversations spark unexpected, pleasant opportunities.\n\nTIP OF THE DAY ☝️ Write down three bright ideas in your notebook today."
+    }
+  ],
+  "updated_at": "2026-12-21T04:31:47.107655Z"
+}
