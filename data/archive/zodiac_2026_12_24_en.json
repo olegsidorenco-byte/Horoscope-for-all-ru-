@@ -1,0 +1,151 @@
+{
+  "date": "24.12.2026",
+  "raw_text": "Good morning! Wrap yourself in the warmth of a fresh cup of coffee or tea and welcome this day with a gentle smile. Today's Full Moon in Cancer illuminates your deepest feelings, while Jupiter's generous energy invites you to trust the flow of life. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope for December 24 (Thursday)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. December 24.</b>\n✨ The Full Moon highlights your home and family sphere, asking you to balance ambition with emotional warmth. Let go of minor irritations and focus on what truly grounds you.\n<b>TIP OF THE DAY ☝️</b> Call a loved one and share warm words.\n\n<b>♉️ Taurus. December 24.</b>\n✨ Your words carry extra weight today, making it a great time for heartfelt conversations. Trust your intuition when making small daily decisions, and allow yourself a moment of quiet comfort.\n<b>TIP OF THE DAY ☝️</b> Write down three things you are grateful for.\n\n<b>♊️ Gemini. December 24.</b>\n✨ Financial and emotional values come into focus under the Full Moon. Avoid impulsive spending and instead invest your energy in activities that bring genuine inner security.\n<b>TIP OF THE DAY ☝️</b> Review your budget and skip one unnecessary purchase.\n\n<b>♋️ Cancer. December 24.</b>\n✨ With the Full Moon in your sign, your sensitivity and magnetism are at their peak. Honor your true feelings without apologizing, and let your inner light guide your next step.\n<b>TIP OF THE DAY ☝️</b> Treat yourself to a relaxing evening ritual.\n\n<b>♌️ Leo. December 24.</b>\n✨ Today invites you to step back from the spotlight and listen to your inner voice. Quiet reflection will reveal hidden answers and restore your natural creative vitality.\n<b>TIP OF THE DAY ☝️</b> Spend fifteen minutes in silence without your phone.\n\n<b>♍️ Virgo. December 24.</b>\n✨ Friendships and shared dreams take center stage today. A supportive conversation with someone close can inspire a fresh perspective on your long-term goals.\n<b>TIP OF THE DAY ☝️</b> Reach out to a friend you haven't spoken to recently.\n\n<b>♎️ Libra. December 24.</b>\n✨ The Full Moon illuminates your career and public life, nudging you to align your ambitions with your heart. Stay diplomatic, and your quiet confidence will open new doors.\n<b>TIP OF THE DAY ☝️</b> Acknowledge your recent achievements with pride.\n\n<b>♏️ Scorpio. December 24.</b>\n✨ A wave of inspiration encourages you to look beyond routine and embrace a broader vision. Trust your instincts, as they are pointing you toward meaningful personal growth.\n<b>TIP OF THE DAY ☝️</b> Read a few pages of an inspiring book tonight.\n\n<b>♐️ Sagittarius. December 24.</b>\n✨ Deep emotional insights help you release old worries and step into greater clarity. Embrace vulnerability with someone you trust, and you will feel a sense of relief.\n<b>TIP OF THE DAY ☝️</b> Let go of one lingering grudge or worry.\n\n<b>♑️ Capricorn. December 24.</b>\n✨ Relationships are in the spotlight today, asking for a balance between independence and closeness. Listen with an open heart, and you will strengthen your most important bonds.\n<b>TIP OF THE DAY ☝️</b> Offer a sincere compliment to your partner or friend.\n\n<b>♒️ Aquarius. December 24.</b>\n✨ Your daily routine and well-being deserve gentle attention under today's lunar energy. Small, mindful adjustments to your schedule will bring a surprising sense of peace.\n<b>TIP OF THE DAY ☝️</b> Drink an extra glass of water and stretch.\n\n<b>♓️ Pisces. December 24.</b>\n✨ Creativity, romance, and simple joys flow effortlessly today. Allow yourself to play, dream, and express your feelings without overthinking the outcome.\n<b>TIP OF THE DAY ☝️</b> Do something purely for fun for twenty minutes.\n\n✨✨✨ <i>The moon does not fight the night; it simply shines, reminding us that gentle presence is stronger than any storm.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fire",
+      "color": "0xFFE63946",
+      "focus": "Tip: Call a loved one and share warm words.",
+      "energy": "75%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ The Full Moon highlights your home and family sphere, asking you to balance ambition with emotional warmth. Let go of minor irritations and focus on what truly grounds you.\n\nTIP OF THE DAY ☝️ Call a loved one and share warm words."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Earth",
+      "color": "0xFF2A9D8F",
+      "focus": "Tip: Write down three things you are grateful for.",
+      "energy": "88%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Your words carry extra weight today, making it a great time for heartfelt conversations. Trust your intuition when making small daily decisions, and allow yourself a moment of quiet comfort.\n\nTIP OF THE DAY ☝️ Write down three things you are grateful for."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Tip: Review your budget and skip one unnecessary purchase.",
+      "energy": "75%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Financial and emotional values come into focus under the Full Moon. Avoid impulsive spending and instead invest your energy in activities that bring genuine inner security.\n\nTIP OF THE DAY ☝️ Review your budget and skip one unnecessary purchase."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Water",
+      "color": "0xFF457B9D",
+      "focus": "Tip: Treat yourself to a relaxing evening ritual.",
+      "energy": "89%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ With the Full Moon in your sign, your sensitivity and magnetism are at their peak. Honor your true feelings without apologizing, and let your inner light guide your next step.\n\nTIP OF THE DAY ☝️ Treat yourself to a relaxing evening ritual."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fire",
+      "color": "0xFFF4A261",
+      "focus": "Tip: Spend fifteen minutes in silence without your phone.",
+      "energy": "81%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Today invites you to step back from the spotlight and listen to your inner voice. Quiet reflection will reveal hidden answers and restore your natural creative vitality.\n\nTIP OF THE DAY ☝️ Spend fifteen minutes in silence without your phone."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Earth",
+      "color": "0xFF588157",
+      "focus": "Tip: Reach out to a friend you haven't spoken to recently.",
+      "energy": "94%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Friendships and shared dreams take center stage today. A supportive conversation with someone close can inspire a fresh perspective on your long-term goals.\n\nTIP OF THE DAY ☝️ Reach out to a friend you haven't spoken to recently."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Tip: Acknowledge your recent achievements with pride.",
+      "energy": "72%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ The Full Moon illuminates your career and public life, nudging you to align your ambitions with your heart. Stay diplomatic, and your quiet confidence will open new doors.\n\nTIP OF THE DAY ☝️ Acknowledge your recent achievements with pride."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Water",
+      "color": "0xFF9D0208",
+      "focus": "Tip: Read a few pages of an inspiring book tonight.",
+      "energy": "94%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ A wave of inspiration encourages you to look beyond routine and embrace a broader vision. Trust your instincts, as they are pointing you toward meaningful personal growth.\n\nTIP OF THE DAY ☝️ Read a few pages of an inspiring book tonight."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fire",
+      "color": "0xFFE76F51",
+      "focus": "Tip: Let go of one lingering grudge or worry.",
+      "energy": "78%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Deep emotional insights help you release old worries and step into greater clarity. Embrace vulnerability with someone you trust, and you will feel a sense of relief.\n\nTIP OF THE DAY ☝️ Let go of one lingering grudge or worry."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Earth",
+      "color": "0xFF3A5A40",
+      "focus": "Tip: Offer a sincere compliment to your partner or friend.",
+      "energy": "87%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Relationships are in the spotlight today, asking for a balance between independence and closeness. Listen with an open heart, and you will strengthen your most important bonds.\n\nTIP OF THE DAY ☝️ Offer a sincere compliment to your partner or friend."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Tip: Drink an extra glass of water and stretch.",
+      "energy": "74%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Your daily routine and well-being deserve gentle attention under today's lunar energy. Small, mindful adjustments to your schedule will bring a surprising sense of peace.\n\nTIP OF THE DAY ☝️ Drink an extra glass of water and stretch."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Water",
+      "color": "0xFF7209B7",
+      "focus": "Tip: Do something purely for fun for twenty minutes.",
+      "energy": "89%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Creativity, romance, and simple joys flow effortlessly today. Allow yourself to play, dream, and express your feelings without overthinking the outcome.\n\nTIP OF THE DAY ☝️ Do something purely for fun for twenty minutes."
+    }
+  ],
+  "updated_at": "2026-12-24T04:31:43.215487Z"
+}

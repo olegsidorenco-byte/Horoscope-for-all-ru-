@@ -1,0 +1,151 @@
+{
+  "date": "24.12.2026",
+  "raw_text": "Bonjour à tous ! Que ce matin de fête s'ouvre sur la douceur d'un café chaud, des sourires sincères et une belle confiance en la vie. Laissez la magie de cette journée illuminer votre cœur ! ☀️☕️🌿\n\n☀️🌿 <b>Horoscope du 24 décembre (Jeudi)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Bélier. 24 décembre.</b>\n✨ La Pleine Lune en Cancer éveille votre sensibilité familiale. Accueillez vos émotions sans précipitation pour préserver l'harmonie autour de vous.\n<b>CONSEIL DU JOUR ☝️</b> Offrez un appel sincère à un proche.\n\n<b>♉️ Taureau. 24 décembre.</b>\n✨ Votre besoin de sécurité trouve un bel écho aujourd'hui. Les échanges chaleureux apaisent vos doutes et renforcent vos liens les plus précieux.\n<b>CONSEIL DU JOUR ☝️</b> Savourez un moment simple sans regarder l'heure.\n\n<b>♊️ Gémeaux. 24 décembre.</b>\n✨ L'énergie de Jupiter favorise votre générosité naturelle. Prenez le temps d'écouter vraiment vos interlocuteurs au lieu de disperser votre attention.\n<b>CONSEIL DU JOUR ☝️</b> Notez trois gratitudes avant de vous coucher.\n\n<b>♋️ Cancer. 24 décembre.</b>\n✨ La Pleine Lune dans votre signe décuple votre intuition. Faites confiance à votre cœur pour guider vos choix et rayonner de bienveillance.\n<b>CONSEIL DU JOUR ☝️</b> Accordez-vous une pause douce rien que pour vous.\n\n<b>♌️ Lion. 24 décembre.</b>\n✨ Un besoin de calme intérieur se fait sentir malgré l'agitation ambiante. Laissez briller votre chaleur humaine avec discrétion et élégance.\n<b>CONSEIL DU JOUR ☝️</b> Déléguez une tâche pour alléger votre journée.\n\n<b>♍️ Vierge. 24 décembre.</b>\n✨ Votre sens du détail est précieux, mais ne cherchez pas la perfection absolue. L'imprévu d'aujourd'hui cache de très belles surprises relationnelles.\n<b>CONSEIL DU JOUR ☝️</b> Lâchez prise sur un détail sans importance.\n\n<b>♎️ Balance. 24 décembre.</b>\n✨ Vous recherchez l'équilibre entre vos devoirs et vos envies. Votre diplomatie naturelle permettra de désamorcer toute tension avec beaucoup de grâce.\n<b>CONSEIL DU JOUR ☝️</b> Complimentez sincèrement une personne de votre entourage.\n\n<b>♏️ Scorpion. 24 décembre.</b>\n✨ Une belle clarté émotionnelle vous accompagne sous cette Pleine Lune. Osez exprimer vos sentiments profonds avec douceur et authenticité.\n<b>CONSEIL DU JOUR ☝️</b> Partagez une pensée positive avec un ami.\n\n<b>♐️ Sagittaire. 24 décembre.</b>\n✨ Jupiter, votre planète, vous invite à voir plus grand tout en restant ancré. Votre optimisme est contagieux et réchauffe l'atmosphère générale.\n<b>CONSEIL DU JOUR ☝️</b> Faites un geste généreux de façon anonyme.\n\n<b>♑️ Capricorne. 24 décembre.</b>\n✨ Le Soleil dans votre signe éclaire vos objectifs, mais la Lune vous rappelle l'importance du cœur. Équilibrez ambition et tendresse aujourd'hui.\n<b>CONSEIL DU JOUR ☝️</b> Souriez à votre reflet dès ce matin.\n\n<b>♒️ Verseau. 24 décembre.</b>\n✨ Votre esprit inventif trouve des solutions originales pour rassembler vos proches. Restez à l'écoute des besoins silencieux de ceux que vous aimez.\n<b>CONSEIL DU JOUR ☝️</b> Rangez un petit espace pour libérer votre esprit.\n\n<b>♓️ Poissons. 24 décembre.</b>\n✨ Votre sensibilité artistique et empathique est à son comble. Laissez-vous porter par la magie de l'instant sans absorber les soucis d'autrui.\n<b>CONSEIL DU JOUR ☝️</b> Écoutez une musique apaisante pendant dix minutes.\n\n✨✨✨ <i>La véritable paix ne réside pas dans l'absence de vagues, mais dans la certitude que votre barque est solide et que l'amour reste votre plus sûr rivage.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Bélier",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feu",
+      "color": "0xFFE63946",
+      "focus": "Conseil: Offrez un appel sincère à un proche.",
+      "energy": "75%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ La Pleine Lune en Cancer éveille votre sensibilité familiale. Accueillez vos émotions sans précipitation pour préserver l'harmonie autour de vous.\n\nCONSEIL DU JOUR ☝️ Offrez un appel sincère à un proche."
+    },
+    {
+      "id": "taurus",
+      "name": "Taureau",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Terre",
+      "color": "0xFF2A9D8F",
+      "focus": "Conseil: Savourez un moment simple sans regarder l'heure.",
+      "energy": "88%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Votre besoin de sécurité trouve un bel écho aujourd'hui. Les échanges chaleureux apaisent vos doutes et renforcent vos liens les plus précieux.\n\nCONSEIL DU JOUR ☝️ Savourez un moment simple sans regarder l'heure."
+    },
+    {
+      "id": "gemini",
+      "name": "Gémeaux",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Conseil: Notez trois gratitudes avant de vous coucher.",
+      "energy": "75%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ L'énergie de Jupiter favorise votre générosité naturelle. Prenez le temps d'écouter vraiment vos interlocuteurs au lieu de disperser votre attention.\n\nCONSEIL DU JOUR ☝️ Notez trois gratitudes avant de vous coucher."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Eau",
+      "color": "0xFF457B9D",
+      "focus": "Conseil: Accordez-vous une pause douce rien que pour vous.",
+      "energy": "89%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ La Pleine Lune dans votre signe décuple votre intuition. Faites confiance à votre cœur pour guider vos choix et rayonner de bienveillance.\n\nCONSEIL DU JOUR ☝️ Accordez-vous une pause douce rien que pour vous."
+    },
+    {
+      "id": "leo",
+      "name": "Lion",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feu",
+      "color": "0xFFF4A261",
+      "focus": "Conseil: Déléguez une tâche pour alléger votre journée.",
+      "energy": "81%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Un besoin de calme intérieur se fait sentir malgré l'agitation ambiante. Laissez briller votre chaleur humaine avec discrétion et élégance.\n\nCONSEIL DU JOUR ☝️ Déléguez une tâche pour alléger votre journée."
+    },
+    {
+      "id": "virgo",
+      "name": "Vierge",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Terre",
+      "color": "0xFF588157",
+      "focus": "Conseil: Lâchez prise sur un détail sans importance.",
+      "energy": "94%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Votre sens du détail est précieux, mais ne cherchez pas la perfection absolue. L'imprévu d'aujourd'hui cache de très belles surprises relationnelles.\n\nCONSEIL DU JOUR ☝️ Lâchez prise sur un détail sans importance."
+    },
+    {
+      "id": "libra",
+      "name": "Balance",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Conseil: Complimentez sincèrement une personne de votre entourage.",
+      "energy": "72%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Vous recherchez l'équilibre entre vos devoirs et vos envies. Votre diplomatie naturelle permettra de désamorcer toute tension avec beaucoup de grâce.\n\nCONSEIL DU JOUR ☝️ Complimentez sincèrement une personne de votre entourage."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Eau",
+      "color": "0xFF9D0208",
+      "focus": "Conseil: Partagez une pensée positive avec un ami.",
+      "energy": "94%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Une belle clarté émotionnelle vous accompagne sous cette Pleine Lune. Osez exprimer vos sentiments profonds avec douceur et authenticité.\n\nCONSEIL DU JOUR ☝️ Partagez une pensée positive avec un ami."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittaire",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feu",
+      "color": "0xFFE76F51",
+      "focus": "Conseil: Faites un geste généreux de façon anonyme.",
+      "energy": "78%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Jupiter, votre planète, vous invite à voir plus grand tout en restant ancré. Votre optimisme est contagieux et réchauffe l'atmosphère générale.\n\nCONSEIL DU JOUR ☝️ Faites un geste généreux de façon anonyme."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorne",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Terre",
+      "color": "0xFF3A5A40",
+      "focus": "Conseil: Souriez à votre reflet dès ce matin.",
+      "energy": "87%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Le Soleil dans votre signe éclaire vos objectifs, mais la Lune vous rappelle l'importance du cœur. Équilibrez ambition et tendresse aujourd'hui.\n\nCONSEIL DU JOUR ☝️ Souriez à votre reflet dès ce matin."
+    },
+    {
+      "id": "aquarius",
+      "name": "Verseau",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Conseil: Rangez un petit espace pour libérer votre esprit.",
+      "energy": "74%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Votre esprit inventif trouve des solutions originales pour rassembler vos proches. Restez à l'écoute des besoins silencieux de ceux que vous aimez.\n\nCONSEIL DU JOUR ☝️ Rangez un petit espace pour libérer votre esprit."
+    },
+    {
+      "id": "pisces",
+      "name": "Poissons",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Eau",
+      "color": "0xFF7209B7",
+      "focus": "Conseil: Écoutez une musique apaisante pendant dix minutes.",
+      "energy": "89%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Votre sensibilité artistique et empathique est à son comble. Laissez-vous porter par la magie de l'instant sans absorber les soucis d'autrui.\n\nCONSEIL DU JOUR ☝️ Écoutez une musique apaisante pendant dix minutes."
+    }
+  ],
+  "updated_at": "2026-12-24T04:32:13.067818Z"
+}
