@@ -1,0 +1,151 @@
+{
+  "date": "25.12.2026",
+  "raw_text": "Good morning, dear friends! ☀️☕️🌿 Let the aroma of fresh coffee or warm tea fill you with gentle joy and quiet confidence. Trust the rhythm of this Friday, smile at the world, and let your heart stay open to warmth.\n\n☀️🌿 <b>Horoscope for December 25 (Friday)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. December 25.</b>\n✨ Today's gentle energy invites you to soften your usual pace and listen to your inner voice. Emotional honesty with loved ones will bring unexpected relief.\n<b>TIP OF THE DAY ☝️</b> Call a family member just to say hello.\n\n<b>♉️ Taurus. December 25.</b>\n✨ Venus blesses your Friday with sensory comfort and quiet harmony. Focus on creating a cozy atmosphere around you, and let small pleasures restore your strength.\n<b>TIP OF THE DAY ☝️</b> Treat yourself to your favorite warm drink.\n\n<b>♊️ Gemini. December 25.</b>\n✨ Your mind is active, yet today favors heartfelt conversations over idle chatter. Share your true feelings with someone you trust to deepen your connection.\n<b>TIP OF THE DAY ☝️</b> Write down three things you are grateful for.\n\n<b>♋️ Cancer. December 25.</b>\n✨ With the Moon in your sign, your intuition is remarkably sharp and nurturing. Honor your emotional needs today without feeling guilty for wanting quiet time.\n<b>TIP OF THE DAY ☝️</b> Spend twenty minutes relaxing in complete silence.\n\n<b>♌️ Leo. December 25.</b>\n✨ Step back from the spotlight for a moment to recharge your inner fire. Quiet reflection will reveal a creative solution to a lingering personal question.\n<b>TIP OF THE DAY ☝️</b> Tidy up your desk or personal space.\n\n<b>♍️ Virgo. December 25.</b>\n✨ Practical tasks flow easily when you approach them with patience and care. A supportive friend may offer valuable perspective on a plan you've been nurturing.\n<b>TIP OF THE DAY ☝️</b> Ask a trusted friend for their honest opinion.\n\n<b>♎️ Libra. December 25.</b>\n✨ Your natural diplomacy shines brightly under Friday's Venusian influence. Balance your professional ambitions with a gentle, unhurried evening at home.\n<b>TIP OF THE DAY ☝️</b> Listen to calming music while winding down.\n\n<b>♏️ Scorpio. December 25.</b>\n✨ Deep emotional insights surface today, helping you release old worries. Trust the process of letting go, as it clears space for genuine peace.\n<b>TIP OF THE DAY ☝️</b> Take a slow walk and breathe deeply.\n\n<b>♐️ Sagittarius. December 25.</b>\n✨ Instead of chasing distant horizons, find adventure in emotional depth today. Meaningful intimacy and shared laughter will bring you the greatest joy.\n<b>TIP OF THE DAY ☝️</b> Share a heartfelt compliment with someone close.\n\n<b>♑️ Capricorn. December 25.</b>\n✨ With the Sun in your sign, your steady determination is balanced by a softer, empathetic touch. Allow others to support you rather than carrying everything alone.\n<b>TIP OF THE DAY ☝️</b> Delegate one small task on your list.\n\n<b>♒️ Aquarius. December 25.</b>\n✨ Small acts of kindness and attention to your physical well-being will anchor you today. Harmony in your daily routine brings clarity to your bigger dreams.\n<b>TIP OF THE DAY ☝️</b> Drink an extra glass of water today.\n\n<b>♓️ Pisces. December 25.</b>\n✨ Your creative and empathetic nature thrives in today's gentle, watery atmosphere. Let your imagination flow freely without judging the outcome.\n<b>TIP OF THE DAY ☝️</b> Sketch, journal, or daydream for fifteen minutes.\n\n✨✨✨ <i>Like a quiet river meeting the sea, true strength lies not in resistance, but in the grace of trusting where the current carries you.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fire",
+      "color": "0xFFE63946",
+      "focus": "Tip: Call a family member just to say hello.",
+      "energy": "75%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Today's gentle energy invites you to soften your usual pace and listen to your inner voice. Emotional honesty with loved ones will bring unexpected relief.\n\nTIP OF THE DAY ☝️ Call a family member just to say hello."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Earth",
+      "color": "0xFF2A9D8F",
+      "focus": "Tip: Treat yourself to your favorite warm drink.",
+      "energy": "88%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Venus blesses your Friday with sensory comfort and quiet harmony. Focus on creating a cozy atmosphere around you, and let small pleasures restore your strength.\n\nTIP OF THE DAY ☝️ Treat yourself to your favorite warm drink."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Tip: Write down three things you are grateful for.",
+      "energy": "75%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Your mind is active, yet today favors heartfelt conversations over idle chatter. Share your true feelings with someone you trust to deepen your connection.\n\nTIP OF THE DAY ☝️ Write down three things you are grateful for."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Water",
+      "color": "0xFF457B9D",
+      "focus": "Tip: Spend twenty minutes relaxing in complete silence.",
+      "energy": "89%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ With the Moon in your sign, your intuition is remarkably sharp and nurturing. Honor your emotional needs today without feeling guilty for wanting quiet time.\n\nTIP OF THE DAY ☝️ Spend twenty minutes relaxing in complete silence."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fire",
+      "color": "0xFFF4A261",
+      "focus": "Tip: Tidy up your desk or personal space.",
+      "energy": "81%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Step back from the spotlight for a moment to recharge your inner fire. Quiet reflection will reveal a creative solution to a lingering personal question.\n\nTIP OF THE DAY ☝️ Tidy up your desk or personal space."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Earth",
+      "color": "0xFF588157",
+      "focus": "Tip: Ask a trusted friend for their honest opinion.",
+      "energy": "94%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Practical tasks flow easily when you approach them with patience and care. A supportive friend may offer valuable perspective on a plan you've been nurturing.\n\nTIP OF THE DAY ☝️ Ask a trusted friend for their honest opinion."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Tip: Listen to calming music while winding down.",
+      "energy": "72%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Your natural diplomacy shines brightly under Friday's Venusian influence. Balance your professional ambitions with a gentle, unhurried evening at home.\n\nTIP OF THE DAY ☝️ Listen to calming music while winding down."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Water",
+      "color": "0xFF9D0208",
+      "focus": "Tip: Take a slow walk and breathe deeply.",
+      "energy": "94%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Deep emotional insights surface today, helping you release old worries. Trust the process of letting go, as it clears space for genuine peace.\n\nTIP OF THE DAY ☝️ Take a slow walk and breathe deeply."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fire",
+      "color": "0xFFE76F51",
+      "focus": "Tip: Share a heartfelt compliment with someone close.",
+      "energy": "78%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Instead of chasing distant horizons, find adventure in emotional depth today. Meaningful intimacy and shared laughter will bring you the greatest joy.\n\nTIP OF THE DAY ☝️ Share a heartfelt compliment with someone close."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Earth",
+      "color": "0xFF3A5A40",
+      "focus": "Tip: Delegate one small task on your list.",
+      "energy": "87%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ With the Sun in your sign, your steady determination is balanced by a softer, empathetic touch. Allow others to support you rather than carrying everything alone.\n\nTIP OF THE DAY ☝️ Delegate one small task on your list."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Tip: Drink an extra glass of water today.",
+      "energy": "74%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Small acts of kindness and attention to your physical well-being will anchor you today. Harmony in your daily routine brings clarity to your bigger dreams.\n\nTIP OF THE DAY ☝️ Drink an extra glass of water today."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Water",
+      "color": "0xFF7209B7",
+      "focus": "Tip: Sketch, journal, or daydream for fifteen minutes.",
+      "energy": "89%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Your creative and empathetic nature thrives in today's gentle, watery atmosphere. Let your imagination flow freely without judging the outcome.\n\nTIP OF THE DAY ☝️ Sketch, journal, or daydream for fifteen minutes."
+    }
+  ],
+  "updated_at": "2026-12-25T04:31:37.115583Z"
+}

@@ -1,0 +1,151 @@
+{
+  "date": "25.12.2026",
+  "raw_text": "¡Buenos días! Que este viernes comience con el aroma de un café recién hecho, una sonrisa serena y la certeza de que el universo te acompaña en cada paso. ☀️☕️🌿\n\n☀️🌿 <b>Horóscopo para el 25 de diciembre (Viernes)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 25 de diciembre.</b>\n✨ La Luna en Cáncer te invita a bajar el ritmo y conectar con tu hogar emocional. Hoy tu verdadera fuerza reside en la ternura y la escucha activa.\n<b>CONSEJO DEL DÍA ☝️</b> Dedica diez minutos a llamar a alguien querido.\n\n<b>♉️ Tauro. 25 de diciembre.</b>\n✨ Venus, tu regente, armoniza tus palabras y te regala una comunicación dulce y efectiva. Es un día ideal para sanar malentendidos con empatía.\n<b>CONSEJO DEL DÍA ☝️</b> Expresa tu gratitud con un mensaje sincero hoy.\n\n<b>♊️ Géminis. 25 de diciembre.</b>\n✨ Tu mente busca estabilidad financiera y emocional. Hoy descubrirás que valorar lo que ya tienes abre la puerta a nuevas oportunidades prósperas.\n<b>CONSEJO DEL DÍA ☝️</b> Revisa tus gastos y date un pequeño gusto.\n\n<b>♋️ Cáncer. 25 de diciembre.</b>\n✨ Con la Luna en tu signo, tu intuición brilla con luz propia. Permítete sentir sin juzgarte y prioriza tu bienestar por encima de las exigencias externas.\n<b>CONSEJO DEL DÍA ☝️</b> Regálate un momento de silencio y autocuidado hoy.\n\n<b>♌️ Leo. 25 de diciembre.</b>\n✨ Hoy la energía te pide introspección y descanso. Soltar el control te permitirá recargar baterías y recibir respuestas claras desde tu interior.\n<b>CONSEJO DEL DÍA ☝️</b> Desconéctate temprano de las pantallas esta noche.\n\n<b>♍️ Virgo. 25 de diciembre.</b>\n✨ Los proyectos compartidos y las amistades cobran un matiz cálido. Confiar en tu red de apoyo te aliviará cargas que no necesitas llevar solo.\n<b>CONSEJO DEL DÍA ☝️</b> Acepta la ayuda que alguien te ofrezca hoy.\n\n<b>♎️ Libra. 25 de diciembre.</b>\n✨ Tu sensibilidad artística y diplomática destaca en el ámbito profesional. Hoy puedes lograr acuerdos justos si combinas firmeza con tu habitual amabilidad.\n<b>CONSEJO DEL DÍA ☝️</b> Da el primer paso hacia esa meta pendiente.\n\n<b>♏️ Escorpio. 25 de diciembre.</b>\n✨ Sientes un deseo profundo de expandir tus horizontes mentales. Una conversación inspiradora o una lectura oportuna transformará tu perspectiva del día.\n<b>CONSEJO DEL DÍA ☝️</b> Aprende algo nuevo que despierte tu curiosidad hoy.\n\n<b>♐️ Sagitario. 25 de diciembre.</b>\n✨ Es un viernes propicio para la transformación emocional y el perdón. Dejar atrás viejos rencores liberará una energía vital inmensa en tu interior.\n<b>CONSEJO DEL DÍA ☝️</b> Suelta una preocupación que no puedes controlar.\n\n<b>♑️ Capricornio. 25 de diciembre.</b>\n✨ Con el Sol en tu signo, la Luna enfrente ilumina tus relaciones. Hoy el equilibrio entre dar y recibir será la clave de tu armonía personal.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha sin interrumpir a tu pareja o socio.\n\n<b>♒️ Acuario. 25 de diciembre.</b>\n✨ Tu cuerpo y tu mente agradecen los pequeños rituales de orden. Organizar tu espacio físico traerá una claridad mental sorprendente para tus ideas.\n<b>CONSEJO DEL DÍA ☝️</b> Ordena tu escritorio y bebe más agua hoy.\n\n<b>♓️ Piscis. 25 de diciembre.</b>\n✨ La creatividad y el romance fluyen con suavidad en tu jornada. Permítete disfrutar de la belleza cotidiana y expresar tus afectos sin reservas.\n<b>CONSEJO DEL DÍA ☝️</b> Haz algo creativo solo por el placer de crear.\n\n✨✨✨ <i>Como el río que abraza la piedra sin perder su cauce, la verdadera sabiduría consiste en fluir con amor, sabiendo que cada pausa también nos acerca al mar.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Dedica diez minutos a llamar a alguien querido.",
+      "energy": "75%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ La Luna en Cáncer te invita a bajar el ritmo y conectar con tu hogar emocional. Hoy tu verdadera fuerza reside en la ternura y la escucha activa.\n\nCONSEJO DEL DÍA ☝️ Dedica diez minutos a llamar a alguien querido."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Expresa tu gratitud con un mensaje sincero hoy.",
+      "energy": "88%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Venus, tu regente, armoniza tus palabras y te regala una comunicación dulce y efectiva. Es un día ideal para sanar malentendidos con empatía.\n\nCONSEJO DEL DÍA ☝️ Expresa tu gratitud con un mensaje sincero hoy."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Revisa tus gastos y date un pequeño gusto.",
+      "energy": "75%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Tu mente busca estabilidad financiera y emocional. Hoy descubrirás que valorar lo que ya tienes abre la puerta a nuevas oportunidades prósperas.\n\nCONSEJO DEL DÍA ☝️ Revisa tus gastos y date un pequeño gusto."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Regálate un momento de silencio y autocuidado hoy.",
+      "energy": "89%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Con la Luna en tu signo, tu intuición brilla con luz propia. Permítete sentir sin juzgarte y prioriza tu bienestar por encima de las exigencias externas.\n\nCONSEJO DEL DÍA ☝️ Regálate un momento de silencio y autocuidado hoy."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Desconéctate temprano de las pantallas esta noche.",
+      "energy": "81%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Hoy la energía te pide introspección y descanso. Soltar el control te permitirá recargar baterías y recibir respuestas claras desde tu interior.\n\nCONSEJO DEL DÍA ☝️ Desconéctate temprano de las pantallas esta noche."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Acepta la ayuda que alguien te ofrezca hoy.",
+      "energy": "94%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Los proyectos compartidos y las amistades cobran un matiz cálido. Confiar en tu red de apoyo te aliviará cargas que no necesitas llevar solo.\n\nCONSEJO DEL DÍA ☝️ Acepta la ayuda que alguien te ofrezca hoy."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Da el primer paso hacia esa meta pendiente.",
+      "energy": "72%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Tu sensibilidad artística y diplomática destaca en el ámbito profesional. Hoy puedes lograr acuerdos justos si combinas firmeza con tu habitual amabilidad.\n\nCONSEJO DEL DÍA ☝️ Da el primer paso hacia esa meta pendiente."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Aprende algo nuevo que despierte tu curiosidad hoy.",
+      "energy": "94%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Sientes un deseo profundo de expandir tus horizontes mentales. Una conversación inspiradora o una lectura oportuna transformará tu perspectiva del día.\n\nCONSEJO DEL DÍA ☝️ Aprende algo nuevo que despierte tu curiosidad hoy."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Suelta una preocupación que no puedes controlar.",
+      "energy": "78%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Es un viernes propicio para la transformación emocional y el perdón. Dejar atrás viejos rencores liberará una energía vital inmensa en tu interior.\n\nCONSEJO DEL DÍA ☝️ Suelta una preocupación que no puedes controlar."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Escucha sin interrumpir a tu pareja o socio.",
+      "energy": "87%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Con el Sol en tu signo, la Luna enfrente ilumina tus relaciones. Hoy el equilibrio entre dar y recibir será la clave de tu armonía personal.\n\nCONSEJO DEL DÍA ☝️ Escucha sin interrumpir a tu pareja o socio."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Ordena tu escritorio y bebe más agua hoy.",
+      "energy": "74%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Tu cuerpo y tu mente agradecen los pequeños rituales de orden. Organizar tu espacio físico traerá una claridad mental sorprendente para tus ideas.\n\nCONSEJO DEL DÍA ☝️ Ordena tu escritorio y bebe más agua hoy."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Haz algo creativo solo por el placer de crear.",
+      "energy": "89%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ La creatividad y el romance fluyen con suavidad en tu jornada. Permítete disfrutar de la belleza cotidiana y expresar tus afectos sin reservas.\n\nCONSEJO DEL DÍA ☝️ Haz algo creativo solo por el placer de crear."
+    }
+  ],
+  "updated_at": "2026-12-25T04:31:43.770081Z"
+}
