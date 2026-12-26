@@ -1,0 +1,151 @@
+{
+  "date": "26.12.2026",
+  "raw_text": "¡Buenos días! Que este sábado comience con el aroma de tu café favorito, una sonrisa sincera y la calma de saber que todo fluye a su debido tiempo. Confía en tu intuición y disfruta del presente. ☀️☕️🌿\n\n☀️🌿 <b>Horóscopo para el 26 de diciembre (Sábado)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 26 de diciembre.</b>\n✨ Tu creatividad brilla hoy, pero Saturno pide calma. Enfócate en ti sin buscar aprobación.\n<b>CONSEJO DEL DÍA ☝️</b> Dedica tiempo a tu pasatiempo favorito.\n\n<b>♉️ Tauro. 26 de diciembre.</b>\n✨ Hoy buscas refugio en tu hogar. Suelta tensiones y disfruta de la calma.\n<b>CONSEJO DEL DÍA ☝️</b> Prepara algo rico y descansa sin culpas.\n\n<b>♊️ Géminis. 26 de diciembre.</b>\n✨ Tu mente está ágil. Aprovecha para tener charlas honestas que aclaren malentendidos recientes.\n<b>CONSEJO DEL DÍA ☝️</b> Llama a ese amigo que extrañas.\n\n<b>♋️ Cáncer. 26 de diciembre.</b>\n✨ La Luna menguante te invita a revisar tus finanzas y valorar todo lo que has logrado.\n<b>CONSEJO DEL DÍA ☝️</b> Organiza tus gastos de fin de año.\n\n<b>♌️ Leo. 26 de diciembre.</b>\n✨ Con la Luna en tu signo irradias magnetismo. Evita el orgullo y escucha con empatía.\n<b>CONSEJO DEL DÍA ☝️</b> Regala un cumplido sincero hoy.\n\n<b>♍️ Virgo. 26 de diciembre.</b>\n✨ Tu mente pide silencio y reflexión. Desconecta del ruido externo y escucha a tu cuerpo.\n<b>CONSEJO DEL DÍA ☝️</b> Respira profundo diez minutos al despertar.\n\n<b>♎️ Libra. 26 de diciembre.</b>\n✨ Las amistades cobran protagonismo. Compartir tus ideas con otros te dará gran impulso.\n<b>CONSEJO DEL DÍA ☝️</b> Acepta esa invitación para salir hoy.\n\n<b>♏️ Escorpio. 26 de diciembre.</b>\n✨ Saturno respalda tu claridad mental. Podrías tener una idea brillante para tu futuro.\n<b>CONSEJO DEL DÍA ☝️</b> Anota tus metas para el próximo año.\n\n<b>♐️ Sagitario. 26 de diciembre.</b>\n✨ Sientes deseos de aprender algo nuevo. El día favorece la lectura y planear viajes.\n<b>CONSEJO DEL DÍA ☝️</b> Lee un capítulo de tu libro pendiente.\n\n<b>♑️ Capricornio. 26 de diciembre.</b>\n✨ El Sol en tu signo te da fuerza. Transforma hábitos y abraza tu paz.\n<b>CONSEJO DEL DÍA ☝️</b> Suelta una preocupación que no controlas.\n\n<b>♒️ Acuario. 26 de diciembre.</b>\n✨ Tus relaciones piden equilibrio. Recuerda que ceder un poco también es una forma de amar.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha sin interrumpir a tu pareja.\n\n<b>♓️ Piscis. 26 de diciembre.</b>\n✨ Ponle creatividad a tu rutina. Cuida tu bienestar y los pequeños detalles que te dan paz.\n<b>CONSEJO DEL DÍA ☝️</b> Da un paseo tranquilo al aire libre.\n\n✨✨✨ <i>La verdadera paz no llega cuando todo está bajo control, sino cuando aprendes a confiar en el ritmo perfecto de la vida y en tu propia luz interior.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Dedica tiempo a tu pasatiempo favorito.",
+      "energy": "88%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Tu creatividad brilla hoy, pero Saturno pide calma. Enfócate en ti sin buscar aprobación.\n\nCONSEJO DEL DÍA ☝️ Dedica tiempo a tu pasatiempo favorito."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Prepara algo rico y descansa sin culpas.",
+      "energy": "81%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Hoy buscas refugio en tu hogar. Suelta tensiones y disfruta de la calma.\n\nCONSEJO DEL DÍA ☝️ Prepara algo rico y descansa sin culpas."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Llama a ese amigo que extrañas.",
+      "energy": "78%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Tu mente está ágil. Aprovecha para tener charlas honestas que aclaren malentendidos recientes.\n\nCONSEJO DEL DÍA ☝️ Llama a ese amigo que extrañas."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Organiza tus gastos de fin de año.",
+      "energy": "80%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ La Luna menguante te invita a revisar tus finanzas y valorar todo lo que has logrado.\n\nCONSEJO DEL DÍA ☝️ Organiza tus gastos de fin de año."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Regala un cumplido sincero hoy.",
+      "energy": "90%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Con la Luna en tu signo irradias magnetismo. Evita el orgullo y escucha con empatía.\n\nCONSEJO DEL DÍA ☝️ Regala un cumplido sincero hoy."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Respira profundo diez minutos al despertar.",
+      "energy": "91%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Tu mente pide silencio y reflexión. Desconecta del ruido externo y escucha a tu cuerpo.\n\nCONSEJO DEL DÍA ☝️ Respira profundo diez minutos al despertar."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Acepta esa invitación para salir hoy.",
+      "energy": "79%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Las amistades cobran protagonismo. Compartir tus ideas con otros te dará gran impulso.\n\nCONSEJO DEL DÍA ☝️ Acepta esa invitación para salir hoy."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Anota tus metas para el próximo año.",
+      "energy": "81%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Saturno respalda tu claridad mental. Podrías tener una idea brillante para tu futuro.\n\nCONSEJO DEL DÍA ☝️ Anota tus metas para el próximo año."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Lee un capítulo de tu libro pendiente.",
+      "energy": "87%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Sientes deseos de aprender algo nuevo. El día favorece la lectura y planear viajes.\n\nCONSEJO DEL DÍA ☝️ Lee un capítulo de tu libro pendiente."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Suelta una preocupación que no controlas.",
+      "energy": "91%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ El Sol en tu signo te da fuerza. Transforma hábitos y abraza tu paz.\n\nCONSEJO DEL DÍA ☝️ Suelta una preocupación que no controlas."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Escucha sin interrumpir a tu pareja.",
+      "energy": "70%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Tus relaciones piden equilibrio. Recuerda que ceder un poco también es una forma de amar.\n\nCONSEJO DEL DÍA ☝️ Escucha sin interrumpir a tu pareja."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Da un paseo tranquilo al aire libre.",
+      "energy": "80%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Ponle creatividad a tu rutina. Cuida tu bienestar y los pequeños detalles que te dan paz.\n\nCONSEJO DEL DÍA ☝️ Da un paseo tranquilo al aire libre."
+    }
+  ],
+  "updated_at": "2026-12-26T04:31:56.234447Z"
+}
