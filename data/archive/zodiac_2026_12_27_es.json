@@ -1,0 +1,151 @@
+{
+  "date": "27.12.2026",
+  "raw_text": "¡Buenos días! ☀️☕️🌿 Que este domingo te reciba con el aroma de un café recién hecho, una sonrisa serena y la certeza de que todo llega a su debido tiempo. Confía en el ritmo de la vida y regálate un instante de calma antes de empezar.\n\n☀️🌿 <b>Horóscopo para el 27 de diciembre (Domingo)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 27 de diciembre.</b>\n✨ La Luna en Leo aviva tu chispa creativa y te invita a disfrutar sin culpas. Hoy tu entusiasmo contagia, pero recuerda escuchar también a quienes te rodean.\n<b>CONSEJO DEL DÍA ☝️</b> Dedica una hora a tu afición favorita.\n\n<b>♉️ Tauro. 27 de diciembre.</b>\n✨ El hogar y los afectos cercanos cobran protagonismo bajo esta luz dominical. Soltar una pequeña preocupación material te permitirá saborear la paz del presente.\n<b>CONSEJO DEL DÍA ☝️</b> Prepara algo rico para compartir en familia.\n\n<b>♊️ Géminis. 27 de diciembre.</b>\n✨ Tu mente ágil encuentra hoy respuestas claras en conversaciones cotidianas. Es un buen momento para expresar lo que sientes con calidez, sin darle tantas vueltas.\n<b>CONSEJO DEL DÍA ☝️</b> Llama a esa persona que tienes en mente.\n\n<b>♋️ Cáncer. 27 de diciembre.</b>\n✨ La energía del día te recuerda el valor de tu propia estabilidad emocional. Reconoce tus logros recientes y permítete recibir el cariño que tanto das.\n<b>CONSEJO DEL DÍA ☝️</b> Date un capricho sencillo que te reconforte.\n\n<b>♌️ Leo. 27 de diciembre.</b>\n✨ Con la Luna en tu signo, tu magnetismo natural brilla con fuerza y autenticidad. Aprovecha esta vitalidad para liderar desde el corazón y no desde el orgullo.\n<b>CONSEJO DEL DÍA ☝️</b> Haz un cumplido sincero a alguien hoy.\n\n<b>♍️ Virgo. 27 de diciembre.</b>\n✨ El domingo te pide bajar el ritmo y observar tu mundo interior con amabilidad. No todo requiere solución inmediata; a veces, descansar es la mejor estrategia.\n<b>CONSEJO DEL DÍA ☝️</b> Desconéctate del móvil durante la tarde.\n\n<b>♎️ Libra. 27 de diciembre.</b>\n✨ Los encuentros sociales y las charlas inspiradoras llenan tu día de armonía. Comparte tus ideas con confianza, pues hoy encontrarás eco y apoyo genuino.\n<b>CONSEJO DEL DÍA ☝️</b> Acepta esa invitación espontánea sin dudarlo.\n\n<b>♏️ Escorpio. 27 de diciembre.</b>\n✨ Tu intuición está muy fina para detectar qué merece tu energía y qué no. Confía en tu criterio y da un paso firme hacia tus metas personales.\n<b>CONSEJO DEL DÍA ☝️</b> Anota tres objetivos claros para esta semana.\n\n<b>♐️ Sagitario. 27 de diciembre.</b>\n✨ Sientes el impulso de ampliar horizontes, ya sea mediante una lectura o un paseo distinto. Tu optimismo natural abre puertas donde otros solo ven rutina.\n<b>CONSEJO DEL DÍA ☝️</b> Sal a caminar por un lugar nuevo.\n\n<b>♑️ Capricornio. 27 de diciembre.</b>\n✨ Con el Sol en tu signo, tu serenidad inspira respeto y confianza en los demás. Permítete soltar el control por un rato y disfrutar de lo ya construido.\n<b>CONSEJO DEL DÍA ☝️</b> Respira hondo y suelta una carga innecesaria.\n\n<b>♒️ Acuario. 27 de diciembre.</b>\n✨ Las relaciones cercanas funcionan hoy como un espejo valioso para tu crecimiento. Escucha con apertura y descubrirás una nueva forma de conectar con los tuyos.\n<b>CONSEJO DEL DÍA ☝️</b> Cede en un pequeño detalle por amor.\n\n<b>♓️ Piscis. 27 de diciembre.</b>\n✨ Cuidar de tu bienestar físico y emocional será tu mayor acierto este domingo. Los gestos cotidianos hechos con atención plena te devolverán la calma interior.\n<b>CONSEJO DEL DÍA ☝️</b> Ordena tu espacio y escucha música suave.\n\n✨✨✨ <i>Como el río que no lucha contra las piedras, sino que las rodea con suavidad, quien aprende a ceder con amor descubre que la verdadera fuerza habita en la paz interior.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Dedica una hora a tu afición favorita.",
+      "energy": "88%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ La Luna en Leo aviva tu chispa creativa y te invita a disfrutar sin culpas. Hoy tu entusiasmo contagia, pero recuerda escuchar también a quienes te rodean.\n\nCONSEJO DEL DÍA ☝️ Dedica una hora a tu afición favorita."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Prepara algo rico para compartir en familia.",
+      "energy": "81%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ El hogar y los afectos cercanos cobran protagonismo bajo esta luz dominical. Soltar una pequeña preocupación material te permitirá saborear la paz del presente.\n\nCONSEJO DEL DÍA ☝️ Prepara algo rico para compartir en familia."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Llama a esa persona que tienes en mente.",
+      "energy": "78%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Tu mente ágil encuentra hoy respuestas claras en conversaciones cotidianas. Es un buen momento para expresar lo que sientes con calidez, sin darle tantas vueltas.\n\nCONSEJO DEL DÍA ☝️ Llama a esa persona que tienes en mente."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Date un capricho sencillo que te reconforte.",
+      "energy": "80%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ La energía del día te recuerda el valor de tu propia estabilidad emocional. Reconoce tus logros recientes y permítete recibir el cariño que tanto das.\n\nCONSEJO DEL DÍA ☝️ Date un capricho sencillo que te reconforte."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Haz un cumplido sincero a alguien hoy.",
+      "energy": "90%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Con la Luna en tu signo, tu magnetismo natural brilla con fuerza y autenticidad. Aprovecha esta vitalidad para liderar desde el corazón y no desde el orgullo.\n\nCONSEJO DEL DÍA ☝️ Haz un cumplido sincero a alguien hoy."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Desconéctate del móvil durante la tarde.",
+      "energy": "91%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ El domingo te pide bajar el ritmo y observar tu mundo interior con amabilidad. No todo requiere solución inmediata; a veces, descansar es la mejor estrategia.\n\nCONSEJO DEL DÍA ☝️ Desconéctate del móvil durante la tarde."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Acepta esa invitación espontánea sin dudarlo.",
+      "energy": "79%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Los encuentros sociales y las charlas inspiradoras llenan tu día de armonía. Comparte tus ideas con confianza, pues hoy encontrarás eco y apoyo genuino.\n\nCONSEJO DEL DÍA ☝️ Acepta esa invitación espontánea sin dudarlo."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Anota tres objetivos claros para esta semana.",
+      "energy": "81%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Tu intuición está muy fina para detectar qué merece tu energía y qué no. Confía en tu criterio y da un paso firme hacia tus metas personales.\n\nCONSEJO DEL DÍA ☝️ Anota tres objetivos claros para esta semana."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Sal a caminar por un lugar nuevo.",
+      "energy": "87%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Sientes el impulso de ampliar horizontes, ya sea mediante una lectura o un paseo distinto. Tu optimismo natural abre puertas donde otros solo ven rutina.\n\nCONSEJO DEL DÍA ☝️ Sal a caminar por un lugar nuevo."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Respira hondo y suelta una carga innecesaria.",
+      "energy": "91%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Con el Sol en tu signo, tu serenidad inspira respeto y confianza en los demás. Permítete soltar el control por un rato y disfrutar de lo ya construido.\n\nCONSEJO DEL DÍA ☝️ Respira hondo y suelta una carga innecesaria."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Cede en un pequeño detalle por amor.",
+      "energy": "70%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Las relaciones cercanas funcionan hoy como un espejo valioso para tu crecimiento. Escucha con apertura y descubrirás una nueva forma de conectar con los tuyos.\n\nCONSEJO DEL DÍA ☝️ Cede en un pequeño detalle por amor."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Ordena tu espacio y escucha música suave.",
+      "energy": "80%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Cuidar de tu bienestar físico y emocional será tu mayor acierto este domingo. Los gestos cotidianos hechos con atención plena te devolverán la calma interior.\n\nCONSEJO DEL DÍA ☝️ Ordena tu espacio y escucha música suave."
+    }
+  ],
+  "updated_at": "2026-12-27T04:31:55.922811Z"
+}
