@@ -1,0 +1,151 @@
+{
+  "date": "28.12.2026",
+  "raw_text": "¡Buenos días! Que el aroma de tu café o té matutino despierte tu sonrisa y llene tu lunes de serenidad. Hoy la Luna menguante en Virgo nos invita a ordenar la mente con calma y confiar en el flujo de la vida. ☀️☕️🌿\n\n☀️🌿 <b>Horóscopo para el 28 de diciembre (Lunes)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 28 de diciembre.</b>\n✨ Canaliza tu impulso en tareas concretas; el orden externo traerá calma a tu mente.\n<b>CONSEJO DEL DÍA ☝️</b> Prioriza una sola meta importante hoy.\n\n<b>♉️ Tauro. 28 de diciembre.</b>\n✨ La Luna en Virgo armoniza tu creatividad y te brinda estabilidad emocional para disfrutar lo cotidiano.\n<b>CONSEJO DEL DÍA ☝️</b> Dedica tiempo a un detalle que ames.\n\n<b>♊️ Géminis. 28 de diciembre.</b>\n✨ Tu mente ágil necesita pausas; conversar con alguien de confianza aclarará tus dudas internas.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha con atención antes de responder.\n\n<b>♋️ Cáncer. 28 de diciembre.</b>\n✨ Día ideal para expresar tus sentimientos con suavidad y cerrar acuerdos pendientes con empatía.\n<b>CONSEJO DEL DÍA ☝️</b> Envía ese mensaje que has postergado.\n\n<b>♌️ Leo. 28 de diciembre.</b>\n✨ Valora tus logros recientes sin exigirte perfección; tu bienestar material y emocional van de la mano.\n<b>CONSEJO DEL DÍA ☝️</b> Revisa tus gastos con mente serena.\n\n<b>♍️ Virgo. 28 de diciembre.</b>\n✨ Con la Luna en tu signo, tu intuición práctica brilla; es momento de cuidarte y soltar el control.\n<b>CONSEJO DEL DÍA ☝️</b> Regálate veinte minutos de silencio absoluto.\n\n<b>♎️ Libra. 28 de diciembre.</b>\n✨ Tu mundo interior pide descanso; permítete soltar cargas ajenas y recargar tu equilibrio emocional.\n<b>CONSEJO DEL DÍA ☝️</b> Desconéctate temprano de las pantallas hoy.\n\n<b>♏️ Escorpio. 28 de diciembre.</b>\n✨ Las conexiones sinceras te impulsan; compartir tus proyectos con amigos te abrirá nuevas puertas.\n<b>CONSEJO DEL DÍA ☝️</b> Agradece el apoyo de tu círculo cercano.\n\n<b>♐️ Sagitario. 28 de diciembre.</b>\n✨ Tu visión profesional se aclara si prestas atención a los pequeños detalles que antes pasabas por alto.\n<b>CONSEJO DEL DÍA ☝️</b> Anota tus ideas para el nuevo año.\n\n<b>♑️ Capricornio. 28 de diciembre.</b>\n✨ El Sol en tu signo te fortalece; confía en tu sabiduría para dar un paso firme hacia tus metas.\n<b>CONSEJO DEL DÍA ☝️</b> Celebra tus avances con una sonrisa.\n\n<b>♒️ Acuario. 28 de diciembre.</b>\n✨ Es un buen día para transformar viejos hábitos emocionales y abrirte a la confianza mutua.\n<b>CONSEJO DEL DÍA ☝️</b> Suelta una preocupación que no controlas.\n\n<b>♓️ Piscis. 28 de diciembre.</b>\n✨ Tus relaciones reflejan tu estado interno; busca la armonía mediante gestos sencillos y honestos.\n<b>CONSEJO DEL DÍA ☝️</b> Ofrece una palabra amable sin esperar nada.\n\n✨✨✨ <i>La verdadera paz no nace de controlar el viento, sino de ajustar tus velas con confianza y gratitud hacia el camino.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Prioriza una sola meta importante hoy.",
+      "energy": "79%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Canaliza tu impulso en tareas concretas; el orden externo traerá calma a tu mente.\n\nCONSEJO DEL DÍA ☝️ Prioriza una sola meta importante hoy."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Dedica tiempo a un detalle que ames.",
+      "energy": "94%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ La Luna en Virgo armoniza tu creatividad y te brinda estabilidad emocional para disfrutar lo cotidiano.\n\nCONSEJO DEL DÍA ☝️ Dedica tiempo a un detalle que ames."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Escucha con atención antes de responder.",
+      "energy": "71%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Tu mente ágil necesita pausas; conversar con alguien de confianza aclarará tus dudas internas.\n\nCONSEJO DEL DÍA ☝️ Escucha con atención antes de responder."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Envía ese mensaje que has postergado.",
+      "energy": "83%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Día ideal para expresar tus sentimientos con suavidad y cerrar acuerdos pendientes con empatía.\n\nCONSEJO DEL DÍA ☝️ Envía ese mensaje que has postergado."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Revisa tus gastos con mente serena.",
+      "energy": "81%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Valora tus logros recientes sin exigirte perfección; tu bienestar material y emocional van de la mano.\n\nCONSEJO DEL DÍA ☝️ Revisa tus gastos con mente serena."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Regálate veinte minutos de silencio absoluto.",
+      "energy": "97%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Con la Luna en tu signo, tu intuición práctica brilla; es momento de cuidarte y soltar el control.\n\nCONSEJO DEL DÍA ☝️ Regálate veinte minutos de silencio absoluto."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Desconéctate temprano de las pantallas hoy.",
+      "energy": "76%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Tu mundo interior pide descanso; permítete soltar cargas ajenas y recargar tu equilibrio emocional.\n\nCONSEJO DEL DÍA ☝️ Desconéctate temprano de las pantallas hoy."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Agradece el apoyo de tu círculo cercano.",
+      "energy": "88%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Las conexiones sinceras te impulsan; compartir tus proyectos con amigos te abrirá nuevas puertas.\n\nCONSEJO DEL DÍA ☝️ Agradece el apoyo de tu círculo cercano."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Anota tus ideas para el nuevo año.",
+      "energy": "74%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Tu visión profesional se aclara si prestas atención a los pequeños detalles que antes pasabas por alto.\n\nCONSEJO DEL DÍA ☝️ Anota tus ideas para el nuevo año."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Celebra tus avances con una sonrisa.",
+      "energy": "97%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ El Sol en tu signo te fortalece; confía en tu sabiduría para dar un paso firme hacia tus metas.\n\nCONSEJO DEL DÍA ☝️ Celebra tus avances con una sonrisa."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Suelta una preocupación que no controlas.",
+      "energy": "74%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Es un buen día para transformar viejos hábitos emocionales y abrirte a la confianza mutua.\n\nCONSEJO DEL DÍA ☝️ Suelta una preocupación que no controlas."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Ofrece una palabra amable sin esperar nada.",
+      "energy": "76%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Tus relaciones reflejan tu estado interno; busca la armonía mediante gestos sencillos y honestos.\n\nCONSEJO DEL DÍA ☝️ Ofrece una palabra amable sin esperar nada."
+    }
+  ],
+  "updated_at": "2026-12-28T04:31:55.925387Z"
+}

@@ -1,0 +1,151 @@
+{
+  "date": "28.12.2026",
+  "raw_text": "Good morning! ☀️☕️🌿 Wrap yourself in the quiet warmth of this Monday morning, savor your favorite tea or coffee, and greet the day with a gentle smile. With the Waning Moon in Virgo and the Sun in Capricorn, today invites calm focus, order, and quiet confidence.\n\n☀️🌿 <b>Horoscope for December 28 (Monday)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. December 28.</b>\n✨ Your natural drive meets practical Virgo energy today, helping you organize scattered tasks with ease. Channel your energy into steady progress rather than rushing ahead.\n<b>TIP OF THE DAY ☝️</b> Clear your desk before starting your main task.\n\n<b>♉️ Taurus. December 28.</b>\n✨ A grounded, harmonious rhythm supports your creative and financial plans. Trust your steady instincts and enjoy the simple comforts that bring you peace of mind.\n<b>TIP OF THE DAY ☝️</b> Treat yourself to a calm, unhurried lunch break.\n\n<b>♊️ Gemini. December 28.</b>\n✨ Your mind is sharp and attentive to details, making it a great day for sorting out home or work matters. Keep conversations clear and avoid overthinking minor delays.\n<b>TIP OF THE DAY ☝️</b> Write down your top three priorities for today.\n\n<b>♋️ Cancer. December 28.</b>\n✨ Emotional clarity comes through practical action and gentle routines. A heartfelt conversation with someone close will bring reassurance and quiet warmth.\n<b>TIP OF THE DAY ☝️</b> Send a thoughtful message to an old friend.\n\n<b>♌️ Leo. December 28.</b>\n✨ Today rewards quiet competence over grand gestures. Focus on refining your plans and managing your resources wisely—your efforts will soon shine.\n<b>TIP OF THE DAY ☝️</b> Review your budget and set one small goal.\n\n<b>♍️ Virgo. December 28.</b>\n✨ With the Moon in your sign, your intuition and analytical skills are in perfect balance. Use this clarity to release what no longer serves you and refresh your routine.\n<b>TIP OF THE DAY ☝️</b> Spend ten minutes tidying your personal space.\n\n<b>♎️ Libra. December 28.</b>\n✨ A quiet, reflective mood helps you restore inner balance before the year's end. Step back from unnecessary noise and listen to your own gentle wisdom.\n<b>TIP OF THE DAY ☝️</b> Take a short, silent walk in fresh air.\n\n<b>♏️ Scorpio. December 28.</b>\n✨ Focused energy supports teamwork and meaningful connections today. Share your insights calmly, and you will find allies ready to support your vision.\n<b>TIP OF THE DAY ☝️</b> Offer genuine help to a colleague or friend.\n\n<b>♐️ Sagittarius. December 28.</b>\n✨ Practical steps bring your big ideas closer to reality. Stay patient with details, as steady effort today builds the foundation for future adventures.\n<b>TIP OF THE DAY ☝️</b> Break one big goal into two small steps.\n\n<b>♑️ Capricorn. December 28.</b>\n✨ The Sun in your sign boosts your natural resilience and clarity. Trust your long-term vision and take pride in the quiet, consistent progress you are making.\n<b>TIP OF THE DAY ☝️</b> Acknowledge one achievement you are proud of today.\n\n<b>♒️ Aquarius. December 28.</b>\n✨ Deep focus allows you to uncover practical solutions to lingering questions. Embrace a slower pace and let your mind rest between bursts of inspiration.\n<b>TIP OF THE DAY ☝️</b> Unplug from screens for thirty minutes tonight.\n\n<b>♓️ Pisces. December 28.</b>\n✨ Partnerships and close connections take center stage, inviting patience and understanding. Listen with an open heart, and let kindness guide your interactions.\n<b>TIP OF THE DAY ☝️</b> Express gratitude to someone who supports you.\n\n✨✨✨ <i>Like a quiet river carving its path through stone, gentle persistence and inner peace shape the strongest future. Trust the rhythm of your steps today.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fire",
+      "color": "0xFFE63946",
+      "focus": "Tip: Clear your desk before starting your main task.",
+      "energy": "79%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Your natural drive meets practical Virgo energy today, helping you organize scattered tasks with ease. Channel your energy into steady progress rather than rushing ahead.\n\nTIP OF THE DAY ☝️ Clear your desk before starting your main task."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Earth",
+      "color": "0xFF2A9D8F",
+      "focus": "Tip: Treat yourself to a calm, unhurried lunch break.",
+      "energy": "94%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ A grounded, harmonious rhythm supports your creative and financial plans. Trust your steady instincts and enjoy the simple comforts that bring you peace of mind.\n\nTIP OF THE DAY ☝️ Treat yourself to a calm, unhurried lunch break."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Tip: Write down your top three priorities for today.",
+      "energy": "71%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Your mind is sharp and attentive to details, making it a great day for sorting out home or work matters. Keep conversations clear and avoid overthinking minor delays.\n\nTIP OF THE DAY ☝️ Write down your top three priorities for today."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Water",
+      "color": "0xFF457B9D",
+      "focus": "Tip: Send a thoughtful message to an old friend.",
+      "energy": "83%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Emotional clarity comes through practical action and gentle routines. A heartfelt conversation with someone close will bring reassurance and quiet warmth.\n\nTIP OF THE DAY ☝️ Send a thoughtful message to an old friend."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fire",
+      "color": "0xFFF4A261",
+      "focus": "Tip: Review your budget and set one small goal.",
+      "energy": "81%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Today rewards quiet competence over grand gestures. Focus on refining your plans and managing your resources wisely—your efforts will soon shine.\n\nTIP OF THE DAY ☝️ Review your budget and set one small goal."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Earth",
+      "color": "0xFF588157",
+      "focus": "Tip: Spend ten minutes tidying your personal space.",
+      "energy": "97%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ With the Moon in your sign, your intuition and analytical skills are in perfect balance. Use this clarity to release what no longer serves you and refresh your routine.\n\nTIP OF THE DAY ☝️ Spend ten minutes tidying your personal space."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Tip: Take a short, silent walk in fresh air.",
+      "energy": "76%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ A quiet, reflective mood helps you restore inner balance before the year's end. Step back from unnecessary noise and listen to your own gentle wisdom.\n\nTIP OF THE DAY ☝️ Take a short, silent walk in fresh air."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Water",
+      "color": "0xFF9D0208",
+      "focus": "Tip: Offer genuine help to a colleague or friend.",
+      "energy": "88%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Focused energy supports teamwork and meaningful connections today. Share your insights calmly, and you will find allies ready to support your vision.\n\nTIP OF THE DAY ☝️ Offer genuine help to a colleague or friend."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fire",
+      "color": "0xFFE76F51",
+      "focus": "Tip: Break one big goal into two small steps.",
+      "energy": "74%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Practical steps bring your big ideas closer to reality. Stay patient with details, as steady effort today builds the foundation for future adventures.\n\nTIP OF THE DAY ☝️ Break one big goal into two small steps."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Earth",
+      "color": "0xFF3A5A40",
+      "focus": "Tip: Acknowledge one achievement you are proud of today.",
+      "energy": "97%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ The Sun in your sign boosts your natural resilience and clarity. Trust your long-term vision and take pride in the quiet, consistent progress you are making.\n\nTIP OF THE DAY ☝️ Acknowledge one achievement you are proud of today."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Tip: Unplug from screens for thirty minutes tonight.",
+      "energy": "74%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Deep focus allows you to uncover practical solutions to lingering questions. Embrace a slower pace and let your mind rest between bursts of inspiration.\n\nTIP OF THE DAY ☝️ Unplug from screens for thirty minutes tonight."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Water",
+      "color": "0xFF7209B7",
+      "focus": "Tip: Express gratitude to someone who supports you.",
+      "energy": "76%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Partnerships and close connections take center stage, inviting patience and understanding. Listen with an open heart, and let kindness guide your interactions.\n\nTIP OF THE DAY ☝️ Express gratitude to someone who supports you."
+    }
+  ],
+  "updated_at": "2026-12-28T04:31:43.985841Z"
+}
