@@ -1,0 +1,151 @@
+{
+  "date": "29.12.2026",
+  "raw_text": "Bonjour à tous ! Que cette matinée d'hiver vous apporte douceur et clarté. Savourez votre café ou votre thé avec le sourire, et accueillez ce mardi avec confiance et sérénité. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope du 29 décembre (Mardi)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Bélier. 29 décembre.</b>\n✨ L'énergie de Mars vous pousse à agir, mais la Lune en Vierge demande de la méthode. Canalisez votre fougue dans des tâches concrètes et utiles.\n<b>CONSEIL DU JOUR ☝️</b> Triez vos dossiers et terminez une tâche en suspens.\n\n<b>♉️ Taureau. 29 décembre.</b>\n✨ Une belle harmonie terrestre soutient vos projets. Votre patience naturelle s'allie à une lucidité précieuse pour consolider vos acquis financiers ou affectifs.\n<b>CONSEIL DU JOUR ☝️</b> Planifiez votre budget pour la nouvelle année.\n\n<b>♊️ Gémeaux. 29 décembre.</b>\n✨ Votre esprit vif cherche des réponses, mais évitez de vous disperser. Prenez le temps d'écouter les détails que les autres négligent aujourd'hui.\n<b>CONSEIL DU JOUR ☝️</b> Notez vos idées clés dans un carnet dédié.\n\n<b>♋️ Cancer. 29 décembre.</b>\n✨ La Lune en Vierge apaise vos émotions en vous offrant un cadre rassurant. C'est le moment idéal pour mettre de l'ordre dans votre foyer et votre esprit.\n<b>CONSEIL DU JOUR ☝️</b> Rangez un espace qui vous encombre depuis longtemps.\n\n<b>♌️ Lion. 29 décembre.</b>\n✨ Votre rayonnement gagne en profondeur grâce à la discrétion. Laissez parler vos résultats plutôt que vos promesses, votre rigueur impressionnera votre entourage.\n<b>CONSEIL DU JOUR ☝️</b> Offrez votre aide pratique à un collègue.\n\n<b>♍️ Vierge. 29 décembre.</b>\n✨ La Lune dans votre signe décuple votre intuition pratique. Vous voyez clair dans les situations complexes et savez exactement quoi ajuster pour avancer.\n<b>CONSEIL DU JOUR ☝️</b> Accordez-vous une pause bien-être sans culpabilité.\n\n<b>♎️ Balance. 29 décembre.</b>\n✨ Cette journée vous invite au bilan intérieur avant le nouvel an. Lâchez prise sur les tensions passées pour retrouver votre équilibre émotionnel.\n<b>CONSEIL DU JOUR ☝️</b> Prenez dix minutes de silence pour respirer profondément.\n\n<b>♏️ Scorpion. 29 décembre.</b>\n✨ Votre détermination est soutenue par une grande clarté d'esprit. Utilisez cette force tranquille pour transformer un obstacle en opportunité concrète.\n<b>CONSEIL DU JOUR ☝️</b> Exprimez clairement vos attentes à un proche.\n\n<b>♐️ Sagittaire. 29 décembre.</b>\n✨ L'élan de Mars réveille votre ambition, mais la rigueur reste votre meilleure alliée. Structurez vos grands projets pour leur donner une vraie solidité.\n<b>CONSEIL DU JOUR ☝️</b> Définissez trois objectifs précis pour janvier.\n\n<b>♑️ Capricorne. 29 décembre.</b>\n✨ Le Soleil dans votre signe renforce votre autorité naturelle. Vous avancez avec assurance et inspirez confiance à ceux qui vous entourent.\n<b>CONSEIL DU JOUR ☝️</b> Célébrez une de vos réussites récentes ce soir.\n\n<b>♒️ Verseau. 29 décembre.</b>\n✨ Vos idées originales trouvent un terrain favorable si vous acceptez les contraintes matérielles. L'adaptation est la clé de votre succès aujourd'hui.\n<b>CONSEIL DU JOUR ☝️</b> Simplifiez votre emploi du temps de la journée.\n\n<b>♓️ Poissons. 29 décembre.</b>\n✨ La Lune en face de votre signe éclaire vos relations. Soyez attentif aux besoins de votre partenaire ou de vos amis, tout en préservant vos limites.\n<b>CONSEIL DU JOUR ☝️</b> Envoyez un message chaleureux à un ami cher.\n\n✨✨✨ <i>La véritable paix naît lorsque l'on cesse de vouloir tout contrôler, pour simplement faire confiance au rythme juste de la vie.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Bélier",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feu",
+      "color": "0xFFE63946",
+      "focus": "Conseil: Triez vos dossiers et terminez une tâche en suspens.",
+      "energy": "79%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ L'énergie de Mars vous pousse à agir, mais la Lune en Vierge demande de la méthode. Canalisez votre fougue dans des tâches concrètes et utiles.\n\nCONSEIL DU JOUR ☝️ Triez vos dossiers et terminez une tâche en suspens."
+    },
+    {
+      "id": "taurus",
+      "name": "Taureau",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Terre",
+      "color": "0xFF2A9D8F",
+      "focus": "Conseil: Planifiez votre budget pour la nouvelle année.",
+      "energy": "94%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Une belle harmonie terrestre soutient vos projets. Votre patience naturelle s'allie à une lucidité précieuse pour consolider vos acquis financiers ou affectifs.\n\nCONSEIL DU JOUR ☝️ Planifiez votre budget pour la nouvelle année."
+    },
+    {
+      "id": "gemini",
+      "name": "Gémeaux",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Conseil: Notez vos idées clés dans un carnet dédié.",
+      "energy": "71%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Votre esprit vif cherche des réponses, mais évitez de vous disperser. Prenez le temps d'écouter les détails que les autres négligent aujourd'hui.\n\nCONSEIL DU JOUR ☝️ Notez vos idées clés dans un carnet dédié."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Eau",
+      "color": "0xFF457B9D",
+      "focus": "Conseil: Rangez un espace qui vous encombre depuis longtemps.",
+      "energy": "83%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ La Lune en Vierge apaise vos émotions en vous offrant un cadre rassurant. C'est le moment idéal pour mettre de l'ordre dans votre foyer et votre esprit.\n\nCONSEIL DU JOUR ☝️ Rangez un espace qui vous encombre depuis longtemps."
+    },
+    {
+      "id": "leo",
+      "name": "Lion",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feu",
+      "color": "0xFFF4A261",
+      "focus": "Conseil: Offrez votre aide pratique à un collègue.",
+      "energy": "81%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Votre rayonnement gagne en profondeur grâce à la discrétion. Laissez parler vos résultats plutôt que vos promesses, votre rigueur impressionnera votre entourage.\n\nCONSEIL DU JOUR ☝️ Offrez votre aide pratique à un collègue."
+    },
+    {
+      "id": "virgo",
+      "name": "Vierge",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Terre",
+      "color": "0xFF588157",
+      "focus": "Conseil: Accordez-vous une pause bien-être sans culpabilité.",
+      "energy": "97%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ La Lune dans votre signe décuple votre intuition pratique. Vous voyez clair dans les situations complexes et savez exactement quoi ajuster pour avancer.\n\nCONSEIL DU JOUR ☝️ Accordez-vous une pause bien-être sans culpabilité."
+    },
+    {
+      "id": "libra",
+      "name": "Balance",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Conseil: Prenez dix minutes de silence pour respirer profondément.",
+      "energy": "76%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Cette journée vous invite au bilan intérieur avant le nouvel an. Lâchez prise sur les tensions passées pour retrouver votre équilibre émotionnel.\n\nCONSEIL DU JOUR ☝️ Prenez dix minutes de silence pour respirer profondément."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Eau",
+      "color": "0xFF9D0208",
+      "focus": "Conseil: Exprimez clairement vos attentes à un proche.",
+      "energy": "88%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Votre détermination est soutenue par une grande clarté d'esprit. Utilisez cette force tranquille pour transformer un obstacle en opportunité concrète.\n\nCONSEIL DU JOUR ☝️ Exprimez clairement vos attentes à un proche."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittaire",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feu",
+      "color": "0xFFE76F51",
+      "focus": "Conseil: Définissez trois objectifs précis pour janvier.",
+      "energy": "74%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ L'élan de Mars réveille votre ambition, mais la rigueur reste votre meilleure alliée. Structurez vos grands projets pour leur donner une vraie solidité.\n\nCONSEIL DU JOUR ☝️ Définissez trois objectifs précis pour janvier."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorne",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Terre",
+      "color": "0xFF3A5A40",
+      "focus": "Conseil: Célébrez une de vos réussites récentes ce soir.",
+      "energy": "97%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Le Soleil dans votre signe renforce votre autorité naturelle. Vous avancez avec assurance et inspirez confiance à ceux qui vous entourent.\n\nCONSEIL DU JOUR ☝️ Célébrez une de vos réussites récentes ce soir."
+    },
+    {
+      "id": "aquarius",
+      "name": "Verseau",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Conseil: Simplifiez votre emploi du temps de la journée.",
+      "energy": "74%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Vos idées originales trouvent un terrain favorable si vous acceptez les contraintes matérielles. L'adaptation est la clé de votre succès aujourd'hui.\n\nCONSEIL DU JOUR ☝️ Simplifiez votre emploi du temps de la journée."
+    },
+    {
+      "id": "pisces",
+      "name": "Poissons",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Eau",
+      "color": "0xFF7209B7",
+      "focus": "Conseil: Envoyez un message chaleureux à un ami cher.",
+      "energy": "76%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ La Lune en face de votre signe éclaire vos relations. Soyez attentif aux besoins de votre partenaire ou de vos amis, tout en préservant vos limites.\n\nCONSEIL DU JOUR ☝️ Envoyez un message chaleureux à un ami cher."
+    }
+  ],
+  "updated_at": "2026-12-29T04:31:43.624267Z"
+}
