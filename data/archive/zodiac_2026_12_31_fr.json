@@ -1,0 +1,151 @@
+{
+  "date": "31.12.2026",
+  "raw_text": "Bonjour à tous ! Que cette dernière matinée de l'année vous enveloppe de douceur. Savourez votre café ou votre thé chaud avec un sourire serein, le cœur ouvert aux belles surprises et à la magie de ce jeudi. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope du 31 décembre (Jeudi)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Bélier. 31 décembre.</b>\n✨ La Lune en Balance vous invite à tempérer votre fougue pour privilégier l'harmonie avec vos proches. Votre énergie reste vive, idéale pour clôturer l'année dans la joie.\n<b>CONSEIL DU JOUR ☝️</b> Écoutez attentivement les désirs de votre entourage.\n\n<b>♉️ Taureau. 31 décembre.</b>\n✨ Vous ressentez un besoin profond de confort et de sérénité. C'est le moment parfait pour organiser vos préparatifs avec méthode et savourer les petits plaisirs simples de la vie.\n<b>CONSEIL DU JOUR ☝️</b> Offrez-vous un moment de détente absolue avant ce soir.\n\n<b>♊️ Gémeaux. 31 décembre.</b>\n✨ Votre esprit pétille et les échanges s'annoncent particulièrement chaleureux. La journée favorise la légèreté, les rires partagés et les belles connexions avec ceux que vous aimez.\n<b>CONSEIL DU JOUR ☝️</b> Envoyez un message affectueux à un ami lointain.\n\n<b>♋️ Cancer. 31 décembre.</b>\n✨ Votre sensibilité est à fleur de peau, vous rendant très attentif à l'ambiance de votre foyer. Créez un cocon rassurant où chacun se sentira écouté et profondément aimé.\n<b>CONSEIL DU JOUR ☝️</b> Exprimez votre gratitude à un proche qui compte.\n\n<b>♌️ Lion. 31 décembre.</b>\n✨ Votre charisme naturel rayonne et attire la sympathie. Profitez de cette belle énergie jupitérienne pour rassembler les cœurs et insuffler une atmosphère festive et généreuse autour de vous.\n<b>CONSEIL DU JOUR ☝️</b> Partagez votre enthousiasme sans compter avec vos invités.\n\n<b>♍️ Vierge. 31 décembre.</b>\n✨ L'envie de tout perfectionner peut vous fatiguer inutilement. Lâchez prise sur les détails matériels pour vous concentrer sur l'essentiel : la qualité de votre présence aux autres.\n<b>CONSEIL DU JOUR ☝️</b> Acceptez les petits imprévus avec un sourire bienveillant.\n\n<b>♎️ Balance. 31 décembre.</b>\n✨ Avec la Lune dans votre signe, vous êtes le pilier de l'harmonie aujourd'hui. Votre diplomatie et votre charme naturel apaisent les tensions et embellissent chaque instant de cette journée.\n<b>CONSEIL DU JOUR ☝️</b> Faites-vous plaisir en soignant votre tenue pour ce soir.\n\n<b>♏️ Scorpion. 31 décembre.</b>\n✨ Une douce introspection vous aide à laisser derrière vous ce qui n'a plus lieu d'être. Vous terminez ce cycle avec une grande lucidité et une force intérieure apaisée.\n<b>CONSEIL DU JOUR ☝️</b> Pardonnez-vous une erreur passée pour avancer plus léger.\n\n<b>♐️ Sagittaire. 31 décembre.</b>\n✨ Gouverné par Jupiter, ce jeudi décuple votre optimisme et votre envie de célébrer l'avenir. Vos projets prennent une tournure inspirante grâce au soutien sincère de votre cercle amical.\n<b>CONSEIL DU JOUR ☝️</b> Notez trois grands rêves pour la nouvelle année.\n\n<b>♑️ Capricorne. 31 décembre.</b>\n✨ Le Soleil dans votre signe éclaire vos réussites de l'année écoulée. Accordez-vous enfin le droit de relâcher la pression et de célébrer vos efforts avec fierté et douceur.\n<b>CONSEIL DU JOUR ☝️</b> Félicitez-vous sincèrement pour tout le chemin parcouru.\n\n<b>♒️ Verseau. 31 décembre.</b>\n✨ Votre esprit s'ouvre à de nouveaux horizons et vous avez besoin d'air frais. Les discussions philosophiques ou originales de la journée nourrissent votre créativité et votre joie de vivre.\n<b>CONSEIL DU JOUR ☝️</b> Osez proposer une idée originale pour animer la soirée.\n\n<b>♓️ Poissons. 31 décembre.</b>\n✨ Votre intuition est d'une finesse remarquable en ce dernier jour de l'année. Laissez-vous guider par vos émotions douces et accueillez la tendresse que l'on vous offre avec confiance.\n<b>CONSEIL DU JOUR ☝️</b> Écoutez une musique apaisante pour nourrir votre âme.\n\n✨✨✨ <i>La véritable paix ne naît pas de l'absence de vagues, mais de la confiance sereine avec laquelle nous tenons la barre, main dans la main avec ceux que nous aimons.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Bélier",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feu",
+      "color": "0xFFE63946",
+      "focus": "Conseil: Écoutez attentivement les désirs de votre entourage.",
+      "energy": "75%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ La Lune en Balance vous invite à tempérer votre fougue pour privilégier l'harmonie avec vos proches. Votre énergie reste vive, idéale pour clôturer l'année dans la joie.\n\nCONSEIL DU JOUR ☝️ Écoutez attentivement les désirs de votre entourage."
+    },
+    {
+      "id": "taurus",
+      "name": "Taureau",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Terre",
+      "color": "0xFF2A9D8F",
+      "focus": "Conseil: Offrez-vous un moment de détente absolue avant ce soir.",
+      "energy": "85%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Vous ressentez un besoin profond de confort et de sérénité. C'est le moment parfait pour organiser vos préparatifs avec méthode et savourer les petits plaisirs simples de la vie.\n\nCONSEIL DU JOUR ☝️ Offrez-vous un moment de détente absolue avant ce soir."
+    },
+    {
+      "id": "gemini",
+      "name": "Gémeaux",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Conseil: Envoyez un message affectueux à un ami lointain.",
+      "energy": "84%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Votre esprit pétille et les échanges s'annoncent particulièrement chaleureux. La journée favorise la légèreté, les rires partagés et les belles connexions avec ceux que vous aimez.\n\nCONSEIL DU JOUR ☝️ Envoyez un message affectueux à un ami lointain."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Eau",
+      "color": "0xFF457B9D",
+      "focus": "Conseil: Exprimez votre gratitude à un proche qui compte.",
+      "energy": "76%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Votre sensibilité est à fleur de peau, vous rendant très attentif à l'ambiance de votre foyer. Créez un cocon rassurant où chacun se sentira écouté et profondément aimé.\n\nCONSEIL DU JOUR ☝️ Exprimez votre gratitude à un proche qui compte."
+    },
+    {
+      "id": "leo",
+      "name": "Lion",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feu",
+      "color": "0xFFF4A261",
+      "focus": "Conseil: Partagez votre enthousiasme sans compter avec vos invités.",
+      "energy": "84%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Votre charisme naturel rayonne et attire la sympathie. Profitez de cette belle énergie jupitérienne pour rassembler les cœurs et insuffler une atmosphère festive et généreuse autour de vous.\n\nCONSEIL DU JOUR ☝️ Partagez votre enthousiasme sans compter avec vos invités."
+    },
+    {
+      "id": "virgo",
+      "name": "Vierge",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Terre",
+      "color": "0xFF588157",
+      "focus": "Conseil: Acceptez les petits imprévus avec un sourire bienveillant.",
+      "energy": "91%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ L'envie de tout perfectionner peut vous fatiguer inutilement. Lâchez prise sur les détails matériels pour vous concentrer sur l'essentiel : la qualité de votre présence aux autres.\n\nCONSEIL DU JOUR ☝️ Acceptez les petits imprévus avec un sourire bienveillant."
+    },
+    {
+      "id": "libra",
+      "name": "Balance",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Conseil: Faites-vous plaisir en soignant votre tenue pour ce soir.",
+      "energy": "85%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Avec la Lune dans votre signe, vous êtes le pilier de l'harmonie aujourd'hui. Votre diplomatie et votre charme naturel apaisent les tensions et embellissent chaque instant de cette journée.\n\nCONSEIL DU JOUR ☝️ Faites-vous plaisir en soignant votre tenue pour ce soir."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Eau",
+      "color": "0xFF9D0208",
+      "focus": "Conseil: Pardonnez-vous une erreur passée pour avancer plus léger.",
+      "energy": "85%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Une douce introspection vous aide à laisser derrière vous ce qui n'a plus lieu d'être. Vous terminez ce cycle avec une grande lucidité et une force intérieure apaisée.\n\nCONSEIL DU JOUR ☝️ Pardonnez-vous une erreur passée pour avancer plus léger."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittaire",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feu",
+      "color": "0xFFE76F51",
+      "focus": "Conseil: Notez trois grands rêves pour la nouvelle année.",
+      "energy": "81%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Gouverné par Jupiter, ce jeudi décuple votre optimisme et votre envie de célébrer l'avenir. Vos projets prennent une tournure inspirante grâce au soutien sincère de votre cercle amical.\n\nCONSEIL DU JOUR ☝️ Notez trois grands rêves pour la nouvelle année."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorne",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Terre",
+      "color": "0xFF3A5A40",
+      "focus": "Conseil: Félicitez-vous sincèrement pour tout le chemin parcouru.",
+      "energy": "87%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Le Soleil dans votre signe éclaire vos réussites de l'année écoulée. Accordez-vous enfin le droit de relâcher la pression et de célébrer vos efforts avec fierté et douceur.\n\nCONSEIL DU JOUR ☝️ Félicitez-vous sincèrement pour tout le chemin parcouru."
+    },
+    {
+      "id": "aquarius",
+      "name": "Verseau",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Conseil: Osez proposer une idée originale pour animer la soirée.",
+      "energy": "83%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Votre esprit s'ouvre à de nouveaux horizons et vous avez besoin d'air frais. Les discussions philosophiques ou originales de la journée nourrissent votre créativité et votre joie de vivre.\n\nCONSEIL DU JOUR ☝️ Osez proposer une idée originale pour animer la soirée."
+    },
+    {
+      "id": "pisces",
+      "name": "Poissons",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Eau",
+      "color": "0xFF7209B7",
+      "focus": "Conseil: Écoutez une musique apaisante pour nourrir votre âme.",
+      "energy": "80%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Votre intuition est d'une finesse remarquable en ce dernier jour de l'année. Laissez-vous guider par vos émotions douces et accueillez la tendresse que l'on vous offre avec confiance.\n\nCONSEIL DU JOUR ☝️ Écoutez une musique apaisante pour nourrir votre âme."
+    }
+  ],
+  "updated_at": "2026-12-31T04:31:46.258098Z"
+}

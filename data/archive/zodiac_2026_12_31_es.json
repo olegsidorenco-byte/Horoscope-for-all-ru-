@@ -1,0 +1,151 @@
+{
+  "date": "31.12.2026",
+  "raw_text": "¡Buenos días! Despierta con una sonrisa, disfruta de tu café o té favorito y siente la magia del último día del año. Confía en el universo, abraza la calma y prepárate para cerrar ciclos con gratitud. ☀️☕️🌿\n\n☀️🌿 <b>Horóscopo para el 31 de diciembre (Jueves)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. 31 de diciembre.</b>\n✨ La Luna en Libra suaviza tu impulso y te invita a buscar armonía en tus relaciones. Hoy es ideal para cerrar acuerdos con tacto y calidez.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha con atención antes de responder hoy.\n\n<b>♉️ Tauro. 31 de diciembre.</b>\n✨ Tu enfoque práctico se combina con un deseo de paz interior. Organiza tus pendientes sin prisas y date un gusto que celebre tu esfuerzo anual.\n<b>CONSEJO DEL DÍA ☝️</b> Regálate un momento de silencio y gratitud.\n\n<b>♊️ Géminis. 31 de diciembre.</b>\n✨ Tu mente brilla con ideas frescas y ganas de compartir. Las conversaciones sinceras de hoy abrirán puertas inesperadas para el nuevo año.\n<b>CONSEJO DEL DÍA ☝️</b> Llama a esa persona que tanto extrañas.\n\n<b>♋️ Cáncer. 31 de diciembre.</b>\n✨ El hogar y los afectos cobran protagonismo bajo la energía lunar. Suelta viejas nostalgias y abre tu corazón a la alegría del presente.\n<b>CONSEJO DEL DÍA ☝️</b> Prepara un detalle especial para tu familia.\n\n<b>♌️ Leo. 31 de diciembre.</b>\n✨ Tu carisma natural atrae miradas y buenos momentos. Aprovecha la energía de Júpiter para inspirar a otros con tu generosidad y entusiasmo.\n<b>CONSEJO DEL DÍA ☝️</b> Comparte un cumplido sincero con alguien cercano.\n\n<b>♍️ Virgo. 31 de diciembre.</b>\n✨ Es momento de valorar tus logros sin tanta autoexigencia. La última fase lunar te ayuda a soltar el control y disfrutar el cierre de ciclo.\n<b>CONSEJO DEL DÍA ☝️</b> Haz una lista de tres cosas que agradeces.\n\n<b>♎️ Libra. 31 de diciembre.</b>\n✨ Con la Luna en tu signo, irradias equilibrio y encanto personal. Es un día excelente para perdonar, reconciliar y atraer belleza a tu vida.\n<b>CONSEJO DEL DÍA ☝️</b> Viste algo que te haga sentir radiante.\n\n<b>♏️ Escorpio. 31 de diciembre.</b>\n✨ Tu intuición está muy aguda, permitiéndote ver lo que otros pasan por alto. Deja atrás lo que ya no suma y renueva tu energía interna.\n<b>CONSEJO DEL DÍA ☝️</b> Despeja tu espacio de objetos que no usas.\n\n<b>♐️ Sagitario. 31 de diciembre.</b>\n✨ Tu regente Júpiter te llena de optimismo y visión de futuro. Rodéate de amigos y celebra los aprendizajes que te trajo este año.\n<b>CONSEJO DEL DÍA ☝️</b> Brinda por tus sueños más grandes hoy.\n\n<b>♑️ Capricornio. 31 de diciembre.</b>\n✨ El Sol en tu signo te da claridad y fuerza para proyectar tus metas. Permítete descansar un poco y disfrutar del fruto de tu trabajo.\n<b>CONSEJO DEL DÍA ☝️</b> Desconéctate del trabajo al caer la tarde.\n\n<b>♒️ Acuario. 31 de diciembre.</b>\n✨ Sientes un fuerte impulso de libertad y renovación mental. Las ideas originales de hoy serán la semilla de tus próximos éxitos.\n<b>CONSEJO DEL DÍA ☝️</b> Anota tus propósitos de forma creativa.\n\n<b>♓️ Piscis. 31 de diciembre.</b>\n✨ Tu sensibilidad te conecta profundamente con el entorno. Confía en tus corazonadas y cierra el año envuelto en paz y compasión.\n<b>CONSEJO DEL DÍA ☝️</b> Escucha música que eleve tu espíritu hoy.\n\n✨✨✨ <i>La verdadera sabiduría de fin de año no está en correr hacia lo nuevo, sino en abrazar con amor todo lo vivido y confiar en la luz que ya habita en ti.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fuego",
+      "color": "0xFFE63946",
+      "focus": "Consejo: Escucha con atención antes de responder hoy.",
+      "energy": "75%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ La Luna en Libra suaviza tu impulso y te invita a buscar armonía en tus relaciones. Hoy es ideal para cerrar acuerdos con tacto y calidez.\n\nCONSEJO DEL DÍA ☝️ Escucha con atención antes de responder hoy."
+    },
+    {
+      "id": "taurus",
+      "name": "Tauro",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Tierra",
+      "color": "0xFF2A9D8F",
+      "focus": "Consejo: Regálate un momento de silencio y gratitud.",
+      "energy": "85%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Tu enfoque práctico se combina con un deseo de paz interior. Organiza tus pendientes sin prisas y date un gusto que celebre tu esfuerzo anual.\n\nCONSEJO DEL DÍA ☝️ Regálate un momento de silencio y gratitud."
+    },
+    {
+      "id": "gemini",
+      "name": "Géminis",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Aire",
+      "color": "0xFFE9C46A",
+      "focus": "Consejo: Llama a esa persona que tanto extrañas.",
+      "energy": "84%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Tu mente brilla con ideas frescas y ganas de compartir. Las conversaciones sinceras de hoy abrirán puertas inesperadas para el nuevo año.\n\nCONSEJO DEL DÍA ☝️ Llama a esa persona que tanto extrañas."
+    },
+    {
+      "id": "cancer",
+      "name": "Cáncer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Agua",
+      "color": "0xFF457B9D",
+      "focus": "Consejo: Prepara un detalle especial para tu familia.",
+      "energy": "76%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ El hogar y los afectos cobran protagonismo bajo la energía lunar. Suelta viejas nostalgias y abre tu corazón a la alegría del presente.\n\nCONSEJO DEL DÍA ☝️ Prepara un detalle especial para tu familia."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fuego",
+      "color": "0xFFF4A261",
+      "focus": "Consejo: Comparte un cumplido sincero con alguien cercano.",
+      "energy": "84%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Tu carisma natural atrae miradas y buenos momentos. Aprovecha la energía de Júpiter para inspirar a otros con tu generosidad y entusiasmo.\n\nCONSEJO DEL DÍA ☝️ Comparte un cumplido sincero con alguien cercano."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Tierra",
+      "color": "0xFF588157",
+      "focus": "Consejo: Haz una lista de tres cosas que agradeces.",
+      "energy": "91%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Es momento de valorar tus logros sin tanta autoexigencia. La última fase lunar te ayuda a soltar el control y disfrutar el cierre de ciclo.\n\nCONSEJO DEL DÍA ☝️ Haz una lista de tres cosas que agradeces."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Aire",
+      "color": "0xFFA8DADC",
+      "focus": "Consejo: Viste algo que te haga sentir radiante.",
+      "energy": "85%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Con la Luna en tu signo, irradias equilibrio y encanto personal. Es un día excelente para perdonar, reconciliar y atraer belleza a tu vida.\n\nCONSEJO DEL DÍA ☝️ Viste algo que te haga sentir radiante."
+    },
+    {
+      "id": "scorpio",
+      "name": "Escorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Agua",
+      "color": "0xFF9D0208",
+      "focus": "Consejo: Despeja tu espacio de objetos que no usas.",
+      "energy": "85%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Tu intuición está muy aguda, permitiéndote ver lo que otros pasan por alto. Deja atrás lo que ya no suma y renueva tu energía interna.\n\nCONSEJO DEL DÍA ☝️ Despeja tu espacio de objetos que no usas."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagitario",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fuego",
+      "color": "0xFFE76F51",
+      "focus": "Consejo: Brinda por tus sueños más grandes hoy.",
+      "energy": "81%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Tu regente Júpiter te llena de optimismo y visión de futuro. Rodéate de amigos y celebra los aprendizajes que te trajo este año.\n\nCONSEJO DEL DÍA ☝️ Brinda por tus sueños más grandes hoy."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricornio",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Tierra",
+      "color": "0xFF3A5A40",
+      "focus": "Consejo: Desconéctate del trabajo al caer la tarde.",
+      "energy": "87%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ El Sol en tu signo te da claridad y fuerza para proyectar tus metas. Permítete descansar un poco y disfrutar del fruto de tu trabajo.\n\nCONSEJO DEL DÍA ☝️ Desconéctate del trabajo al caer la tarde."
+    },
+    {
+      "id": "aquarius",
+      "name": "Acuario",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Aire",
+      "color": "0xFF00B4D8",
+      "focus": "Consejo: Anota tus propósitos de forma creativa.",
+      "energy": "83%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Sientes un fuerte impulso de libertad y renovación mental. Las ideas originales de hoy serán la semilla de tus próximos éxitos.\n\nCONSEJO DEL DÍA ☝️ Anota tus propósitos de forma creativa."
+    },
+    {
+      "id": "pisces",
+      "name": "Piscis",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Agua",
+      "color": "0xFF7209B7",
+      "focus": "Consejo: Escucha música que eleve tu espíritu hoy.",
+      "energy": "80%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Tu sensibilidad te conecta profundamente con el entorno. Confía en tus corazonadas y cierra el año envuelto en paz y compasión.\n\nCONSEJO DEL DÍA ☝️ Escucha música que eleve tu espíritu hoy."
+    }
+  ],
+  "updated_at": "2026-12-31T04:31:27.773637Z"
+}
