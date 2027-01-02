@@ -1,0 +1,151 @@
+{
+  "date": "02.01.2027",
+  "raw_text": "Bonjour à tous ! Que ce samedi matin vous apporte la douceur d'un café chaud, un sourire sincère et une confiance apaisante en l'avenir. Accueillez cette journée avec sérénité et élan. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope du 2 janvier (Samedi)</b> 🌿☀️\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Bélier. 2 janvier.</b>\n✨ Canalisez votre fougue avec calme. L'écoute de votre intuition vous guide vers des choix justes et apaisés.\n<b>CONSEIL DU JOUR ☝️</b> Accordez-vous dix minutes de silence ce matin.\n\n<b>♉️ Taureau. 2 janvier.</b>\n✨ Ce samedi apaise vos doutes. Triez vos priorités avec douceur et savourez pleinement la chaleur de l'instant.\n<b>CONSEIL DU JOUR ☝️</b> Dégustez votre café loin des écrans.\n\n<b>♊️ Gémeaux. 2 janvier.</b>\n✨ Votre esprit vif cherche du sens. Privilégiez les échanges sincères aux bavardages superficiels pour nourrir votre cœur.\n<b>CONSEIL DU JOUR ☝️</b> Écrivez un message gentil à un proche.\n\n<b>♋️ Cancer. 2 janvier.</b>\n✨ Vos émotions sont profondes mais lumineuses. Accueillez votre sensibilité comme une force qui éclaire vos relations.\n<b>CONSEIL DU JOUR ☝️</b> Rangez un petit coin de votre maison.\n\n<b>♌️ Lion. 2 janvier.</b>\n✨ La discrétion vous réussit. En relâchant la pression, vous découvrez une paix intérieure vraiment précieuse.\n<b>CONSEIL DU JOUR ☝️</b> Offrez un compliment sincère à un proche.\n\n<b>♍️ Vierge. 2 janvier.</b>\n✨ Votre logique s'allie à l'intuition. Faites-vous confiance pour alléger votre esprit et avancer sereinement.\n<b>CONSEIL DU JOUR ☝️</b> Notez trois belles réussites récentes.\n\n<b>♎️ Balance. 2 janvier.</b>\n✨ L'harmonie naît de vos choix assumés. Osez dire non avec douceur pour préserver votre équilibre émotionnel.\n<b>CONSEIL DU JOUR ☝️</b> Écoutez votre morceau de musique préféré.\n\n<b>♏️ Scorpion. 2 janvier.</b>\n✨ Votre lucidité est décuplée aujourd'hui. Laissez partir le passé pour accueillir un renouveau très serein.\n<b>CONSEIL DU JOUR ☝️</b> Marchez vingt minutes au grand air.\n\n<b>♐️ Sagittaire. 2 janvier.</b>\n✨ Ralentissez pour mieux observer. Une pause calme vous aide à préparer vos prochains projets avec sagesse.\n<b>CONSEIL DU JOUR ☝️</b> Lisez dix pages d'un livre inspirant.\n\n<b>♑️ Capricorne. 2 janvier.</b>\n✨ Votre détermination calme porte ses fruits. Avancez pas à pas tout en restant doux envers vous-même.\n<b>CONSEIL DU JOUR ☝️</b> Prenez une pause sans aucune culpabilité.\n\n<b>♒️ Verseau. 2 janvier.</b>\n✨ Vos idées originales inspirent votre entourage. Partagez votre vision avec calme et beaucoup de bienveillance.\n<b>CONSEIL DU JOUR ☝️</b> Essayez une petite nouveauté aujourd'hui.\n\n<b>♓️ Poissons. 2 janvier.</b>\n✨ Votre empathie rayonne avec douceur. Protégez votre calme intérieur tout en restant ouvert aux belles surprises.\n<b>CONSEIL DU JOUR ☝️</b> Étirez-vous doucement pendant cinq minutes.\n\n✨✨✨ <i>La véritable paix ne réside pas dans l'absence de vagues, mais dans la confiance tranquille que votre barque sait naviguer avec grâce.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Bélier",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Feu",
+      "color": "0xFFE63946",
+      "focus": "Conseil: Accordez-vous dix minutes de silence ce matin.",
+      "energy": "79%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Canalisez votre fougue avec calme. L'écoute de votre intuition vous guide vers des choix justes et apaisés.\n\nCONSEIL DU JOUR ☝️ Accordez-vous dix minutes de silence ce matin."
+    },
+    {
+      "id": "taurus",
+      "name": "Taureau",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Terre",
+      "color": "0xFF2A9D8F",
+      "focus": "Conseil: Dégustez votre café loin des écrans.",
+      "energy": "81%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Ce samedi apaise vos doutes. Triez vos priorités avec douceur et savourez pleinement la chaleur de l'instant.\n\nCONSEIL DU JOUR ☝️ Dégustez votre café loin des écrans."
+    },
+    {
+      "id": "gemini",
+      "name": "Gémeaux",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Conseil: Écrivez un message gentil à un proche.",
+      "energy": "75%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ Votre esprit vif cherche du sens. Privilégiez les échanges sincères aux bavardages superficiels pour nourrir votre cœur.\n\nCONSEIL DU JOUR ☝️ Écrivez un message gentil à un proche."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Eau",
+      "color": "0xFF457B9D",
+      "focus": "Conseil: Rangez un petit coin de votre maison.",
+      "energy": "89%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Vos émotions sont profondes mais lumineuses. Accueillez votre sensibilité comme une force qui éclaire vos relations.\n\nCONSEIL DU JOUR ☝️ Rangez un petit coin de votre maison."
+    },
+    {
+      "id": "leo",
+      "name": "Lion",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Feu",
+      "color": "0xFFF4A261",
+      "focus": "Conseil: Offrez un compliment sincère à un proche.",
+      "energy": "77%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ La discrétion vous réussit. En relâchant la pression, vous découvrez une paix intérieure vraiment précieuse.\n\nCONSEIL DU JOUR ☝️ Offrez un compliment sincère à un proche."
+    },
+    {
+      "id": "virgo",
+      "name": "Vierge",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Terre",
+      "color": "0xFF588157",
+      "focus": "Conseil: Notez trois belles réussites récentes.",
+      "energy": "94%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Votre logique s'allie à l'intuition. Faites-vous confiance pour alléger votre esprit et avancer sereinement.\n\nCONSEIL DU JOUR ☝️ Notez trois belles réussites récentes."
+    },
+    {
+      "id": "libra",
+      "name": "Balance",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Conseil: Écoutez votre morceau de musique préféré.",
+      "energy": "76%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ L'harmonie naît de vos choix assumés. Osez dire non avec douceur pour préserver votre équilibre émotionnel.\n\nCONSEIL DU JOUR ☝️ Écoutez votre morceau de musique préféré."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpion",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Eau",
+      "color": "0xFF9D0208",
+      "focus": "Conseil: Marchez vingt minutes au grand air.",
+      "energy": "94%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ Votre lucidité est décuplée aujourd'hui. Laissez partir le passé pour accueillir un renouveau très serein.\n\nCONSEIL DU JOUR ☝️ Marchez vingt minutes au grand air."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittaire",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Feu",
+      "color": "0xFFE76F51",
+      "focus": "Conseil: Lisez dix pages d'un livre inspirant.",
+      "energy": "78%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Ralentissez pour mieux observer. Une pause calme vous aide à préparer vos prochains projets avec sagesse.\n\nCONSEIL DU JOUR ☝️ Lisez dix pages d'un livre inspirant."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorne",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Terre",
+      "color": "0xFF3A5A40",
+      "focus": "Conseil: Prenez une pause sans aucune culpabilité.",
+      "energy": "94%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ Votre détermination calme porte ses fruits. Avancez pas à pas tout en restant doux envers vous-même.\n\nCONSEIL DU JOUR ☝️ Prenez une pause sans aucune culpabilité."
+    },
+    {
+      "id": "aquarius",
+      "name": "Verseau",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Conseil: Essayez une petite nouveauté aujourd'hui.",
+      "energy": "70%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Vos idées originales inspirent votre entourage. Partagez votre vision avec calme et beaucoup de bienveillance.\n\nCONSEIL DU JOUR ☝️ Essayez une petite nouveauté aujourd'hui."
+    },
+    {
+      "id": "pisces",
+      "name": "Poissons",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Eau",
+      "color": "0xFF7209B7",
+      "focus": "Conseil: Étirez-vous doucement pendant cinq minutes.",
+      "energy": "89%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ Votre empathie rayonne avec douceur. Protégez votre calme intérieur tout en restant ouvert aux belles surprises.\n\nCONSEIL DU JOUR ☝️ Étirez-vous doucement pendant cinq minutes."
+    }
+  ],
+  "updated_at": "2027-01-02T04:31:30.193987Z"
+}

@@ -1,0 +1,151 @@
+{
+  "date": "02.01.2027",
+  "raw_text": "Good morning! May this crisp Saturday greet you with a warm cup of coffee, gentle smiles, and quiet confidence. Trust the steady rhythm of the day. ☀️☕️🌿\n\n☀️🌿 <b>Horoscope for January 2 (Saturday)</b> 🌿☀️\n\n♈️ ♉️ ♊️ ♋️ ♌️ ♍️ ♎️ ♏️ ♐️ ♑️ ♒️ ♓️\n\n<b>♈️ Aries. January 2.</b>\n✨ Today’s deep lunar energy invites you to pause and channel your drive into quiet strategy. Letting go of minor frustrations will clear space for a meaningful breakthrough.\n<b>TIP OF THE DAY ☝️</b> Write down one big goal for next week.\n\n<b>♉️ Taurus. January 2.</b>\n✨ Meaningful conversations bring unexpected clarity to your closest relationships today. Stay open to another person’s perspective, and you will find solid common ground.\n<b>TIP OF THE DAY ☝️</b> Listen without interrupting during a heartfelt talk.\n\n<b>♊️ Gemini. January 2.</b>\n✨ A calm, methodical approach helps you organize lingering tasks without feeling overwhelmed. Small, steady steps today will restore your mental clarity and inner balance.\n<b>TIP OF THE DAY ☝️</b> Clear clutter from your desk or workspace.\n\n<b>♋️ Cancer. January 2.</b>\n✨ Your intuition is especially sharp, guiding you toward creative joy and emotional warmth. Allow yourself to express what you truly feel without overthinking the outcome.\n<b>TIP OF THE DAY ☝️</b> Spend thirty minutes on a favorite hobby.\n\n<b>♌️ Leo. January 2.</b>\n✨ Home and family matters take center stage, offering a comforting anchor for your energy. Creating a cozy, peaceful atmosphere will recharge your spirit for the days ahead.\n<b>TIP OF THE DAY ☝️</b> Cook a warm meal for yourself or loved ones.\n\n<b>♍️ Virgo. January 2.</b>\n✨ Your words carry extra weight and wisdom today, making it ideal for honest dialogue. Focus on practical details, but remember to be gentle with yourself and others.\n<b>TIP OF THE DAY ☝️</b> Send a thoughtful message to an old friend.\n\n<b>♎️ Libra. January 2.</b>\n✨ Financial clarity and personal values come into focus under today’s grounded sky. A mindful review of your priorities will bring a reassuring sense of stability.\n<b>TIP OF THE DAY ☝️</b> Review your budget and skip impulse purchases.\n\n<b>♏️ Scorpio. January 2.</b>\n✨ With the Moon in your sign, your emotional depth and magnetism are heightened. Use this quiet power to release old doubts and step forward with calm self-assurance.\n<b>TIP OF THE DAY ☝️</b> Take a quiet walk alone to reflect.\n\n<b>♐️ Sagittarius. January 2.</b>\n✨ Solitude feels surprisingly restorative today, offering a welcome break from outside noise. Trust your inner voice as you quietly recharge and let go of past worries.\n<b>TIP OF THE DAY ☝️</b> Disconnect from screens for an hour tonight.\n\n<b>♑️ Capricorn. January 2.</b>\n✨ The Sun in your sign illuminates your long-term vision, while friends offer steady support. Collaborating on a shared idea will feel both grounding and inspiring.\n<b>TIP OF THE DAY ☝️</b> Share your plans with someone you deeply trust.\n\n<b>♒️ Aquarius. January 2.</b>\n✨ Your quiet determination shines in professional or public matters today. Stay patient with slow progress, knowing that your consistent efforts are building lasting respect.\n<b>TIP OF THE DAY ☝️</b> Set one clear boundary for your personal time.\n\n<b>♓️ Pisces. January 2.</b>\n✨ A gentle desire for deeper meaning encourages you to look beyond daily routines. Embracing a fresh perspective will bring quiet optimism and emotional peace.\n<b>TIP OF THE DAY ☝️</b> Read a few pages of an inspiring book.\n\n✨✨✨ <i>True inner peace is like a deep, quiet river: it does not fight the stones in its path, yet it effortlessly finds its way home.</i> ✨✨✨",
+  "signs": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "symbol": "♈",
+      "dates": "21.03 – 19.04",
+      "element": "Fire",
+      "color": "0xFFE63946",
+      "focus": "Tip: Write down one big goal for next week.",
+      "energy": "79%",
+      "lucky_hours": "15:45–17:45",
+      "forecast": "✨ Today’s deep lunar energy invites you to pause and channel your drive into quiet strategy. Letting go of minor frustrations will clear space for a meaningful breakthrough.\n\nTIP OF THE DAY ☝️ Write down one big goal for next week."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "symbol": "♉",
+      "dates": "20.04 – 20.05",
+      "element": "Earth",
+      "color": "0xFF2A9D8F",
+      "focus": "Tip: Listen without interrupting during a heartfelt talk.",
+      "energy": "81%",
+      "lucky_hours": "16:30–18:30",
+      "forecast": "✨ Meaningful conversations bring unexpected clarity to your closest relationships today. Stay open to another person’s perspective, and you will find solid common ground.\n\nTIP OF THE DAY ☝️ Listen without interrupting during a heartfelt talk."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "symbol": "♊",
+      "dates": "21.05 – 20.06",
+      "element": "Air",
+      "color": "0xFFE9C46A",
+      "focus": "Tip: Clear clutter from your desk or workspace.",
+      "energy": "75%",
+      "lucky_hours": "17:15–19:15",
+      "forecast": "✨ A calm, methodical approach helps you organize lingering tasks without feeling overwhelmed. Small, steady steps today will restore your mental clarity and inner balance.\n\nTIP OF THE DAY ☝️ Clear clutter from your desk or workspace."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "symbol": "♋",
+      "dates": "21.06 – 22.07",
+      "element": "Water",
+      "color": "0xFF457B9D",
+      "focus": "Tip: Spend thirty minutes on a favorite hobby.",
+      "energy": "89%",
+      "lucky_hours": "08:30–10:15",
+      "forecast": "✨ Your intuition is especially sharp, guiding you toward creative joy and emotional warmth. Allow yourself to express what you truly feel without overthinking the outcome.\n\nTIP OF THE DAY ☝️ Spend thirty minutes on a favorite hobby."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "symbol": "♌",
+      "dates": "23.07 – 22.08",
+      "element": "Fire",
+      "color": "0xFFF4A261",
+      "focus": "Tip: Cook a warm meal for yourself or loved ones.",
+      "energy": "77%",
+      "lucky_hours": "09:15–11:10",
+      "forecast": "✨ Home and family matters take center stage, offering a comforting anchor for your energy. Creating a cozy, peaceful atmosphere will recharge your spirit for the days ahead.\n\nTIP OF THE DAY ☝️ Cook a warm meal for yourself or loved ones."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "symbol": "♍",
+      "dates": "23.08 – 22.09",
+      "element": "Earth",
+      "color": "0xFF588157",
+      "focus": "Tip: Send a thoughtful message to an old friend.",
+      "energy": "94%",
+      "lucky_hours": "10:00–12:00",
+      "forecast": "✨ Your words carry extra weight and wisdom today, making it ideal for honest dialogue. Focus on practical details, but remember to be gentle with yourself and others.\n\nTIP OF THE DAY ☝️ Send a thoughtful message to an old friend."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "symbol": "♎",
+      "dates": "23.09 – 22.10",
+      "element": "Air",
+      "color": "0xFFA8DADC",
+      "focus": "Tip: Review your budget and skip impulse purchases.",
+      "energy": "76%",
+      "lucky_hours": "10:45–12:40",
+      "forecast": "✨ Financial clarity and personal values come into focus under today’s grounded sky. A mindful review of your priorities will bring a reassuring sense of stability.\n\nTIP OF THE DAY ☝️ Review your budget and skip impulse purchases."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "symbol": "♏",
+      "dates": "23.10 – 21.11",
+      "element": "Water",
+      "color": "0xFF9D0208",
+      "focus": "Tip: Take a quiet walk alone to reflect.",
+      "energy": "94%",
+      "lucky_hours": "11:30–13:20",
+      "forecast": "✨ With the Moon in your sign, your emotional depth and magnetism are heightened. Use this quiet power to release old doubts and step forward with calm self-assurance.\n\nTIP OF THE DAY ☝️ Take a quiet walk alone to reflect."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "symbol": "♐",
+      "dates": "22.11 – 21.12",
+      "element": "Fire",
+      "color": "0xFFE76F51",
+      "focus": "Tip: Disconnect from screens for an hour tonight.",
+      "energy": "78%",
+      "lucky_hours": "12:15–14:10",
+      "forecast": "✨ Solitude feels surprisingly restorative today, offering a welcome break from outside noise. Trust your inner voice as you quietly recharge and let go of past worries.\n\nTIP OF THE DAY ☝️ Disconnect from screens for an hour tonight."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "symbol": "♑",
+      "dates": "22.12 – 19.01",
+      "element": "Earth",
+      "color": "0xFF3A5A40",
+      "focus": "Tip: Share your plans with someone you deeply trust.",
+      "energy": "94%",
+      "lucky_hours": "13:30–15:20",
+      "forecast": "✨ The Sun in your sign illuminates your long-term vision, while friends offer steady support. Collaborating on a shared idea will feel both grounding and inspiring.\n\nTIP OF THE DAY ☝️ Share your plans with someone you deeply trust."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "symbol": "♒",
+      "dates": "20.01 – 18.02",
+      "element": "Air",
+      "color": "0xFF00B4D8",
+      "focus": "Tip: Set one clear boundary for your personal time.",
+      "energy": "70%",
+      "lucky_hours": "14:15–16:15",
+      "forecast": "✨ Your quiet determination shines in professional or public matters today. Stay patient with slow progress, knowing that your consistent efforts are building lasting respect.\n\nTIP OF THE DAY ☝️ Set one clear boundary for your personal time."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "symbol": "♓",
+      "dates": "19.02 – 20.03",
+      "element": "Water",
+      "color": "0xFF7209B7",
+      "focus": "Tip: Read a few pages of an inspiring book.",
+      "energy": "89%",
+      "lucky_hours": "15:00–17:00",
+      "forecast": "✨ A gentle desire for deeper meaning encourages you to look beyond daily routines. Embracing a fresh perspective will bring quiet optimism and emotional peace.\n\nTIP OF THE DAY ☝️ Read a few pages of an inspiring book."
+    }
+  ],
+  "updated_at": "2027-01-02T04:30:58.782579Z"
+}
